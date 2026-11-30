@@ -768,54 +768,6 @@
   <data name="PricingRule.ValidRuleNotFound" xml:space="preserve">
     <value>قانون قیمت‌گذاری فعال و معتبری پیدا نشد.</value>
   </data>
-  <data name="BuildingConfigurations.BuildingNotFound" xml:space="preserve">
-    <value>ساختمان موردنظر یافت نشد.</value>
-  </data>
-  <data name="BuildingConfigurations.BulkSaveSuccessfully" xml:space="preserve">
-    <value>اطلاعات تنظیمات ساختمان با موفقیت ذخیره شد.</value>
-  </data>
-  <data name="BuildingConfigurations.Conflict" xml:space="preserve">
-    <value>به دلیل وجود مغایرت یا تداخل اطلاعات، عملیات انجام نشد.</value>
-  </data>
-  <data name="BuildingConfigurations.DuplicateItems" xml:space="preserve">
-    <value>اطلاعات تکراری در درخواست وجود دارد.</value>
-  </data>
-  <data name="BuildingConfigurations.InvalidAboveGroundFloorCount" xml:space="preserve">
-    <value>تعداد طبقات بالای همکف نمی‌تواند منفی باشد.</value>
-  </data>
-  <data name="BuildingConfigurations.InvalidBasementFloorCount" xml:space="preserve">
-    <value>تعداد طبقات زیرزمین نمی‌تواند منفی باشد.</value>
-  </data>
-  <data name="BuildingConfigurations.InvalidBuildingId" xml:space="preserve">
-    <value>شناسه ساختمان نامعتبر است.</value>
-  </data>
-  <data name="BuildingConfigurations.InvalidConfigurationId" xml:space="preserve">
-    <value>شناسه تنظیمات ساختمان نامعتبر است.</value>
-  </data>
-  <data name="BuildingConfigurations.InvalidData" xml:space="preserve">
-    <value>اطلاعات ارسالی برای ذخیره‌سازی گروهی نامعتبر است.</value>
-  </data>
-  <data name="BuildingConfigurations.InvalidDefaultUnitsPerFloor" xml:space="preserve">
-    <value>تعداد پیش‌فرض واحدها در هر طبقه باید حداقل یک باشد.</value>
-  </data>
-  <data name="BuildingConfigurations.InvalidElevatorCount" xml:space="preserve">
-    <value>تعداد آسانسورها نمی‌تواند منفی باشد.</value>
-  </data>
-  <data name="BuildingConfigurations.InvalidGroundFloorCount" xml:space="preserve">
-    <value>تعداد طبقات همکف نامعتبر است.</value>
-  </data>
-  <data name="BuildingConfigurations.InvalidQueryRequest" xml:space="preserve">
-    <value>درخواست جستجوی اطلاعات تنظیمات ساختمان نامعتبر است.</value>
-  </data>
-  <data name="BuildingConfigurations.InvalidStaircaseCount" xml:space="preserve">
-    <value>تعداد راه‌پله‌ها نمی‌تواند منفی باشد.</value>
-  </data>
-  <data name="BuildingConfigurations.InvalidUnitLetter" xml:space="preserve">
-    <value>حرف شروع یا پایان شماره‌گذاری واحدها نامعتبر است.</value>
-  </data>
-  <data name="BuildingConfigurations.InvalidUnitNumberPattern" xml:space="preserve">
-    <value>الگوی شماره‌گذاری واحدها نامعتبر است.</value>
-  </data>
   <data name="Common.InvalidPaginationParameters" xml:space="preserve">
     <value>مقادیر صفحه‌بندی نامعتبر است.</value>
   </data>
@@ -1370,5 +1322,65 @@
   </data>
   <data name="BuildingFloors.UpdateSuccess" xml:space="preserve">
     <value>اطلاعات طبقه با موفقیت ویرایش شد.</value>
+  </data>
+  <data name="BuildingConfiguration.AlreadyExists" xml:space="preserve">
+    <value>برای این ساختمان قبلاً تنظیمات ثبت شده است.</value>
+  </data>
+  <data name="BuildingConfiguration.AlreadyExistsForBuilding" xml:space="preserve">
+    <value>برای یک یا چند ساختمان قبلاً تنظیمات ثبت شده است.</value>
+  </data>
+  <data name="BuildingConfiguration.BuildingNotFound" xml:space="preserve">
+    <value>یک یا چند ساختمان یافت نشدند.</value>
+  </data>
+  <data name="BuildingConfiguration.BulkSaveSuccessfully" xml:space="preserve">
+    <value>ذخیره گروهی تنظیمات ساختمان با موفقیت انجام شد.</value>
+  </data>
+  <data name="BuildingConfiguration.ConfigurationNotFound" xml:space="preserve">
+    <value>تنظیمات ساختمان یافت نشد.</value>
+  </data>
+  <data name="BuildingConfiguration.Conflict" xml:space="preserve">
+    <value>اطلاعات ارسالی با اطلاعات موجود تداخل دارد.</value>
+  </data>
+  <data name="BuildingConfiguration.CreatedSuccessfully" xml:space="preserve">
+    <value>تنظیمات ساختمان با موفقیت ثبت شد.</value>
+  </data>
+  <data name="BuildingConfiguration.DeletedSuccessfully" xml:space="preserve">
+    <value>تنظیمات ساختمان با موفقیت حذف شد.</value>
+  </data>
+  <data name="BuildingConfiguration.DuplicateBuildingInRequest" xml:space="preserve">
+    <value>برای یک ساختمان بیش از یک تنظیمات جدید در درخواست ارسال شده است.</value>
+  </data>
+  <data name="BuildingConfiguration.DuplicateConfigurationIds" xml:space="preserve">
+    <value>شناسه تنظیمات تکراری در درخواست وجود دارد.</value>
+  </data>
+  <data name="BuildingConfiguration.EmptyItems" xml:space="preserve">
+    <value>هیچ رکوردی برای ذخیره ارسال نشده است.</value>
+  </data>
+  <data name="BuildingConfiguration.GetListSuccessfully" xml:space="preserve">
+    <value>فهرست تنظیمات ساختمان با موفقیت دریافت شد.</value>
+  </data>
+  <data name="BuildingConfiguration.GetSuccessfully" xml:space="preserve">
+    <value>اطلاعات تنظیمات ساختمان با موفقیت دریافت شد.</value>
+  </data>
+  <data name="BuildingConfiguration.InvalidBuildingId" xml:space="preserve">
+    <value>شناسه ساختمان نامعتبر است.</value>
+  </data>
+  <data name="BuildingConfiguration.InvalidConfigurationId" xml:space="preserve">
+    <value>شناسه تنظیمات ساختمان نامعتبر است.</value>
+  </data>
+  <data name="BuildingConfiguration.InvalidCount" xml:space="preserve">
+    <value>مقادیر تعداد طبقات، راه‌پله، آسانسور و واحدها نمی‌توانند منفی باشند.</value>
+  </data>
+  <data name="BuildingConfiguration.InvalidData" xml:space="preserve">
+    <value>اطلاعات تنظیمات ساختمان نامعتبر است.</value>
+  </data>
+  <data name="BuildingConfiguration.InvalidNamingType" xml:space="preserve">
+    <value>نوع نام‌گذاری طبقه یا واحد نامعتبر است.</value>
+  </data>
+  <data name="BuildingConfiguration.InvalidUnitLetter" xml:space="preserve">
+    <value>حرف شروع یا پایان واحد باید دقیقاً یک کاراکتر باشد.</value>
+  </data>
+  <data name="BuildingConfiguration.UpdatedSuccessfully" xml:space="preserve">
+    <value>تنظیمات ساختمان با موفقیت ویرایش شد.</value>
   </data>
 </root>

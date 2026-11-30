@@ -12,7 +12,7 @@ using TowerApi.Repositories.Booking.ReservationEquipment;
 using TowerApi.Repositories.Booking.SpaceAmenities;
 using TowerApi.Repositories.Booking.SpaceBooking;
 using TowerApi.Repositories.Building;
-using TowerApi.Repositories.BuildingConfiguration;
+using TowerApi.Repositories.BuildingConfigurations;
 using TowerApi.Repositories.BuildingElevators;
 using TowerApi.Repositories.BuildingFloor;
 using TowerApi.Repositories.BuildingFloorElevator;

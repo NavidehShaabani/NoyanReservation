@@ -1,9 +1,10 @@
 ﻿using System.Data;
 using Dapper;
-using TowerApi.Models.BuildingConfiguration;
+
+using TowerApi.Models.BuildingConfigurations;
 using TowerApi.Repositories.DataBase;
 
-namespace TowerApi.Repositories.BuildingConfiguration
+namespace TowerApi.Repositories.BuildingConfigurations
 {
     public class BuildingConfigurationRepository
         : IBuildingConfigurationRepository
@@ -16,181 +17,193 @@ namespace TowerApi.Repositories.BuildingConfiguration
             _connectionFactory = connectionFactory;
         }
 
-        public async Task<(
-            int ResultCode,
-            string ResultMessage,
-            BuildingConfigurationViewModel? Data)>
-            AddAsync(
-                BuildingConfigurationCreateRequest request,
-                int? userCreater)
+        public async Task<(int ResultCode, BuildingConfigurationViewModel? Data)> AddAsync(
+            BuildingConfigurationCreateRequest request,
+            int userId)
         {
             using var connection = _connectionFactory.CreateConnection();
 
             var parameters = new DynamicParameters();
 
-            AddRequestParameters(parameters, request);
+            parameters.Add("@BuildingId", request.BuildingId);
+            parameters.Add("@BasementFloorCount", request.BasementFloorCount);
+            parameters.Add("@GroundFloorCount", request.GroundFloorCount);
+            parameters.Add("@AboveGroundFloorCount", request.AboveGroundFloorCount);
+            parameters.Add("@StaircaseCount", request.StaircaseCount);
+            parameters.Add("@ElevatorCount", request.ElevatorCount);
+            parameters.Add("@DefaultUnitsPerFloor", request.DefaultUnitsPerFloor);
+            parameters.Add("@FloorNamingType", request.FloorNamingType);
+            parameters.Add("@FloorNumberStart", request.FloorNumberStart);
+            parameters.Add("@UnitNamingType", request.UnitNamingType);
+            parameters.Add("@UnitNumberPattern", request.UnitNumberPattern);
+            parameters.Add("@UnitLetterStart", request.UnitLetterStart);
+            parameters.Add("@UnitLetterEnd", request.UnitLetterEnd);
+            parameters.Add("@IsUnitNumberUnique", request.IsUnitNumberUnique);
+            parameters.Add("@ResetUnitNumberPerFloor", request.ResetUnitNumberPerFloor);
+            parameters.Add("@AllowExceedFloorCapacity", request.AllowExceedFloorCapacity);
+            parameters.Add("@UserId", userId);
 
-            parameters.Add("@UserCreater", userCreater);
-            parameters.Add("@ResultCode", dbType: DbType.Int32,
-                direction: ParameterDirection.Output);
-            parameters.Add("@ResultMessage", dbType: DbType.String,
-                size: 500, direction: ParameterDirection.Output);
-
-            var data = await connection.QueryFirstOrDefaultAsync<
-                BuildingConfigurationViewModel>(
-                "dbo.BuildingConfigurationsAdd",
-                parameters,
-                commandType: CommandType.StoredProcedure);
-
-            var code = parameters.Get<int>("@ResultCode");
-            var message = parameters.Get<string>("@ResultMessage") ?? "";
-
-            return (code, message, data);
-        }
-
-        public async Task<(
-            int ResultCode,
-            string ResultMessage,
-            BuildingConfigurationViewModel? Data)>
-            EditAsync(
-                long buildingConfigurationId,
-                BuildingConfigurationUpdateRequest request,
-                int? userUpdater)
-        {
-            using var connection = _connectionFactory.CreateConnection();
-
-            var parameters = new DynamicParameters();
-
-            parameters.Add("@BuildingConfigurationId",
-                buildingConfigurationId);
-
-            AddRequestParameters(parameters, request);
-
-            parameters.Add("@UserUpdater", userUpdater);
-            parameters.Add("@ResultCode", dbType: DbType.Int32,
-                direction: ParameterDirection.Output);
-            parameters.Add("@ResultMessage", dbType: DbType.String,
-                size: 500, direction: ParameterDirection.Output);
-
-            var data = await connection.QueryFirstOrDefaultAsync<
-                BuildingConfigurationViewModel>(
-                "dbo.BuildingConfigurationsEdit",
-                parameters,
-                commandType: CommandType.StoredProcedure);
-
-            var code = parameters.Get<int>("@ResultCode");
-            var message = parameters.Get<string>("@ResultMessage") ?? "";
-
-            return (code, message, data);
-        }
-
-        public async Task<(int ResultCode, string ResultMessage)>
-            DeleteAsync(long buildingConfigurationId, int? userUpdater)
-        {
-            using var connection = _connectionFactory.CreateConnection();
-
-            var parameters = new DynamicParameters();
-
-            parameters.Add("@BuildingConfigurationId",
-                buildingConfigurationId);
-            parameters.Add("@UserUpdater", userUpdater);
-            parameters.Add("@ResultCode", dbType: DbType.Int32,
-                direction: ParameterDirection.Output);
-            parameters.Add("@ResultMessage", dbType: DbType.String,
-                size: 500, direction: ParameterDirection.Output);
+            AddOutputParameters(parameters);
 
             await connection.ExecuteAsync(
-                "dbo.BuildingConfigurationsDel",
+                "dbo.BuildingConfigurations_Insert",
                 parameters,
                 commandType: CommandType.StoredProcedure);
 
-            return (
-                parameters.Get<int>("@ResultCode"),
-                parameters.Get<string>("@ResultMessage") ?? ""
-            );
+            var resultCode = parameters.Get<int>("@ResultCode");
+
+            // این پروسیجر هیچ SELECT یا خروجی شناسه‌ای ندارد.
+            return (resultCode, null);
         }
 
-        public async Task<(
-            int ResultCode,
-            string ResultMessage,
-            BuildingConfigurationViewModel? Data)>
-            GetByIdAsync(long buildingConfigurationId, bool includeDeleted)
+        public async Task<int> EditAsync(
+            long id,
+            BuildingConfigurationUpdateRequest request,
+            int userId)
         {
             using var connection = _connectionFactory.CreateConnection();
 
             var parameters = new DynamicParameters();
 
-            parameters.Add("@BuildingConfigurationId",
-                buildingConfigurationId);
-            parameters.Add("@BuildingId", dbType: DbType.Int64);
-            parameters.Add("@IsActive", dbType: DbType.Boolean);
-            parameters.Add("@IncludeDeleted", includeDeleted);
-            parameters.Add("@PageNumber", 1);
-            parameters.Add("@PageSize", 1);
+            parameters.Add("@BuildingConfigurationId", id);
+            parameters.Add("@BasementFloorCount", request.BasementFloorCount);
+            parameters.Add("@GroundFloorCount", request.GroundFloorCount);
+            parameters.Add("@AboveGroundFloorCount", request.AboveGroundFloorCount);
+            parameters.Add("@StaircaseCount", request.StaircaseCount);
+            parameters.Add("@ElevatorCount", request.ElevatorCount);
+            parameters.Add("@DefaultUnitsPerFloor", request.DefaultUnitsPerFloor);
+            parameters.Add("@FloorNamingType", request.FloorNamingType);
+            parameters.Add("@FloorNumberStart", request.FloorNumberStart);
+            parameters.Add("@UnitNamingType", request.UnitNamingType);
+            parameters.Add("@UnitNumberPattern", request.UnitNumberPattern);
+            parameters.Add("@UnitLetterStart", request.UnitLetterStart);
+            parameters.Add("@UnitLetterEnd", request.UnitLetterEnd);
+            parameters.Add("@IsUnitNumberUnique", request.IsUnitNumberUnique);
+            parameters.Add("@ResetUnitNumberPerFloor", request.ResetUnitNumberPerFloor);
+            parameters.Add("@AllowExceedFloorCapacity", request.AllowExceedFloorCapacity);
+            parameters.Add("@UserId", userId);
 
-            parameters.Add("@ResultCode", dbType: DbType.Int32,
-                direction: ParameterDirection.Output);
-            parameters.Add("@ResultMessage", dbType: DbType.String,
-                size: 500, direction: ParameterDirection.Output);
+            AddOutputParameters(parameters);
 
-            var data = await connection.QueryFirstOrDefaultAsync<
-                BuildingConfigurationViewModel>(
-                "dbo.BuildingConfigurationsGet",
+            await connection.ExecuteAsync(
+                "dbo.BuildingConfigurations_Update",
                 parameters,
                 commandType: CommandType.StoredProcedure);
 
-            return (
-                parameters.Get<int>("@ResultCode"),
-                parameters.Get<string>("@ResultMessage") ?? "",
-                data
-            );
+            return parameters.Get<int>("@ResultCode");
         }
 
-        public async Task<(
-            int ResultCode,
-            string ResultMessage,
-            List<BuildingConfigurationViewModel> Data)>
-            GetListAsync(BuildingConfigurationQueryRequest request)
+        public async Task<int> DeleteAsync(
+            long id,
+            int userId)
         {
             using var connection = _connectionFactory.CreateConnection();
 
             var parameters = new DynamicParameters();
 
-            parameters.Add("@BuildingConfigurationId",
-                dbType: DbType.Int64);
+            parameters.Add("@BuildingConfigurationId", id);
+            parameters.Add("@UserId", userId);
+
+            AddOutputParameters(parameters);
+
+            await connection.ExecuteAsync(
+                "dbo.BuildingConfigurations_Delete",
+                parameters,
+                commandType: CommandType.StoredProcedure);
+
+            return parameters.Get<int>("@ResultCode");
+        }
+
+        public async Task<(int ResultCode, BuildingConfigurationViewModel? Data)> GetByIdAsync(
+            long id)
+        {
+            using var connection = _connectionFactory.CreateConnection();
+
+            var parameters = new DynamicParameters();
+
+            parameters.Add("@BuildingConfigurationId", id);
+
+            AddOutputParameters(parameters);
+
+            var data = await connection.QueryFirstOrDefaultAsync<BuildingConfigurationViewModel>(
+                "dbo.BuildingConfigurations_GetById",
+                parameters,
+                commandType: CommandType.StoredProcedure);
+
+            var resultCode = parameters.Get<int>("@ResultCode");
+
+            return (resultCode, data);
+        }
+
+        public async Task<(int ResultCode, List<BuildingConfigurationViewModel> Data)> GetListAsync(
+            BuildingConfigurationQueryRequest request)
+        {
+            using var connection = _connectionFactory.CreateConnection();
+
+            var parameters = new DynamicParameters();
+
             parameters.Add("@BuildingId", request.BuildingId);
             parameters.Add("@IsActive", request.IsActive);
-            parameters.Add("@IncludeDeleted", request.IncludeDeleted);
-            parameters.Add("@PageNumber", request.PageNumber);
-            parameters.Add("@PageSize", request.PageSize);
 
-            parameters.Add("@ResultCode", dbType: DbType.Int32,
-                direction: ParameterDirection.Output);
-            parameters.Add("@ResultMessage", dbType: DbType.String,
-                size: 500, direction: ParameterDirection.Output);
+            AddOutputParameters(parameters);
 
-            var data = (await connection.QueryAsync<
-                BuildingConfigurationViewModel>(
-                "dbo.BuildingConfigurationsGet",
+            var rows = await connection.QueryAsync<BuildingConfigurationViewModel>(
+                "dbo.BuildingConfigurations_Get",
                 parameters,
-                commandType: CommandType.StoredProcedure)).ToList();
+                commandType: CommandType.StoredProcedure);
 
-            return (
-                parameters.Get<int>("@ResultCode"),
-                parameters.Get<string>("@ResultMessage") ?? "",
-                data
-            );
+            var resultCode = parameters.Get<int>("@ResultCode");
+
+            return (resultCode, rows.ToList());
         }
 
-        public async Task<(int ResultCode, string? ResultMessage)>
-            BulkSaveAsync(
-                IEnumerable<BuildingConfigurationBulkItem> items,
-                long currentUserId)
+        public async Task<int> BulkSaveAsync(
+            IEnumerable<BuildingConfigurationBulkItem> items,
+            int userId)
         {
             using var connection = _connectionFactory.CreateConnection();
 
+            var table = CreateBulkTable(items);
+
+            var parameters = new DynamicParameters();
+
+            parameters.Add(
+                "@Items",
+                table.AsTableValuedParameter(
+                    "dbo.BuildingConfigurationBulkSaveType"));
+
+            parameters.Add("@UserId", userId);
+
+            AddOutputParameters(parameters);
+
+            await connection.ExecuteAsync(
+                "dbo.BuildingConfigurations_BulkSave",
+                parameters,
+                commandType: CommandType.StoredProcedure);
+
+            return parameters.Get<int>("@ResultCode");
+        }
+
+        private static void AddOutputParameters(DynamicParameters parameters)
+        {
+            parameters.Add(
+                "@ResultCode",
+                dbType: DbType.Int32,
+                direction: ParameterDirection.Output);
+
+            parameters.Add(
+                "@ResultMessage",
+                dbType: DbType.String,
+                size: 500,
+                direction: ParameterDirection.Output);
+        }
+
+        private static DataTable CreateBulkTable(
+            IEnumerable<BuildingConfigurationBulkItem> items)
+        {
             var table = new DataTable();
 
+            // ترتیب ستون‌ها باید دقیقاً با تعریف SQL Type یکسان باشد.
             table.Columns.Add("BuildingConfigurationId", typeof(long));
             table.Columns.Add("BuildingId", typeof(long));
             table.Columns.Add("BasementFloorCount", typeof(int));
@@ -213,7 +226,7 @@ namespace TowerApi.Repositories.BuildingConfiguration
             foreach (var item in items)
             {
                 table.Rows.Add(
-                    item.BuildingConfigurationId ?? 0L,
+                    item.BuildingConfigurationId ?? 0,
                     item.BuildingId,
                     item.BasementFloorCount,
                     item.GroundFloorCount,
@@ -225,69 +238,19 @@ namespace TowerApi.Repositories.BuildingConfiguration
                     item.FloorNumberStart,
                     item.UnitNamingType,
                     item.UnitNumberPattern,
-                    (object?)item.UnitLetterStart ?? DBNull.Value,
-                    (object?)item.UnitLetterEnd ?? DBNull.Value,
+                    item.UnitLetterStart is null
+                        ? DBNull.Value
+                        : item.UnitLetterStart,
+                    item.UnitLetterEnd is null
+                        ? DBNull.Value
+                        : item.UnitLetterEnd,
                     item.IsUnitNumberUnique,
                     item.ResetUnitNumberPerFloor,
                     item.AllowExceedFloorCapacity,
-                    item.IsActive
-                );
+                    item.IsActive);
             }
 
-            var parameters = new DynamicParameters();
-
-            parameters.Add("@Items",
-                table.AsTableValuedParameter(
-                    "dbo.BuildingConfigurationBulkType"));
-
-            parameters.Add("@CurrentUserId", currentUserId,
-                DbType.Int64);
-
-            parameters.Add("@ResultCode", dbType: DbType.Int32,
-                direction: ParameterDirection.Output);
-
-            parameters.Add("@ResultMessage", dbType: DbType.String,
-                size: 500, direction: ParameterDirection.Output);
-
-            await connection.ExecuteAsync(
-                "dbo.BuildingConfigurations_BulkSave",
-                parameters,
-                commandType: CommandType.StoredProcedure);
-
-            return (
-                parameters.Get<int>("@ResultCode"),
-                parameters.Get<string>("@ResultMessage")
-            );
-        }
-
-        private static void AddRequestParameters(
-            DynamicParameters parameters,
-            BuildingConfigurationCreateRequest request)
-        {
-            parameters.Add("@BuildingId", request.BuildingId);
-            parameters.Add("@BasementFloorCount",
-                request.BasementFloorCount);
-            parameters.Add("@GroundFloorCount",
-                request.GroundFloorCount);
-            parameters.Add("@AboveGroundFloorCount",
-                request.AboveGroundFloorCount);
-            parameters.Add("@StaircaseCount", request.StaircaseCount);
-            parameters.Add("@ElevatorCount", request.ElevatorCount);
-            parameters.Add("@DefaultUnitsPerFloor",
-                request.DefaultUnitsPerFloor);
-            parameters.Add("@FloorNamingType", request.FloorNamingType);
-            parameters.Add("@FloorNumberStart", request.FloorNumberStart);
-            parameters.Add("@UnitNamingType", request.UnitNamingType);
-            parameters.Add("@UnitNumberPattern", request.UnitNumberPattern);
-            parameters.Add("@UnitLetterStart", request.UnitLetterStart);
-            parameters.Add("@UnitLetterEnd", request.UnitLetterEnd);
-            parameters.Add("@IsUnitNumberUnique",
-                request.IsUnitNumberUnique);
-            parameters.Add("@ResetUnitNumberPerFloor",
-                request.ResetUnitNumberPerFloor);
-            parameters.Add("@AllowExceedFloorCapacity",
-                request.AllowExceedFloorCapacity);
-            parameters.Add("@IsActive", request.IsActive);
+            return table;
         }
     }
 }

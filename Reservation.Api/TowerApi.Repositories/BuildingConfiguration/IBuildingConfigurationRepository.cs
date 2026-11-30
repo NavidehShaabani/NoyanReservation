@@ -1,37 +1,30 @@
-﻿
-using TowerApi.Models.BuildingConfiguration;
+﻿using TowerApi.Models.BuildingConfigurations;
 
-namespace TowerApi.Repositories.BuildingConfiguration
+namespace TowerApi.Repositories.BuildingConfigurations
 {
     public interface IBuildingConfigurationRepository
     {
-        Task<(int ResultCode, string ResultMessage,
-            BuildingConfigurationViewModel? Data)>
-            AddAsync(
-                BuildingConfigurationCreateRequest request,
-                int? userCreater);
+        Task<(int ResultCode, BuildingConfigurationViewModel? Data)> AddAsync(
+            BuildingConfigurationCreateRequest request,
+            int userId);
 
-        Task<(int ResultCode, string ResultMessage,
-            BuildingConfigurationViewModel? Data)>
-            EditAsync(
-                long buildingConfigurationId,
-                BuildingConfigurationUpdateRequest request,
-                int? userUpdater);
+        Task<int> EditAsync(
+            long id,
+            BuildingConfigurationUpdateRequest request,
+            int userId);
 
-        Task<(int ResultCode, string ResultMessage)>
-            DeleteAsync(long buildingConfigurationId, int? userUpdater);
+        Task<int> DeleteAsync(
+            long id,
+            int userId);
 
-        Task<(int ResultCode, string ResultMessage,
-            BuildingConfigurationViewModel? Data)>
-            GetByIdAsync(long buildingConfigurationId, bool includeDeleted);
+        Task<(int ResultCode, BuildingConfigurationViewModel? Data)> GetByIdAsync(
+            long id);
 
-        Task<(int ResultCode, string ResultMessage,
-            List<BuildingConfigurationViewModel> Data)>
-            GetListAsync(BuildingConfigurationQueryRequest request);
+        Task<(int ResultCode, List<BuildingConfigurationViewModel> Data)> GetListAsync(
+            BuildingConfigurationQueryRequest request);
 
-        Task<(int ResultCode, string? ResultMessage)>
-            BulkSaveAsync(
-                IEnumerable<BuildingConfigurationBulkItem> items,
-                long currentUserId);
+        Task<int> BulkSaveAsync(
+            IEnumerable<BuildingConfigurationBulkItem> items,
+            int userId);
     }
 }

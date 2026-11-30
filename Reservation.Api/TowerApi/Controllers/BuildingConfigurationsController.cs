@@ -1,11 +1,10 @@
-﻿
-using Microsoft.AspNetCore.Authorization;
+﻿using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using TowerApi.Models.BuildingConfiguration;
+
+using TowerApi.Models.BuildingConfigurations;
 using TowerApi.Services;
 using TowerApi.Services.ApiResponses;
-using TowerApi.Services.BuildingConfiguration;
-using TowerApi.Services.Helper;
+using TowerApi.Services.BuildingConfigurations;
 
 namespace TowerApi.Controllers
 {
@@ -28,193 +27,117 @@ namespace TowerApi.Controllers
             _responseFactory = responseFactory;
         }
 
+        [HttpPost]
+        public async Task<IActionResult> Add(
+            [FromBody] BuildingConfigurationCreateRequest request)
+        {
+            var result = await _service.AddAsync(
+                request,
+                _currentUser.UserId ?? 0);
+
+            return CreateResponse(
+                result.ResultCode,
+                result.MessageKey,
+                result.Data);
+        }
+
+        [HttpPut("{id:long}")]
+        public async Task<IActionResult> Edit(
+            long id,
+            [FromBody] BuildingConfigurationUpdateRequest request)
+        {
+            var result = await _service.EditAsync(
+                id,
+                request,
+                _currentUser.UserId ?? 0);
+
+            return CreateResponse(
+                result.ResultCode,
+                result.MessageKey);
+        }
+
+        [HttpGet("{id:long}")]
+        public async Task<IActionResult> GetById(long id)
+        {
+            var result = await _service.GetByIdAsync(id);
+
+            return CreateResponse(
+                result.ResultCode,
+                result.MessageKey,
+                result.Data);
+        }
+
         [HttpGet]
         public async Task<IActionResult> GetList(
             [FromQuery] BuildingConfigurationQueryRequest request)
         {
             var result = await _service.GetListAsync(request);
 
-            if (result.ResultCode == 200)
-            {
-                return Ok(_responseFactory.Success(
-                    200,
-                    "Common.GetSuccessfully",
-                    result.Data));
-            }
-
-            return StatusCode(
-                ApiResponseMessageMapper.GetHttpStatusCode(result.ResultCode),
-                _responseFactory.Error(
-                    result.ResultCode,
-                    ApiResponseMessageMapper.GetMessageKey(result.ResultCode)));
+            return CreateResponse(
+                result.ResultCode,
+                result.MessageKey,
+                result.Data);
         }
 
-        [HttpGet("{buildingConfigurationId:long}")]
-        public async Task<IActionResult> GetById(
-            long buildingConfigurationId,
-            [FromQuery] bool includeDeleted = false)
-        {
-            var result = await _service.GetByIdAsync(
-                buildingConfigurationId,
-                includeDeleted);
-
-            if (result.ResultCode == 200)
-            {
-                return Ok(_responseFactory.Success(
-                    200,
-                    "Common.GetSuccessfully",
-                    result.Data));
-            }
-
-            return StatusCode(
-                ApiResponseMessageMapper.GetHttpStatusCode(result.ResultCode),
-                _responseFactory.Error(
-                    result.ResultCode,
-                    ApiResponseMessageMapper.GetMessageKey(result.ResultCode)));
-        }
-
-        [HttpPost]
-        public async Task<IActionResult> Create(
-            [FromBody] BuildingConfigurationCreateRequest request)
-        {
-            var userId = _currentUser.UserId;
-
-            if (!userId.HasValue)
-            {
-                return Unauthorized(
-                    _responseFactory.Error(401, "Common.Unauthorized"));
-            }
-
-            if (userId.Value <= 0 || userId.Value > int.MaxValue)
-            {
-                return BadRequest(
-                    _responseFactory.Error(400, "Common.InvalidUserId"));
-            }
-
-            var result = await _service.AddAsync(request, (int)userId.Value);
-
-            if (result.ResultCode == 200)
-            {
-                return Ok(_responseFactory.Success(
-                    200,
-                    "Common.CreatedSuccessfully",
-                    result.Data));
-            }
-
-            return StatusCode(
-                ApiResponseMessageMapper.GetHttpStatusCode(result.ResultCode),
-                _responseFactory.Error(
-                    result.ResultCode,
-                    ApiResponseMessageMapper.GetMessageKey(result.ResultCode)));
-        }
-
-        [HttpPut("{buildingConfigurationId:long}")]
-        public async Task<IActionResult> Update(
-            long buildingConfigurationId,
-            [FromBody] BuildingConfigurationUpdateRequest request)
-        {
-            var userId = _currentUser.UserId;
-
-            if (!userId.HasValue)
-            {
-                return Unauthorized(
-                    _responseFactory.Error(401, "Common.Unauthorized"));
-            }
-
-            if (userId.Value <= 0 || userId.Value > int.MaxValue)
-            {
-                return BadRequest(
-                    _responseFactory.Error(400, "Common.InvalidUserId"));
-            }
-
-            var result = await _service.EditAsync(
-                buildingConfigurationId,
-                request,
-                (int)userId.Value);
-
-            if (result.ResultCode == 200)
-            {
-                return Ok(_responseFactory.Success(
-                    200,
-                    "Common.UpdatedSuccessfully",
-                    result.Data));
-            }
-
-            return StatusCode(
-                ApiResponseMessageMapper.GetHttpStatusCode(result.ResultCode),
-                _responseFactory.Error(
-                    result.ResultCode,
-                    ApiResponseMessageMapper.GetMessageKey(result.ResultCode)));
-        }
-
-        [HttpDelete("{buildingConfigurationId:long}")]
-        public async Task<IActionResult> Delete(long buildingConfigurationId)
-        {
-            var userId = _currentUser.UserId;
-
-            if (!userId.HasValue)
-            {
-                return Unauthorized(
-                    _responseFactory.Error(401, "Common.Unauthorized"));
-            }
-
-            if (userId.Value <= 0 || userId.Value > int.MaxValue)
-            {
-                return BadRequest(
-                    _responseFactory.Error(400, "Common.InvalidUserId"));
-            }
-
-            var result = await _service.DeleteAsync(
-                buildingConfigurationId,
-                (int)userId.Value);
-
-            if (result.ResultCode == 200)
-            {
-                return Ok(_responseFactory.Success<object>(
-                    200,
-                    "Common.DeletedSuccessfully"));
-            }
-
-            return StatusCode(
-                ApiResponseMessageMapper.GetHttpStatusCode(result.ResultCode),
-                _responseFactory.Error(
-                    result.ResultCode,
-                    ApiResponseMessageMapper.GetMessageKey(result.ResultCode)));
-        }
-
-        [HttpPost("BulkSave")]
+        [HttpPost("bulk-save")]
         public async Task<IActionResult> BulkSave(
             [FromBody] BuildingConfigurationBulkSaveRequest request)
         {
-            var userId = _currentUser.UserId;
-
-            if (!userId.HasValue)
-            {
-                return Unauthorized(
-                    _responseFactory.Error(401, "Common.Unauthorized"));
-            }
-
-            if (userId.Value <= 0 || userId.Value > int.MaxValue)
-            {
-                return BadRequest(
-                    _responseFactory.Error(400, "Common.InvalidUserId"));
-            }
-
             var result = await _service.BulkSaveAsync(
                 request,
-                userId.Value);
+                _currentUser.UserId ?? 0);
 
-            if (result.Code == 200)
+            return CreateResponse(
+                result.ResultCode,
+                result.MessageKey);
+        }
+
+        [HttpDelete("{id:long}")]
+        public async Task<IActionResult> Delete(long id)
+        {
+            var result = await _service.DeleteAsync(
+                id,
+                _currentUser.UserId ?? 0);
+
+            return CreateResponse(
+                result.ResultCode,
+                result.MessageKey);
+        }
+
+        private IActionResult CreateResponse(
+            int resultCode,
+            string messageKey,
+            object? data = null)
+        {
+            if (resultCode >= 200 && resultCode < 300)
             {
-                return Ok(_responseFactory.Success<object>(
-                    200,
-                    result.MessageKey,
-                    null));
+                return StatusCode(
+                    resultCode,
+                    _responseFactory.Success(
+                        resultCode,
+                        messageKey,
+                        data));
             }
 
             return StatusCode(
-                ApiResponseMessageMapper.GetHttpStatusCode(result.Code),
-                _responseFactory.Error(result.Code, result.MessageKey));
+                GetHttpStatusCode(resultCode),
+                _responseFactory.Error(
+                    resultCode,
+                    messageKey));
+        }
+
+        private static int GetHttpStatusCode(int resultCode)
+        {
+            return resultCode switch
+            {
+                400 => StatusCodes.Status400BadRequest,
+                401 => StatusCodes.Status401Unauthorized,
+                403 => StatusCodes.Status403Forbidden,
+                404 => StatusCodes.Status404NotFound,
+                409 => StatusCodes.Status409Conflict,
+                422 => StatusCodes.Status422UnprocessableEntity,
+                _ => StatusCodes.Status500InternalServerError
+            };
         }
     }
 }

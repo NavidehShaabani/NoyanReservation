@@ -252,53 +252,65 @@
   <data name="Building.InvalidId" xml:space="preserve">
     <value>Invalid building ID.</value>
   </data>
-  <data name="BuildingConfigurations.BuildingNotFound" xml:space="preserve">
-    <value>The specified building was not found.</value>
+  <data name="BuildingConfiguration.AlreadyExists" xml:space="preserve">
+    <value>Configuration already exists for this building.</value>
   </data>
-  <data name="BuildingConfigurations.BulkSaveSuccessfully" xml:space="preserve">
-    <value>Building configuration data was saved successfully.</value>
+  <data name="BuildingConfiguration.AlreadyExistsForBuilding" xml:space="preserve">
+    <value>Configuration already exists for one or more buildings.</value>
   </data>
-  <data name="BuildingConfigurations.Conflict" xml:space="preserve">
-    <value>The operation could not be completed due to a data conflict.</value>
+  <data name="BuildingConfiguration.BuildingNotFound" xml:space="preserve">
+    <value>One or more buildings were not found.</value>
   </data>
-  <data name="BuildingConfigurations.DuplicateItems" xml:space="preserve">
-    <value>Duplicate items were found in the request.</value>
+  <data name="BuildingConfiguration.BulkSaveSuccessfully" xml:space="preserve">
+    <value>Bulk save completed successfully.</value>
   </data>
-  <data name="BuildingConfigurations.InvalidAboveGroundFloorCount" xml:space="preserve">
-    <value>The above-ground floor count cannot be negative.</value>
+  <data name="BuildingConfiguration.ConfigurationNotFound" xml:space="preserve">
+    <value>Building configuration not found.</value>
   </data>
-  <data name="BuildingConfigurations.InvalidBasementFloorCount" xml:space="preserve">
-    <value>The basement floor count cannot be negative.</value>
+  <data name="BuildingConfiguration.Conflict" xml:space="preserve">
+    <value>The submitted data conflicts with existing records.</value>
   </data>
-  <data name="BuildingConfigurations.InvalidBuildingId" xml:space="preserve">
-    <value>The building ID is invalid.</value>
+  <data name="BuildingConfiguration.CreatedSuccessfully" xml:space="preserve">
+    <value>Configuration created successfully.</value>
   </data>
-  <data name="BuildingConfigurations.InvalidConfigurationId" xml:space="preserve">
-    <value>The building configuration ID is invalid.</value>
+  <data name="BuildingConfiguration.DeletedSuccessfully" xml:space="preserve">
+    <value>Configuration deleted successfully.</value>
   </data>
-  <data name="BuildingConfigurations.InvalidData" xml:space="preserve">
-    <value>The submitted bulk data is invalid.</value>
+  <data name="BuildingConfiguration.DuplicateBuildingInRequest" xml:space="preserve">
+    <value>Duplicate building configuration in request.</value>
   </data>
-  <data name="BuildingConfigurations.InvalidDefaultUnitsPerFloor" xml:space="preserve">
-    <value>The default number of units per floor must be at least one.</value>
+  <data name="BuildingConfiguration.DuplicateConfigurationIds" xml:space="preserve">
+    <value>Duplicate configuration IDs in request.</value>
   </data>
-  <data name="BuildingConfigurations.InvalidElevatorCount" xml:space="preserve">
-    <value>The elevator count cannot be negative.</value>
+  <data name="BuildingConfiguration.EmptyItems" xml:space="preserve">
+    <value>No records supplied.</value>
   </data>
-  <data name="BuildingConfigurations.InvalidGroundFloorCount" xml:space="preserve">
-    <value>The ground floor count is invalid.</value>
+  <data name="BuildingConfiguration.GetListSuccessfully" xml:space="preserve">
+    <value>Configurations retrieved successfully.</value>
   </data>
-  <data name="BuildingConfigurations.InvalidQueryRequest" xml:space="preserve">
-    <value>The building configuration query request is invalid.</value>
+  <data name="BuildingConfiguration.GetSuccessfully" xml:space="preserve">
+    <value>Configuration retrieved successfully.</value>
   </data>
-  <data name="BuildingConfigurations.InvalidStaircaseCount" xml:space="preserve">
-    <value>The staircase count cannot be negative.</value>
+  <data name="BuildingConfiguration.InvalidBuildingId" xml:space="preserve">
+    <value>Invalid building ID.</value>
   </data>
-  <data name="BuildingConfigurations.InvalidUnitLetter" xml:space="preserve">
-    <value>The unit numbering start or end letter is invalid.</value>
+  <data name="BuildingConfiguration.InvalidConfigurationId" xml:space="preserve">
+    <value>Invalid building configuration ID.</value>
   </data>
-  <data name="BuildingConfigurations.InvalidUnitNumberPattern" xml:space="preserve">
-    <value>The unit numbering pattern is invalid.</value>
+  <data name="BuildingConfiguration.InvalidCount" xml:space="preserve">
+    <value>Floor, staircase, elevator, and unit counts cannot be negative.</value>
+  </data>
+  <data name="BuildingConfiguration.InvalidData" xml:space="preserve">
+    <value>Invalid building configuration data.</value>
+  </data>
+  <data name="BuildingConfiguration.InvalidNamingType" xml:space="preserve">
+    <value>Invalid floor or unit naming type.</value>
+  </data>
+  <data name="BuildingConfiguration.InvalidUnitLetter" xml:space="preserve">
+    <value>Unit start or end letter must contain exactly one character.</value>
+  </data>
+  <data name="BuildingConfiguration.UpdatedSuccessfully" xml:space="preserve">
+    <value>Configuration updated successfully.</value>
   </data>
   <data name="BuildingElevator.AddSuccess" xml:space="preserve">
     <value>Elevator created successfully.</value>

@@ -1,12 +1,15 @@
-﻿
-using TowerApi.Models.BuildingConfiguration;
-using TowerApi.Repositories.BuildingConfiguration;
+﻿using TowerApi.Models.BuildingConfigurations;
+using TowerApi.Repositories.BuildingConfigurations;
 
-namespace TowerApi.Services.BuildingConfiguration
+namespace TowerApi.Services.BuildingConfigurations
 {
     public class BuildingConfigurationService
         : IBuildingConfigurationService
     {
+        private const int SuccessCode = 200;
+        private const int CreatedCode = 201;
+        private const int InvalidInputCode = 400;
+
         private readonly IBuildingConfigurationRepository _repository;
 
         public BuildingConfigurationService(
@@ -15,335 +18,330 @@ namespace TowerApi.Services.BuildingConfiguration
             _repository = repository;
         }
 
-        public async Task<(
-            int ResultCode,
-            string MessageKey,
-            object? Data)>
-            GetListAsync(BuildingConfigurationQueryRequest request)
+        public async Task<(int ResultCode, string MessageKey, object? Data)> AddAsync(
+            BuildingConfigurationCreateRequest request,
+            long currentUserId)
         {
-            if (request == null)
-                return (400, "BuildingConfigurations.InvalidQueryRequest", null);
+            var userId = ValidateUserId(currentUserId);
 
-            if (request.PageNumber < 1 ||
-                request.PageSize < 1 ||
-                request.PageSize > 500)
+            if (userId is null)
+                return (InvalidInputCode, "Common.InvalidUserId", null);
+
+            var validation = ValidateCreateRequest(request);
+
+            if (validation is not null)
+                return (InvalidInputCode, validation, null);
+
+            var result = await _repository.AddAsync(request, userId.Value);
+
+            return (
+                result.ResultCode,
+                GetMessageKey(result.ResultCode, "Add"),
+                result.Data);
+        }
+
+        public async Task<(int ResultCode, string MessageKey)> EditAsync(
+            long id,
+            BuildingConfigurationUpdateRequest request,
+            long currentUserId)
+        {
+            var userId = ValidateUserId(currentUserId);
+
+            if (userId is null)
+                return (InvalidInputCode, "Common.InvalidUserId");
+
+            if (id <= 0)
+                return (InvalidInputCode, "BuildingConfiguration.InvalidId");
+
+            var validation = ValidateUpdateRequest(request);
+
+            if (validation is not null)
+                return (InvalidInputCode, validation);
+
+            var resultCode = await _repository.EditAsync(
+                id,
+                request,
+                userId.Value);
+
+            return (
+                resultCode,
+                GetMessageKey(resultCode, "Edit"));
+        }
+
+        public async Task<(int ResultCode, string MessageKey)> DeleteAsync(
+            long id,
+            long currentUserId)
+        {
+            var userId = ValidateUserId(currentUserId);
+
+            if (userId is null)
+                return (InvalidInputCode, "Common.InvalidUserId");
+
+            if (id <= 0)
+                return (InvalidInputCode, "BuildingConfiguration.InvalidId");
+
+            var resultCode = await _repository.DeleteAsync(
+                id,
+                userId.Value);
+
+            return (
+                resultCode,
+                GetMessageKey(resultCode, "Delete"));
+        }
+
+        public async Task<(int ResultCode, string MessageKey, object? Data)> GetByIdAsync(
+            long id)
+        {
+            if (id <= 0)
             {
-                return (400, "Common.InvalidPaginationParameters", null);
+                return (
+                    InvalidInputCode,
+                    "BuildingConfiguration.InvalidId",
+                    null);
             }
 
-            if (request.BuildingId.HasValue &&
-                request.BuildingId.Value <= 0)
+            var result = await _repository.GetByIdAsync(id);
+
+            return (
+                result.ResultCode,
+                GetMessageKey(result.ResultCode, "GetById"),
+                result.Data);
+        }
+
+        public async Task<(int ResultCode, string MessageKey, object? Data)> GetListAsync(
+            BuildingConfigurationQueryRequest request)
+        {
+            if (request is null)
             {
-                return (400, "BuildingConfigurations.InvalidBuildingId", null);
+                return (
+                    InvalidInputCode,
+                    "Common.InvalidInput",
+                    null);
+            }
+
+            if (request.BuildingId.HasValue && request.BuildingId.Value <= 0)
+            {
+                return (
+                    InvalidInputCode,
+                    "Building.InvalidId",
+                    null);
             }
 
             var result = await _repository.GetListAsync(request);
 
             return (
                 result.ResultCode,
-                result.ResultMessage,
-                result.Data
-            );
+                GetMessageKey(result.ResultCode, "GetList"),
+                result.Data);
         }
 
-        public async Task<(
-            int ResultCode,
-            string MessageKey,
-            object? Data)>
-            GetByIdAsync(
-                long buildingConfigurationId,
-                bool includeDeleted)
+        public async Task<(int ResultCode, string MessageKey)> BulkSaveAsync(
+            BuildingConfigurationBulkSaveRequest request,
+            long currentUserId)
         {
-            if (buildingConfigurationId <= 0)
+            var userId = ValidateUserId(currentUserId);
+
+            if (userId is null)
+                return (InvalidInputCode, "Common.InvalidUserId");
+
+            if (request?.Items is null || request.Items.Count == 0)
             {
                 return (
-                    400,
-                    "BuildingConfigurations.InvalidConfigurationId",
-                    null
-                );
+                    InvalidInputCode,
+                    "BuildingConfiguration.EmptyBulkItems");
             }
 
-            var result = await _repository.GetByIdAsync(
-                buildingConfigurationId,
-                includeDeleted);
+            // تکرار BuildingId در رکوردهای جدید
+            var duplicateNewBuildings = request.Items
+                .Where(x => !x.BuildingConfigurationId.HasValue ||
+                            x.BuildingConfigurationId.Value == 0)
+                .GroupBy(x => x.BuildingId)
+                .Any(g => g.Count() > 1);
 
-            return (
-                result.ResultCode,
-                result.ResultMessage,
-                result.Data
-            );
-        }
-
-        public async Task<(
-            int ResultCode,
-            string MessageKey,
-            object? Data)>
-            AddAsync(
-                BuildingConfigurationCreateRequest request,
-                int userId)
-        {
-            if (request == null)
-                return (400, "Common.InvalidRequest", null);
-
-            if (userId <= 0)
-                return (401, "Common.Unauthorized", null);
-
-            if (!ValidateRequest(request, out var messageKey))
-                return (400, messageKey, null);
-
-            var result = await _repository.AddAsync(request, userId);
-
-            return (
-                result.ResultCode,
-                result.ResultMessage,
-                result.Data
-            );
-        }
-
-        public async Task<(
-            int ResultCode,
-            string MessageKey,
-            object? Data)>
-            EditAsync(
-                long buildingConfigurationId,
-                BuildingConfigurationUpdateRequest request,
-                int userId)
-        {
-            if (buildingConfigurationId <= 0)
+            if (duplicateNewBuildings)
             {
                 return (
-                    400,
-                    "BuildingConfigurations.InvalidConfigurationId",
-                    null
-                );
+                    409,
+                    "BuildingConfiguration.DuplicateBuildingInRequest");
             }
 
-            if (request == null)
-                return (400, "Common.InvalidRequest", null);
+            // تکرار شناسه تنظیمات در درخواست
+            var duplicateConfigurationIds = request.Items
+                .Where(x => x.BuildingConfigurationId.GetValueOrDefault() > 0)
+                .GroupBy(x => x.BuildingConfigurationId)
+                .Any(g => g.Count() > 1);
 
-            if (userId <= 0)
-                return (401, "Common.Unauthorized", null);
-
-            if (!ValidateRequest(request, out var messageKey))
-                return (400, messageKey, null);
-
-            var result = await _repository.EditAsync(
-                buildingConfigurationId,
-                request,
-                userId);
-
-            return (
-                result.ResultCode,
-                result.ResultMessage,
-                result.Data
-            );
-        }
-
-        public async Task<(int ResultCode, string MessageKey)>
-            DeleteAsync(
-                long buildingConfigurationId,
-                int userId)
-        {
-            if (buildingConfigurationId <= 0)
+            if (duplicateConfigurationIds)
             {
                 return (
-                    400,
-                    "BuildingConfigurations.InvalidConfigurationId"
-                );
-            }
-
-            if (userId <= 0)
-                return (401, "Common.Unauthorized");
-
-            var result = await _repository.DeleteAsync(
-                buildingConfigurationId,
-                userId);
-
-            return (
-                result.ResultCode,
-                result.ResultMessage
-            );
-        }
-
-        public async Task<BuildingConfigurationBulkServiceResult>
-            BulkSaveAsync(
-                BuildingConfigurationBulkSaveRequest request,
-                long currentUserId)
-        {
-            if (request?.Items == null || request.Items.Count == 0)
-            {
-                return new BuildingConfigurationBulkServiceResult
-                {
-                    Code = 400,
-                    MessageKey = "BuildingConfigurations.InvalidData"
-                };
-            }
-
-            if (currentUserId <= 0 || currentUserId > int.MaxValue)
-            {
-                return new BuildingConfigurationBulkServiceResult
-                {
-                    Code = 400,
-                    MessageKey = "Common.InvalidUserId"
-                };
+                    409,
+                    "BuildingConfiguration.DuplicateConfigurationIds");
             }
 
             foreach (var item in request.Items)
             {
-                if (item.BuildingId <= 0)
-                {
-                    return InvalidBulkData(
-                        "BuildingConfigurations.InvalidBuildingId");
-                }
+                var validation = ValidateBulkItem(item);
 
-                if (item.BuildingConfigurationId < 0)
-                {
-                    return InvalidBulkData(
-                        "BuildingConfigurations.InvalidConfigurationId");
-                }
-
-                if (!ValidateRequest(item, out var messageKey))
-                    return InvalidBulkData(messageKey);
+                if (validation is not null)
+                    return (InvalidInputCode, validation);
             }
 
-            var duplicateIds = request.Items
-                .Where(x =>
-                    x.BuildingConfigurationId.HasValue &&
-                    x.BuildingConfigurationId.Value > 0)
-                .GroupBy(x => x.BuildingConfigurationId!.Value)
-                .Any(g => g.Count() > 1);
-
-            var duplicateBuildings = request.Items
-                .GroupBy(x => x.BuildingId)
-                .Any(g => g.Count() > 1);
-
-            if (duplicateIds || duplicateBuildings)
-            {
-                return InvalidBulkData(
-                    "BuildingConfigurations.DuplicateItems");
-            }
-
-            var result = await _repository.BulkSaveAsync(
+            var resultCode = await _repository.BulkSaveAsync(
                 request.Items,
-                currentUserId);
+                userId.Value);
 
-            return new BuildingConfigurationBulkServiceResult
-            {
-                Code = result.ResultCode,
-                MessageKey = result.ResultCode switch
-                {
-                    200 => "BuildingConfigurations.BulkSaveSuccessfully",
-                    201 => "BuildingConfigurations.BulkSaveSuccessfully",
-                    400 => "BuildingConfigurations.InvalidData",
-                    404 => "BuildingConfigurations.BuildingNotFound",
-                    409 => "BuildingConfigurations.Conflict",
-                    _ => "Common.SystemError"
-                }
-            };
+            return (
+                resultCode,
+                GetMessageKey(resultCode, "BulkSave"));
         }
 
-        private static bool ValidateRequest(
-            BuildingConfigurationBulkItem request,
-            out string messageKey)
+        private static int? ValidateUserId(long currentUserId)
         {
-            messageKey = string.Empty;
+            if (currentUserId <= 0 || currentUserId > int.MaxValue)
+                return null;
+
+            return (int)currentUserId;
+        }
+
+        private static string? ValidateCreateRequest(
+            BuildingConfigurationCreateRequest? request)
+        {
+            if (request is null)
+                return "Common.InvalidInput";
 
             if (request.BuildingId <= 0)
+                return "Building.InvalidId";
+
+            return ValidateConfigurationValues(
+                request.BasementFloorCount,
+                request.GroundFloorCount,
+                request.AboveGroundFloorCount,
+                request.StaircaseCount,
+                request.ElevatorCount,
+                request.DefaultUnitsPerFloor,
+                request.FloorNamingType,
+                request.UnitNamingType,
+                request.UnitLetterStart,
+                request.UnitLetterEnd);
+        }
+
+        private static string? ValidateUpdateRequest(
+            BuildingConfigurationUpdateRequest? request)
+        {
+            if (request is null)
+                return "Common.InvalidInput";
+
+            return ValidateConfigurationValues(
+                request.BasementFloorCount,
+                request.GroundFloorCount,
+                request.AboveGroundFloorCount,
+                request.StaircaseCount,
+                request.ElevatorCount,
+                request.DefaultUnitsPerFloor,
+                request.FloorNamingType,
+                request.UnitNamingType,
+                request.UnitLetterStart,
+                request.UnitLetterEnd);
+        }
+
+        private static string? ValidateBulkItem(
+            BuildingConfigurationBulkItem? item)
+        {
+            if (item is null)
+                return "Common.InvalidInput";
+
+            if (item.BuildingConfigurationId.HasValue &&
+                item.BuildingConfigurationId.Value < 0)
             {
-                messageKey =
-                    "BuildingConfigurations.InvalidBuildingId";
+                return "BuildingConfiguration.InvalidId";
             }
-            else if (request.BasementFloorCount < 0)
+
+            if (item.BuildingId <= 0)
+                return "Building.InvalidId";
+
+            return ValidateConfigurationValues(
+                item.BasementFloorCount,
+                item.GroundFloorCount,
+                item.AboveGroundFloorCount,
+                item.StaircaseCount,
+                item.ElevatorCount,
+                item.DefaultUnitsPerFloor,
+                item.FloorNamingType,
+                item.UnitNamingType,
+                item.UnitLetterStart,
+                item.UnitLetterEnd);
+        }
+
+        private static string? ValidateConfigurationValues(
+            int basementFloorCount,
+            int groundFloorCount,
+            int aboveGroundFloorCount,
+            int staircaseCount,
+            int elevatorCount,
+            int defaultUnitsPerFloor,
+            int floorNamingType,
+            int unitNamingType,
+            string? unitLetterStart,
+            string? unitLetterEnd)
+        {
+            if (basementFloorCount < 0 ||
+                groundFloorCount < 0 ||
+                aboveGroundFloorCount < 0 ||
+                staircaseCount < 0 ||
+                elevatorCount < 0 ||
+                defaultUnitsPerFloor < 0)
             {
-                messageKey =
-                    "BuildingConfigurations.InvalidBasementFloorCount";
+                return "BuildingConfiguration.InvalidCount";
             }
-            else if (request.GroundFloorCount < 0)
-            {
-                messageKey =
-                    "BuildingConfigurations.InvalidGroundFloorCount";
-            }
-            else if (request.AboveGroundFloorCount < 0)
-            {
-                messageKey =
-                    "BuildingConfigurations.InvalidAboveGroundFloorCount";
-            }
-            else if (request.StaircaseCount < 0)
-            {
-                messageKey =
-                    "BuildingConfigurations.InvalidStaircaseCount";
-            }
-            else if (request.ElevatorCount < 0)
-            {
-                messageKey =
-                    "BuildingConfigurations.InvalidElevatorCount";
-            }
-            else if (request.DefaultUnitsPerFloor < 1)
-            {
-                messageKey =
-                    "BuildingConfigurations.InvalidDefaultUnitsPerFloor";
-            }
-            //else if (string.IsNullOrWhiteSpace(request.UnitNumberPattern) ||
-            //         request.UnitNumberPattern.Length > 100)
+
+            //if (floorNamingType is not (1 or 2 or 3) ||
+            //    unitNamingType is not (1 or 2 or 3))
             //{
-            //    messageKey =
-            //        "BuildingConfigurations.InvalidUnitNumberPattern";
+            //    return "BuildingConfiguration.InvalidNamingType";
             //}
-            else if (request.UnitLetterStart?.Length > 1 ||
-                     request.UnitLetterEnd?.Length > 1)
+
+            if (!IsValidLetter(unitLetterStart) ||
+                !IsValidLetter(unitLetterEnd))
             {
-                messageKey =
-                    "BuildingConfigurations.InvalidUnitLetter";
+                return "BuildingConfiguration.InvalidUnitLetter";
             }
 
-            return string.IsNullOrEmpty(messageKey);
+            return null;
         }
 
-        private static bool ValidateRequest(
-    BuildingConfigurationCreateRequest request,
-    out string messageKey)
+        private static bool IsValidLetter(string? value)
         {
-            messageKey = string.Empty;
-
-            if (request.BuildingId <= 0)
-                messageKey = "BuildingConfigurations.InvalidBuildingId";
-
-            else if (request.BasementFloorCount < 0)
-                messageKey = "BuildingConfigurations.InvalidBasementFloorCount";
-
-            else if (request.GroundFloorCount < 0)
-                messageKey = "BuildingConfigurations.InvalidGroundFloorCount";
-
-            else if (request.AboveGroundFloorCount < 0)
-                messageKey = "BuildingConfigurations.InvalidAboveGroundFloorCount";
-
-            else if (request.StaircaseCount < 0)
-                messageKey = "BuildingConfigurations.InvalidStaircaseCount";
-
-            else if (request.ElevatorCount < 0)
-                messageKey = "BuildingConfigurations.InvalidElevatorCount";
-
-            else if (request.DefaultUnitsPerFloor < 1)
-                messageKey = "BuildingConfigurations.InvalidDefaultUnitsPerFloor";
-
-            //else if (string.IsNullOrWhiteSpace(request.UnitNumberPattern) ||
-            //         request.UnitNumberPattern.Length > 100)
-            //    messageKey = "BuildingConfigurations.InvalidUnitNumberPattern";
-
-            else if (request.UnitLetterStart?.Length > 1 ||
-                     request.UnitLetterEnd?.Length > 1)
-                messageKey = "BuildingConfigurations.InvalidUnitLetter";
-
-            return string.IsNullOrEmpty(messageKey);
+            return string.IsNullOrEmpty(value) || value.Length == 1;
         }
 
-        private static BuildingConfigurationBulkServiceResult
-            InvalidBulkData(string messageKey)
+        private static string GetMessageKey(
+            int resultCode,
+            string operation)
         {
-            return new BuildingConfigurationBulkServiceResult
+            if (resultCode == 200 || resultCode == 201)
             {
-                Code = 400,
-                MessageKey = messageKey
+                return operation switch
+                {
+                    "Add" => "BuildingConfiguration.CreatedSuccessfully",
+                    "Edit" => "BuildingConfiguration.UpdatedSuccessfully",
+                    "Delete" => "BuildingConfiguration.DeletedSuccessfully",
+                    "GetById" => "BuildingConfiguration.GetSuccessfully",
+                    "GetList" => "BuildingConfiguration.GetListSuccessfully",
+                    "BulkSave" => "BuildingConfiguration.BulkSaveSuccessfully",
+                    _ => "Common.OperationSuccessfully"
+                };
+            }
+
+            return resultCode switch
+            {
+                400 => "Common.InvalidInput",
+                404 => operation == "Add"
+                    ? "BuildingConfiguration.BuildingNotFound"
+                    : "BuildingConfiguration.ConfigurationNotFound",
+                409 => operation == "Add"
+                    ? "BuildingConfiguration.AlreadyExists"
+                    : "BuildingConfiguration.Conflict",
+                _ => "Common.InternalServerError"
             };
         }
     }
