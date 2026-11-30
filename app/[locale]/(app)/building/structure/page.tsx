@@ -1,4 +1,8 @@
 "use client";
+import { useState, useEffect, useContext } from "react";
+import { apiUrl } from "@/lib/api/config";
+import { AuthContext } from "@/context/AuthProvider";
+import type { BuildingDraft } from "@/components/custom/building/SingleBuildingFields";
 import { useRouter } from "next/navigation";
 import PageCard from "@/components/custom/PageCard";
 import PageHeader from "@/components/custom/PageHeader";
@@ -13,6 +17,7 @@ import {
 import VerticalStepper from "@/components/custom/VerticalStepper";
 import { Button } from "@/components/ui/button";
 import InsetPanel from "@/components/custom/InsetPanel";
+import BuildingSelector from "@/components/custom/building/BuildingSelector";
 type locale = "fa" | "en";
 export default function Structure() {
   const router = useRouter();
@@ -22,8 +27,95 @@ export default function Structure() {
     "buildingStructure.physicalStructureGuide",
   );
   const t_building = useTranslations("building");
+  const { token, isAuthReady, user } = useContext(AuthContext);
+  const [orgType, setOrgType] = useState<number | null>(null);
+  const [buildings, setBuildings] = useState<BuildingDraft[]>([]);
+  const [selectedBuildingId, setSelectedBuildingId] = useState<number | null>(
+    null,
+  );
+  const [isLoading, setIsLoading] = useState(true);
+
+  const selectedBuilding = buildings.find(
+    (building) => building.buildingId === selectedBuildingId,
+  );
+
+  useEffect(() => {
+    if (!isAuthReady || !token || !user?.orgId) return;
+
+    const getOrgData = async () => {
+      try {
+        setIsLoading(true);
+
+        // دریافت اطلاعات سازمان
+        const orgResponse = await fetch(
+          apiUrl(`/api/Organizations?orgId=${user.orgId}`),
+          {
+            method: "GET",
+            credentials: "include",
+            headers: {
+              Authorization: `Bearer ${token}`,
+            },
+          },
+        );
+
+        if (!orgResponse.ok) {
+          throw new Error("Failed to load organization");
+        }
+
+        const orgResult = await orgResponse.json();
+        const orgData = orgResult.data?.[0];
+
+        if (!orgData) {
+          throw new Error("ORGANIZATION_NOT_FOUND");
+        }
+
+        setOrgType(orgData.orgType);
+
+        // دریافت ساختمان‌های سازمان
+        const buildingResponse = await fetch(
+          apiUrl(`/api/Buildings/by-org/${user.orgId}`),
+          {
+            method: "GET",
+            credentials: "include",
+            headers: {
+              Authorization: `Bearer ${token}`,
+            },
+          },
+        );
+
+        if (!buildingResponse.ok) {
+          throw new Error("Failed to load buildings");
+        }
+
+        const buildingResult = await buildingResponse.json();
+
+        const buildingList: BuildingDraft[] = buildingResult.data.map(
+          (item: BuildingDraft) => ({
+            buildingId: item.buildingId,
+            buildingName: item.buildingName,
+            buildingAddress: item.buildingAddress,
+            buildingDescription: item.buildingDescription,
+          }),
+        );
+
+        setBuildings(buildingList);
+
+        // ساختمان مستقل: انتخاب خودکار
+        if (orgData.orgType === 1001 && buildingList.length > 0) {
+          setSelectedBuildingId(buildingList[0].buildingId);
+        }
+      } catch (error) {
+        console.error("Failed to load structure data:", error);
+      } finally {
+        setIsLoading(false);
+      }
+    };
+
+    getOrgData();
+  }, [isAuthReady, token, user?.orgId]);
+
   return (
-    <div className="mx-2 md:ms-0 mb-2 flex min-h-0 flex-1 flex-col">
+    <div className="mx-2 mb-2 flex min-h-0 flex-1 flex-col md:ms-0">
       <PageCard contentClassName="gap-y-4 p-8 md:p-12">
         <PageHeader
           title={t("title")}
@@ -31,83 +123,235 @@ export default function Structure() {
           icon={<Building2 className="size-5" />}
           backHref="/building"
           backLabel={t_building("backToBuildings")}
-          className="mb-4 "
+          className="mb-4"
         />
 
-        <InsetPanel className="p-4">
-          <VerticalStepper
-            steps={[
-              {
-                title: t_setupGuide("steps.floors.title"),
-                description: t_setupGuide("steps.floors.description"),
-                icon: <Layers className="size-5 text-primary" />,
-                action: (
-                  <Button
-                    size="sm"
-                    variant="outline"
-                    onClick={() => router.push(`/${locale}/building/edit`)}
-                  >
-                    <Pencil className="size-3.5" />
-                    {t_setupGuide("actions.manage")}
-                  </Button>
-                ),
-              },
-              {
-                title: t_setupGuide("steps.staircases.title"),
-                description: t_setupGuide("steps.staircases.description"),
-                icon: <DoorStairwell className="size-5 text-primary" />,
-                action: (
-                  <Button
-                    size="sm"
-                    variant="outline"
-                    onClick={() => router.push(`/${locale}/building/edit`)}
-                  >
-                    <Pencil className="size-3.5" />
-                    {t_setupGuide("actions.manage")}
-                  </Button>
-                ),
-              },
-              {
-                title: t_setupGuide("steps.elevators.title"),
-                description: t_setupGuide("steps.elevators.description"),
-                icon: (
-                  <img
-                    src="/images/icons/elevator.svg"
-                    alt=""
-                    className="h-5 w-5 object-contain"
-                  />
-                ),
-                action: (
-                  <Button
-                    size="sm"
-                    variant="outline"
-                    onClick={() => router.push(`/${locale}/building/edit`)}
-                  >
-                    <Pencil className="size-3.5" />
-                    {t_setupGuide("actions.manage")}
-                  </Button>
-                ),
-              },
+        {isLoading ? (
+          <div className="space-y-3">
+            <div className="h-20 animate-pulse rounded-xl bg-muted/50" />
+            <div className="h-32 animate-pulse rounded-xl bg-muted/50" />
+          </div>
+        ) : (
+          <>
+            {/* انتخاب ساختمان در مجتمع‌ها */}
+            {orgType === 1002 && (
+              <BuildingSelector
+                buildings={buildings}
+                selectedBuildingId={selectedBuildingId}
+                onChange={setSelectedBuildingId}
+              />
+            )}
 
-              {
-                title: t_setupGuide("steps.units.title"),
-                description: t_setupGuide("steps.units.description"),
-                icon: <DoorClosed className="size-5 text-primary" />,
-                action: (
-                  <Button
-                    size="sm"
-                    variant="outline"
-                    onClick={() => router.push(`/${locale}/building/edit`)}
-                  >
-                    <Pencil className="size-3.5" />
-                    {t_setupGuide("actions.manage")}
-                  </Button>
-                ),
-              },
-            ]}
-          />
-        </InsetPanel>
+            {/* نمایش مشخصات ساختمان انتخاب‌شده */}
+            {selectedBuilding && (
+              <InsetPanel className="flex items-center gap-3 p-4">
+                <div className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                  <Building2 className="size-5" />
+                </div>
+
+                <div className="min-w-0">
+                  {/* <p className="text-xs text-muted-foreground">
+                    {t("buildingSelector.buildingLabel")}
+                  </p> */}
+
+                  <p className="mt-1 truncate text-sm font-semibold">
+                    {selectedBuilding.buildingName}
+                  </p>
+
+                  {selectedBuilding.buildingAddress && (
+                    <p className="mt-1 text-xs text-muted-foreground">
+                      {selectedBuilding.buildingAddress}
+                    </p>
+                  )}
+                </div>
+              </InsetPanel>
+            )}
+
+            {/* مراحل تنظیم ساختار فقط پس از انتخاب ساختمان */}
+            {selectedBuildingId !== null && (
+              <InsetPanel className="p-4">
+                <VerticalStepper
+                  steps={[
+                    {
+                      title: t_setupGuide("steps.floors.title"),
+                      description: t_setupGuide("steps.floors.description"),
+                      icon: <Layers className="size-5 text-primary" />,
+                      action: (
+                        <Button
+                          size="sm"
+                          variant="outline"
+                          onClick={() =>
+                            router.push(
+                              `/${locale}/building/structure/floor?buildingId=${selectedBuildingId}&buildingName=${encodeURIComponent(selectedBuilding?.buildingName ?? "")}`,
+                            )
+                          }
+                        >
+                          <Pencil className="size-3.5" />
+                          {t_setupGuide("actions.manage")}
+                        </Button>
+                      ),
+                    },
+                    {
+                      title: t_setupGuide("steps.staircases.title"),
+                      description: t_setupGuide("steps.staircases.description"),
+                      icon: <DoorStairwell className="size-5 text-primary" />,
+                      action: (
+                        <Button
+                          size="sm"
+                          variant="outline"
+                          onClick={() =>
+                            router.push(
+                              `/${locale}/building/edit?buildingId=${selectedBuildingId}`,
+                            )
+                          }
+                        >
+                          <Pencil className="size-3.5" />
+                          {t_setupGuide("actions.manage")}
+                        </Button>
+                      ),
+                    },
+                    {
+                      title: t_setupGuide("steps.elevators.title"),
+                      description: t_setupGuide("steps.elevators.description"),
+                      icon: (
+                        <img
+                          src="/images/icons/elevator.svg"
+                          alt=""
+                          className="h-5 w-5 object-contain"
+                        />
+                      ),
+                      action: (
+                        <Button
+                          size="sm"
+                          variant="outline"
+                          onClick={() =>
+                            router.push(
+                              `/${locale}/building/edit?buildingId=${selectedBuildingId}`,
+                            )
+                          }
+                        >
+                          <Pencil className="size-3.5" />
+                          {t_setupGuide("actions.manage")}
+                        </Button>
+                      ),
+                    },
+                    {
+                      title: t_setupGuide("steps.units.title"),
+                      description: t_setupGuide("steps.units.description"),
+                      icon: <DoorClosed className="size-5 text-primary" />,
+                      action: (
+                        <Button
+                          size="sm"
+                          variant="outline"
+                          onClick={() =>
+                            router.push(
+                              `/${locale}/building/edit?buildingId=${selectedBuildingId}`,
+                            )
+                          }
+                        >
+                          <Pencil className="size-3.5" />
+                          {t_setupGuide("actions.manage")}
+                        </Button>
+                      ),
+                    },
+                  ]}
+                />
+              </InsetPanel>
+            )}
+          </>
+        )}
       </PageCard>
     </div>
   );
+
+  // return (
+  //   <div className="mx-2 md:ms-0 mb-2 flex min-h-0 flex-1 flex-col">
+  //     <PageCard contentClassName="gap-y-4 p-8 md:p-12">
+  //       <PageHeader
+  //         title={t("title")}
+  //         description={t("description")}
+  //         icon={<Building2 className="size-5" />}
+  //         backHref="/building"
+  //         backLabel={t_building("backToBuildings")}
+  //         className="mb-4 "
+  //       />
+
+  //       <InsetPanel className="p-4">
+  //         <VerticalStepper
+  //           steps={[
+  //             {
+  //               title: t_setupGuide("steps.floors.title"),
+  //               description: t_setupGuide("steps.floors.description"),
+  //               icon: <Layers className="size-5 text-primary" />,
+  //               action: (
+  //                 <Button
+  //                   size="sm"
+  //                   variant="outline"
+  //                   onClick={() =>
+  //                     router.push(`/${locale}/building/structure/floor`)
+  //                   }
+  //                 >
+  //                   <Pencil className="size-3.5" />
+  //                   {t_setupGuide("actions.manage")}
+  //                 </Button>
+  //               ),
+  //             },
+  //             {
+  //               title: t_setupGuide("steps.staircases.title"),
+  //               description: t_setupGuide("steps.staircases.description"),
+  //               icon: <DoorStairwell className="size-5 text-primary" />,
+  //               action: (
+  //                 <Button
+  //                   size="sm"
+  //                   variant="outline"
+  //                   onClick={() => router.push(`/${locale}/building/edit`)}
+  //                 >
+  //                   <Pencil className="size-3.5" />
+  //                   {t_setupGuide("actions.manage")}
+  //                 </Button>
+  //               ),
+  //             },
+  //             {
+  //               title: t_setupGuide("steps.elevators.title"),
+  //               description: t_setupGuide("steps.elevators.description"),
+  //               icon: (
+  //                 <img
+  //                   src="/images/icons/elevator.svg"
+  //                   alt=""
+  //                   className="h-5 w-5 object-contain"
+  //                 />
+  //               ),
+  //               action: (
+  //                 <Button
+  //                   size="sm"
+  //                   variant="outline"
+  //                   onClick={() => router.push(`/${locale}/building/edit`)}
+  //                 >
+  //                   <Pencil className="size-3.5" />
+  //                   {t_setupGuide("actions.manage")}
+  //                 </Button>
+  //               ),
+  //             },
+
+  //             {
+  //               title: t_setupGuide("steps.units.title"),
+  //               description: t_setupGuide("steps.units.description"),
+  //               icon: <DoorClosed className="size-5 text-primary" />,
+  //               action: (
+  //                 <Button
+  //                   size="sm"
+  //                   variant="outline"
+  //                   onClick={() => router.push(`/${locale}/building/edit`)}
+  //                 >
+  //                   <Pencil className="size-3.5" />
+  //                   {t_setupGuide("actions.manage")}
+  //                 </Button>
+  //               ),
+  //             },
+  //           ]}
+  //         />
+  //       </InsetPanel>
+  //     </PageCard>
+  //   </div>
+  // );
 }
