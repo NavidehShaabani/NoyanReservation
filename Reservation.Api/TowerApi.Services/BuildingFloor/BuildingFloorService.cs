@@ -4,303 +4,311 @@ using TowerApi.Repositories.BuildingFloor;
 
 namespace TowerApi.Services.BuildingFloor
 {
-    public class BuildingFloorsService : IBuildingFloorsService
+    public class BuildingFloorService : IBuildingFloorService
     {
-        private readonly IBuildingFloorsRepository _repository;
-        private readonly ICurrentUser _currentUser;
+        private readonly IBuildingFloorRepository _repository;
 
-        public BuildingFloorsService(
-            IBuildingFloorsRepository repository,
-            ICurrentUser currentUser)
+        public BuildingFloorService(
+            IBuildingFloorRepository repository)
         {
             _repository = repository;
-            _currentUser = currentUser;
         }
 
-        private bool TryGetUserId(out int userId)
+        public async Task<(int ResultCode, string MessageKey)> AddAsync(
+            BuildingFloorCreateRequest request,
+            long currentUserId)
         {
-            userId = 0;
+            var userId = ValidateUserId(currentUserId);
 
-            if (!_currentUser.UserId.HasValue ||
-                _currentUser.UserId.Value <= 0 ||
-                _currentUser.UserId.Value > int.MaxValue)
+            if (userId is null)
+                return (400, "Common.InvalidUserId");
+
+            var validation = ValidateCreateRequest(request);
+
+            if (validation is not null)
+                return (400, validation);
+
+            var result = await _repository.AddAsync(request, userId.Value);
+
+            return (
+                result.ResultCode,
+                GetMessageKey(result.ResultCode, "Add"));
+        }
+
+        public async Task<(int ResultCode, string MessageKey)> EditAsync(
+            long id,
+            BuildingFloorUpdateRequest request,
+            long currentUserId)
+        {
+            var userId = ValidateUserId(currentUserId);
+
+            if (userId is null)
+                return (400, "Common.InvalidUserId");
+
+            if (id <= 0)
+                return (400, "BuildingFloor.InvalidId");
+
+            var validation = ValidateUpdateRequest(request);
+
+            if (validation is not null)
+                return (400, validation);
+
+            var resultCode = await _repository.EditAsync(
+                id,
+                request,
+                userId.Value);
+
+            return (
+                resultCode,
+                GetMessageKey(resultCode, "Edit"));
+        }
+
+        public async Task<(int ResultCode, string MessageKey)> DeleteAsync(long id)
+        {
+            if (id <= 0)
+                return (400, "BuildingFloor.InvalidId");
+
+            var resultCode = await _repository.DeleteAsync(id);
+
+            return (
+                resultCode,
+                GetMessageKey(resultCode, "Delete"));
+        }
+
+        public async Task<(int ResultCode, string MessageKey, object? Data)> GetByIdAsync(
+            long id)
+        {
+            if (id <= 0)
+                return (400, "BuildingFloor.InvalidId", null);
+
+            var result = await _repository.GetByIdAsync(id);
+
+            return (
+                result.ResultCode,
+                GetMessageKey(result.ResultCode, "GetById"),
+                result.Data);
+        }
+
+        public async Task<(int ResultCode, string MessageKey, object? Data)> GetListAsync(
+            BuildingFloorQueryRequest request)
+        {
+            if (request is null)
+                return (400, "Common.InvalidInput", null);
+
+            if (request.BuildingId.HasValue && request.BuildingId.Value <= 0)
+                return (400, "Building.InvalidId", null);
+
+            var result = await _repository.GetListAsync(request);
+
+            return (
+                result.ResultCode,
+                GetMessageKey(result.ResultCode, "GetList"),
+                result.Data);
+        }
+
+        public async Task<(int ResultCode, string MessageKey)> SetActiveAsync(
+            long id,
+            BuildingFloorActiveRequest request,
+            long currentUserId)
+        {
+            var userId = ValidateUserId(currentUserId);
+
+            if (userId is null)
+                return (400, "Common.InvalidUserId");
+
+            if (id <= 0)
+                return (400, "BuildingFloor.InvalidId");
+
+            if (request is null)
+                return (400, "Common.InvalidInput");
+
+            var resultCode = await _repository.SetActiveAsync(
+                id,
+                request.IsActive,
+                userId.Value);
+
+            return (
+                resultCode,
+                GetMessageKey(resultCode, "SetActive"));
+        }
+
+        public async Task<(int ResultCode, string MessageKey)> BulkSaveAsync(
+            BuildingFloorBulkSaveRequest request,
+            long currentUserId)
+        {
+            var userId = ValidateUserId(currentUserId);
+
+            if (userId is null)
+                return (400, "Common.InvalidUserId");
+
+            if (request?.Items is null || request.Items.Count == 0)
+                return (400, "BuildingFloor.EmptyBulkItems");
+
+            if (request.Items.Any(x =>
+                    x.BuildingFloorId.HasValue &&
+                    x.BuildingFloorId.Value < 0))
             {
-                return false;
+                return (400, "BuildingFloor.InvalidId");
             }
 
-            userId = (int)_currentUser.UserId.Value;
-            return true;
+            foreach (var item in request.Items)
+            {
+                var validation = ValidateBulkItem(item);
+
+                if (validation is not null)
+                    return (400, validation);
+            }
+
+            var duplicateFloorNumbers = request.Items
+                .GroupBy(x => new { x.BuildingId, x.FloorNumber })
+                .Any(g => g.Count() > 1);
+
+            if (duplicateFloorNumbers)
+                return (409, "BuildingFloor.DuplicateFloorNumber");
+
+            var duplicateFloorCodes = request.Items
+                .GroupBy(x => new
+                {
+                    x.BuildingId,
+                    FloorCode = x.FloorCode.Trim()
+                })
+                .Any(g => g.Count() > 1);
+
+            if (duplicateFloorCodes)
+                return (409, "BuildingFloor.DuplicateFloorCode");
+
+            var resultCode = await _repository.BulkSaveAsync(
+                request.Items,
+                userId.Value);
+
+            return (
+                resultCode,
+                GetMessageKey(resultCode, "BulkSave"));
+        }
+
+        private static int? ValidateUserId(long currentUserId)
+        {
+            if (currentUserId <= 0 || currentUserId > int.MaxValue)
+                return null;
+
+            return (int)currentUserId;
+        }
+
+        private static string? ValidateCreateRequest(
+            BuildingFloorCreateRequest? request)
+        {
+            if (request is null)
+                return "Common.InvalidInput";
+
+            if (request.BuildingId <= 0)
+                return "Building.InvalidId";
+
+            return ValidateFloorValues(
+                request.MaxUnits,
+                request.FloorCode,
+                request.FloorName);
+        }
+
+        private static string? ValidateUpdateRequest(
+            BuildingFloorUpdateRequest? request)
+        {
+            if (request is null)
+                return "Common.InvalidInput";
+
+            return ValidateFloorValues(
+                request.MaxUnits,
+                request.FloorCode,
+                request.FloorName);
+        }
+
+        private static string? ValidateBulkItem(
+            BuildingFloorBulkItem? item)
+        {
+            if (item is null)
+                return "Common.InvalidInput";
+
+            if (item.BuildingId <= 0)
+                return "Building.InvalidId";
+
+            return ValidateFloorValues(
+                item.MaxUnits,
+                item.FloorCode,
+                item.FloorName);
+        }
+
+        private static string? ValidateFloorValues(
+            int maxUnits,
+            string? floorCode,
+            string? floorName)
+        {
+            if (maxUnits <= 0)
+                return "BuildingFloor.InvalidMaxUnits";
+
+            if (string.IsNullOrWhiteSpace(floorCode) ||
+                floorCode.Trim().Length > 40)
+            {
+                return "BuildingFloor.InvalidFloorCode";
+            }
+
+            if (string.IsNullOrWhiteSpace(floorName) ||
+                floorName.Trim().Length > 200)
+            {
+                return "BuildingFloor.InvalidFloorName";
+            }
+
+            return null;
         }
 
         private static string GetMessageKey(
-            int code,
-            string? message)
+            int resultCode,
+            string operation)
         {
-            if (code == 500)
-                return "Common.InternalServerError";
-
-            var value = (message ?? string.Empty).Trim();
-
-            // پیام‌های شناخته‌شده Stored Procedure
-            if (value.Contains("No records", StringComparison.OrdinalIgnoreCase))
-                return "BuildingFloors.ItemsRequired";
-
-            if (value.Contains("Invalid floor", StringComparison.OrdinalIgnoreCase))
-                return "BuildingFloors.InvalidData";
-
-            if (value.Contains("Duplicate floor", StringComparison.OrdinalIgnoreCase))
-                return "BuildingFloors.DuplicateInRequest";
-
-            if (value.Contains("already exists", StringComparison.OrdinalIgnoreCase))
-                return "BuildingFloors.DuplicateFloor";
-
-            if (value.Contains("building", StringComparison.OrdinalIgnoreCase) &&
-                value.Contains("not found", StringComparison.OrdinalIgnoreCase))
-                return "BuildingFloors.BuildingNotFound";
-
-            if (value.Contains("floor", StringComparison.OrdinalIgnoreCase) &&
-                value.Contains("not found", StringComparison.OrdinalIgnoreCase))
-                return "BuildingFloors.NotFound";
-
-            if (value.Contains("dependent", StringComparison.OrdinalIgnoreCase))
-                return "BuildingFloors.HasDependencies";
-
-            if (value.Contains("active units", StringComparison.OrdinalIgnoreCase))
-                return "BuildingFloors.HasActiveUnits";
-
-            if (value.Contains("capacity", StringComparison.OrdinalIgnoreCase))
-                return "BuildingFloors.CapacityTooLow";
-
-            if (code == 201)
-                return "BuildingFloors.InsertSuccess";
-
-            if (code == 200)
+            if (resultCode == 200 || resultCode == 201)
             {
-                if (value.Contains("deleted", StringComparison.OrdinalIgnoreCase))
-                    return "BuildingFloors.DeleteSuccess";
-
-                if (value.Contains("status", StringComparison.OrdinalIgnoreCase))
-                    return "BuildingFloors.SetActiveSuccess";
-
-                if (value.Contains("updated", StringComparison.OrdinalIgnoreCase))
-                    return "BuildingFloors.UpdateSuccess";
-
-                if (value.Contains("saved", StringComparison.OrdinalIgnoreCase))
-                    return "BuildingFloors.BulkSaveSuccess";
-
-                return "BuildingFloors.GetSuccess";
+                return operation switch
+                {
+                    "Add" => "BuildingFloor.CreatedSuccessfully",
+                    "Edit" => "BuildingFloor.UpdatedSuccessfully",
+                    "Delete" => "BuildingFloor.DeletedSuccessfully",
+                    "GetById" => "BuildingFloor.GetSuccessfully",
+                    "GetList" => "BuildingFloor.GetListSuccessfully",
+                    "SetActive" => "BuildingFloor.StatusUpdatedSuccessfully",
+                    "BulkSave" => "BuildingFloor.BulkSaveSuccessfully",
+                    _ => "Common.OperationSuccessfully"
+                };
             }
 
-            return code switch
+            return resultCode switch
             {
-                400 => "BuildingFloors.InvalidData",
-                404 => "BuildingFloors.NotFound",
-                409 => "BuildingFloors.Conflict",
+                400 => "BuildingFloor.InvalidData",
+                404 => operation == "Add"
+                    ? "BuildingFloor.BuildingNotFound"
+                    : "BuildingFloor.NotFound",
+
+                409 => GetConflictMessageKey(operation),
+
                 _ => "Common.InternalServerError"
             };
         }
 
-        private static bool IsValidText(
-            string? value,
-            int maxLength)
+        private static string GetConflictMessageKey(string operation)
         {
-            return !string.IsNullOrWhiteSpace(value) &&
-                   value.Trim().Length <= maxLength;
-        }
-
-        private static bool IsValidOptionalText(
-            string? value,
-            int maxLength)
-        {
-            return value == null || value.Length <= maxLength;
-        }
-
-        private static bool IsValidFloor(
-            string? floorCode,
-            string? floorName,
-            string? floorNameEn,
-            int maxUnits)
-        {
-            return IsValidText(floorCode, 40) &&
-                   IsValidText(floorName, 200) &&
-                   IsValidOptionalText(floorNameEn, 200) &&
-                   maxUnits > 0;
-        }
-
-        public async Task<(
-            int Code,
-            string MessageKey,
-            IReadOnlyList<BuildingFloorModel>? Data
-        )> Get(long? buildingId, bool? isActive)
-        {
-            if (buildingId.HasValue && buildingId.Value <= 0)
-                return (400, "BuildingFloors.InvalidBuildingId", null);
-
-            var result = await _repository.Get(buildingId, isActive);
-
-            return (
-                result.ResultCode,
-                GetMessageKey(result.ResultCode, result.ResultMessage),
-                result.Data
-            );
-        }
-
-        public async Task<(
-            int Code,
-            string MessageKey,
-            BuildingFloorModel? Data
-        )> GetById(long buildingFloorId)
-        {
-            if (buildingFloorId <= 0)
-                return (400, "BuildingFloors.InvalidId", null);
-
-            var result = await _repository.GetById(buildingFloorId);
-
-            return (
-                result.ResultCode,
-                GetMessageKey(result.ResultCode, result.ResultMessage),
-                result.Data
-            );
-        }
-
-        public async Task<(
-            int Code,
-            string MessageKey,
-            BuildingFloorModel? Data
-        )> Insert(BuildingFloorInsertRequest request)
-        {
-            if (request == null ||
-                request.BuildingId <= 0 ||
-                !IsValidFloor(
-                    request.FloorCode,
-                    request.FloorName,
-                    request.FloorNameEn,
-                    request.MaxUnits))
+            return operation switch
             {
-                return (400, "BuildingFloors.InvalidData", null);
-            }
+                "Add" or "Edit" =>
+                    "BuildingFloor.DuplicateFloorNumberOrCode",
 
-            if (!TryGetUserId(out var userId))
-                return (401, "Common.Unauthorized", null);
+                "SetActive" =>
+                    "BuildingFloor.HasActiveUnits",
 
-            var result = await _repository.Insert(request, userId);
+                "Delete" =>
+                    "BuildingFloor.HasDependentRecords",
 
-            return (
-                result.ResultCode,
-                GetMessageKey(result.ResultCode, result.ResultMessage),
-                result.Data
-            );
-        }
+                "BulkSave" =>
+                    "BuildingFloor.Conflict",
 
-        public async Task<(
-            int Code,
-            string MessageKey,
-            BuildingFloorModel? Data
-        )> Update(
-            long buildingFloorId,
-            BuildingFloorUpdateRequest request)
-        {
-            if (buildingFloorId <= 0 ||
-                request == null ||
-                !IsValidFloor(
-                    request.FloorCode,
-                    request.FloorName,
-                    request.FloorNameEn,
-                    request.MaxUnits))
-            {
-                return (400, "BuildingFloors.InvalidData", null);
-            }
-
-            if (!TryGetUserId(out var userId))
-                return (401, "Common.Unauthorized", null);
-
-            var result = await _repository.Update(
-                buildingFloorId,
-                request,
-                userId);
-
-            return (
-                result.ResultCode,
-                GetMessageKey(result.ResultCode, result.ResultMessage),
-                result.Data
-            );
-        }
-
-        public async Task<(
-            int Code,
-            string MessageKey,
-            IReadOnlyList<BuildingFloorModel>? Data
-        )> BulkSave(BuildingFloorBulkSaveRequest request)
-        {
-            if (request?.Items == null || request.Items.Count == 0)
-                return (400, "BuildingFloors.ItemsRequired", null);
-
-            foreach (var item in request.Items)
-            {
-                if (item.BuildingFloorId < 0 ||
-                    item.BuildingId <= 0 ||
-                    !IsValidFloor(
-                        item.FloorCode,
-                        item.FloorName,
-                        item.FloorNameEn,
-                        item.MaxUnits))
-                {
-                    return (400, "BuildingFloors.InvalidData", null);
-                }
-            }
-
-            if (!TryGetUserId(out var userId))
-                return (401, "Common.Unauthorized", null);
-
-            var result = await _repository.BulkSave(request, userId);
-
-            return (
-                result.ResultCode,
-                GetMessageKey(result.ResultCode, result.ResultMessage),
-                result.Data
-            );
-        }
-
-        public async Task<(
-            int Code,
-            string MessageKey,
-            object? Data
-        )> Delete(long buildingFloorId)
-        {
-            if (buildingFloorId <= 0)
-                return (400, "BuildingFloors.InvalidId", null);
-
-            var result = await _repository.Delete(buildingFloorId);
-
-            return (
-                result.ResultCode,
-                GetMessageKey(result.ResultCode, result.ResultMessage),
-                null
-            );
-        }
-
-        public async Task<(
-            int Code,
-            string MessageKey,
-            object? Data
-        )> SetActive(long buildingFloorId, bool isActive)
-        {
-            if (buildingFloorId <= 0)
-                return (400, "BuildingFloors.InvalidId", null);
-
-            if (!TryGetUserId(out var userId))
-                return (401, "Common.Unauthorized", null);
-
-            var result = await _repository.SetActive(
-                buildingFloorId,
-                isActive,
-                userId);
-
-            return (
-                result.ResultCode,
-                GetMessageKey(result.ResultCode, result.ResultMessage),
-                null
-            );
+                _ => "BuildingFloor.Conflict"
+            };
         }
     }
 }

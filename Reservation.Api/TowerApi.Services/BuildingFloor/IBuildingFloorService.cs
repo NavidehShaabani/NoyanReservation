@@ -3,28 +3,32 @@ using TowerApi.Models.BuildingFloor;
 
 namespace TowerApi.Services.BuildingFloor
 {
-
-    public interface IBuildingFloorsService
+    public interface IBuildingFloorService
     {
-        Task<(int Code, string MessageKey, IReadOnlyList<BuildingFloorModel>? Data)>
-            Get(long? buildingId, bool? isActive);
+        Task<(int ResultCode, string MessageKey)> AddAsync(
+            BuildingFloorCreateRequest request,
+            long currentUserId);
 
-        Task<(int Code, string MessageKey, BuildingFloorModel? Data)>
-            GetById(long buildingFloorId);
+        Task<(int ResultCode, string MessageKey)> EditAsync(
+            long id,
+            BuildingFloorUpdateRequest request,
+            long currentUserId);
 
-        Task<(int Code, string MessageKey, BuildingFloorModel? Data)>
-            Insert(BuildingFloorInsertRequest request);
+        Task<(int ResultCode, string MessageKey)> DeleteAsync(long id);
 
-        Task<(int Code, string MessageKey, BuildingFloorModel? Data)>
-            Update(long buildingFloorId, BuildingFloorUpdateRequest request);
+        Task<(int ResultCode, string MessageKey, object? Data)> GetByIdAsync(
+            long id);
 
-        Task<(int Code, string MessageKey, IReadOnlyList<BuildingFloorModel>? Data)>
-            BulkSave(BuildingFloorBulkSaveRequest request);
+        Task<(int ResultCode, string MessageKey, object? Data)> GetListAsync(
+            BuildingFloorQueryRequest request);
 
-        Task<(int Code, string MessageKey, object? Data)>
-            Delete(long buildingFloorId);
+        Task<(int ResultCode, string MessageKey)> SetActiveAsync(
+            long id,
+            BuildingFloorActiveRequest request,
+            long currentUserId);
 
-        Task<(int Code, string MessageKey, object? Data)>
-            SetActive(long buildingFloorId, bool isActive);
+        Task<(int ResultCode, string MessageKey)> BulkSaveAsync(
+            BuildingFloorBulkSaveRequest request,
+            long currentUserId);
     }
 }

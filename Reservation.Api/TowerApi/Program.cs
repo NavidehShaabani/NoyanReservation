@@ -2,22 +2,22 @@
 الان انتظار دارم برای تمام پروسیجر هایی که تعرف کردی مثل  Building و organazation  اگر یادت هست کنترلر نویسی بکن با همون شرایط قبل و تمام مواردی که قبلاً تو طراحی استفاده کردیدم از مورد چندزبانه بودن که طراحی کردیم بحث repasitory , service, model و تمام موارد. اگر نیاز هست هم برات نمونه بفرستم که به مشکل نخوری و بتونی به راحتی طراحی رو انجام بدی این رو در نظر بگیر که شرایط من برای طراحی کنترلر به صورت نمونه زیر هست
 ```
 TowerApi.Models
-└── Units
-    └── UnitsModels.cs
+└── BuildingConfigurations
+    └── BuildingConfigurationModels.cs
 
 TowerApi.Repositories
-└── Units
-    ├── IUnitsRepository.cs
-    └── UnitsRepository.cs
+└── BuildingConfigurations
+    ├── IBuildingConfigurationRepository.cs
+    └── BuildingConfigurationRepository.cs
 
 TowerApi.Services
-└── Units
-    ├── IUnitsService.cs
-    └── UnitsService.cs
+└── BuildingConfigurations
+    ├── IBuildingConfigurationService.cs
+    └── BuildingConfigurationService.cs
 
 TowerApi
 └── Controllers
-    └── UnitsController.cs
+    └── BuildingConfigurationsController.cs
 ```
 Modelها
 Repository Interface

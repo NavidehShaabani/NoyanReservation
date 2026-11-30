@@ -375,6 +375,69 @@
   <data name="BuildingElevator.NotFound" xml:space="preserve">
     <value>The requested elevator was not found.</value>
   </data>
+  <data name="BuildingFloor.BuildingNotFound" xml:space="preserve">
+    <value>Building not found.</value>
+  </data>
+  <data name="BuildingFloor.BulkSaveSuccessfully" xml:space="preserve">
+    <value>Floors saved successfully.</value>
+  </data>
+  <data name="BuildingFloor.Conflict" xml:space="preserve">
+    <value>The floor data conflicts with existing records.</value>
+  </data>
+  <data name="BuildingFloor.CreatedSuccessfully" xml:space="preserve">
+    <value>Floor created successfully.</value>
+  </data>
+  <data name="BuildingFloor.DeletedSuccessfully" xml:space="preserve">
+    <value>Floor deleted successfully.</value>
+  </data>
+  <data name="BuildingFloor.DuplicateFloorCode" xml:space="preserve">
+    <value>Duplicate floor code in request.</value>
+  </data>
+  <data name="BuildingFloor.DuplicateFloorNumber" xml:space="preserve">
+    <value>Duplicate floor number in request.</value>
+  </data>
+  <data name="BuildingFloor.DuplicateFloorNumberOrCode" xml:space="preserve">
+    <value>Floor number or code already exists for this building.</value>
+  </data>
+  <data name="BuildingFloor.EmptyBulkItems" xml:space="preserve">
+    <value>No records supplied for bulk save.</value>
+  </data>
+  <data name="BuildingFloor.GetListSuccessfully" xml:space="preserve">
+    <value>Floors retrieved successfully.</value>
+  </data>
+  <data name="BuildingFloor.GetSuccessfully" xml:space="preserve">
+    <value>Floor retrieved successfully.</value>
+  </data>
+  <data name="BuildingFloor.HasActiveUnits" xml:space="preserve">
+    <value>Floor has active units and cannot be deactivated.</value>
+  </data>
+  <data name="BuildingFloor.HasDependentRecords" xml:space="preserve">
+    <value>Floor has dependent records and cannot be deleted.</value>
+  </data>
+  <data name="BuildingFloor.InvalidData" xml:space="preserve">
+    <value>Invalid floor data.</value>
+  </data>
+  <data name="BuildingFloor.InvalidFloorCode" xml:space="preserve">
+    <value>Floor code is required and must not exceed 40 characters.</value>
+  </data>
+  <data name="BuildingFloor.InvalidFloorName" xml:space="preserve">
+    <value>Floor name is required and must not exceed 200 characters.</value>
+  </data>
+  <data name="BuildingFloor.InvalidId" xml:space="preserve">
+    <value>Invalid floor ID.</value>
+  </data>
+  <data name="BuildingFloor.InvalidMaxUnits" xml:space="preserve">
+    <value>Maximum units must be greater than zero.</value>
+  </data>
+  <data name="BuildingFloor.NotFound" xml:space="preserve">
+    <value>Floor not found.</value>
+  </data>
+  <data name="BuildingFloor.StatusUpdatedSuccessfully" xml:space="preserve">
+    <value>Floor status updated successfully.</value>
+  </data>
+  <data name="BuildingFloor.UpdatedSuccessfully" xml:space="preserve">
+    <value>Floor updated successfully.</value>
+  </data>
   <data name="BuildingFloorElevator.DuplicateId" xml:space="preserve">
     <value>A relation ID is duplicated in the submitted data.</value>
   </data>
@@ -395,60 +458,6 @@
   </data>
   <data name="BuildingFloorElevator.InvalidRelation" xml:space="preserve">
     <value>The floor-elevator relation data is invalid.</value>
-  </data>
-  <data name="BuildingFloors.BuildingNotFound" xml:space="preserve">
-    <value>The requested building was not found.</value>
-  </data>
-  <data name="BuildingFloors.BulkSaveSuccess" xml:space="preserve">
-    <value>The floors were saved successfully.</value>
-  </data>
-  <data name="BuildingFloors.CapacityTooLow" xml:space="preserve">
-    <value>The new capacity is lower than the number of existing units.</value>
-  </data>
-  <data name="BuildingFloors.Conflict" xml:space="preserve">
-    <value>The operation cannot be completed because related records exist.</value>
-  </data>
-  <data name="BuildingFloors.DeleteSuccess" xml:space="preserve">
-    <value>The floor was deleted successfully.</value>
-  </data>
-  <data name="BuildingFloors.DuplicateFloor" xml:space="preserve">
-    <value>A floor with this number or code already exists in the building.</value>
-  </data>
-  <data name="BuildingFloors.DuplicateInRequest" xml:space="preserve">
-    <value>Duplicate floor number or code exists in the submitted items.</value>
-  </data>
-  <data name="BuildingFloors.GetSuccess" xml:space="preserve">
-    <value>The floor information was retrieved successfully.</value>
-  </data>
-  <data name="BuildingFloors.HasActiveUnits" xml:space="preserve">
-    <value>This floor cannot be deactivated because it contains active units.</value>
-  </data>
-  <data name="BuildingFloors.HasDependencies" xml:space="preserve">
-    <value>This floor has dependent records and cannot be deleted.</value>
-  </data>
-  <data name="BuildingFloors.InsertSuccess" xml:space="preserve">
-    <value>The floor was created successfully.</value>
-  </data>
-  <data name="BuildingFloors.InvalidBuildingId" xml:space="preserve">
-    <value>The building ID is invalid.</value>
-  </data>
-  <data name="BuildingFloors.InvalidData" xml:space="preserve">
-    <value>The floor information is invalid.</value>
-  </data>
-  <data name="BuildingFloors.InvalidId" xml:space="preserve">
-    <value>The floor ID is invalid.</value>
-  </data>
-  <data name="BuildingFloors.ItemsRequired" xml:space="preserve">
-    <value>At least one floor must be provided.</value>
-  </data>
-  <data name="BuildingFloors.NotFound" xml:space="preserve">
-    <value>The requested floor was not found.</value>
-  </data>
-  <data name="BuildingFloors.SetActiveSuccess" xml:space="preserve">
-    <value>The floor status was updated successfully.</value>
-  </data>
-  <data name="BuildingFloors.UpdateSuccess" xml:space="preserve">
-    <value>The floor was updated successfully.</value>
   </data>
   <data name="BuildingFloorStaircases.BuildingNotFound" xml:space="preserve">
     <value>The requested building was not found.</value>

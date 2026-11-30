@@ -3,59 +3,32 @@ using TowerApi.Models.BuildingFloor;
 
 namespace TowerApi.Repositories.BuildingFloor
 {
-
-    public interface IBuildingFloorsRepository
+    public interface IBuildingFloorRepository
     {
-        Task<(
-            int ResultCode,
-            string? ResultMessage,
-            IReadOnlyList<BuildingFloorModel> Data
-        )> Get(
-            long? buildingId,
-            bool? isActive);
-
-        Task<(
-            int ResultCode,
-            string? ResultMessage,
-            BuildingFloorModel? Data
-        )> GetById(long buildingFloorId);
-
-        Task<(
-            int ResultCode,
-            string? ResultMessage,
-            BuildingFloorModel? Data
-        )> Insert(
-            BuildingFloorInsertRequest request,
+        Task<(int ResultCode, BuildingFloorViewModel? Data)> AddAsync(
+            BuildingFloorCreateRequest request,
             int userId);
 
-        Task<(
-            int ResultCode,
-            string? ResultMessage,
-            BuildingFloorModel? Data
-        )> Update(
-            long buildingFloorId,
+        Task<int> EditAsync(
+            long id,
             BuildingFloorUpdateRequest request,
             int userId);
 
-        Task<(
-            int ResultCode,
-            string? ResultMessage,
-            IReadOnlyList<BuildingFloorModel> Data
-        )> BulkSave(
-            BuildingFloorBulkSaveRequest request,
+        Task<int> DeleteAsync(long id);
+
+        Task<(int ResultCode, BuildingFloorViewModel? Data)> GetByIdAsync(
+            long id);
+
+        Task<(int ResultCode, List<BuildingFloorViewModel> Data)> GetListAsync(
+            BuildingFloorQueryRequest request);
+
+        Task<int> SetActiveAsync(
+            long id,
+            bool isActive,
             int userId);
 
-        Task<(
-            int ResultCode,
-            string? ResultMessage
-        )> Delete(long buildingFloorId);
-
-        Task<(
-            int ResultCode,
-            string? ResultMessage
-        )> SetActive(
-            long buildingFloorId,
-            bool isActive,
+        Task<int> BulkSaveAsync(
+            IEnumerable<BuildingFloorBulkItem> items,
             int userId);
     }
 }
