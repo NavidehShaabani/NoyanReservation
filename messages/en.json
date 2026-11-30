@@ -165,7 +165,12 @@
   "buildingStructure": {
     "title": "Physical Building Structure",
     "description": "Steps for defining and completing building components",
-
+    "buildingSelector": {
+      "title": "Select a Building",
+      "description": "Select the building whose physical structure you want to configure.",
+      "placeholder": "Select a building",
+      "buildingLabel": "Complex Building"
+    },
     "physicalStructureGuide": {
       "title": "Complete the Building's Physical Structure",
       "description": "Complete the following steps in order to prepare the building's physical structure for management.",
@@ -192,6 +197,67 @@
         "next": "Next",
         "previous": "Previous",
         "backToStructure": "Back to Building Structure"
+      }
+    },
+    "floor": {
+      "title": "Floor Management",
+      "description": "Define the number of floors in the building and create or edit their names.",
+      "backTobuildingStructure": "Physical Building Structure",
+      "guide": {
+        "title": "Floor Classification Guide",
+        "intro": "Before you begin, learn the difference between these three categories.",
+        "basement": {
+          "title": "Basement Floors",
+          "description": "Floors located below the building's reference level, such as parking levels, storage areas, and utility spaces. On sloped sites, these floors may have direct outdoor access from one side of the building."
+        },
+        "ground": {
+          "title": "Ground Floor",
+          "description": "The building's reference floor, where the main entrance and lobby are usually located. On sloped sites, other floors may also have direct outdoor access from different sides of the building; however, outdoor access alone does not make a floor the ground floor."
+        },
+        "aboveGround": {
+          "title": "Floors Above Ground",
+          "description": "Floors located above the ground-floor reference level, regardless of their use, such as residential, commercial, office, or recreational floors."
+        }
+      },
+      "CountSubTitle": "Floor Count",
+      "CountSubDescription": "Specify the number of floors in each section of the building.",
+      "basementFloorCount": "Number of Basement Floors",
+      "groundFloorCount": "Number of Ground Levels (Enter 0 or 1)",
+      "aboveGroundFloorCount": "Number of Above-Ground Floors",
+      "total": "Total Floors",
+      "totalDescription": "Total basement, ground, and above-ground floors",
+      "floor": "Floor",
+      "floors": "Floors",
+      "floorList": {
+        "title": "Building Floor List",
+        "description": "Review the generated floors. You can rename, add, or delete floors.",
+
+        "deleteFloorConfirmTitle": " Confirm floor Deletion",
+        "deleteFloorConfirmDesciption1": "Are you sure you want to delete the floor ",
+        "deleteFloorConfirmDesciption2": "   ? This action cannot be undone.",
+        "deleteFloorConfirmDeleteButton": "Delete floor",
+        "deleteFloorConfirmCancelButton": "Cancel",
+
+        "physicalCode": "Physical code",
+        "editable": "Editable",
+        "displayName": "Floor display name",
+        "editTitle": "Edit Floor Names",
+        "editHint": "You can change the default name of each floor to suit your building."
+      },
+      "saveWarning": {
+        "title": "Review the information before saving",
+        "description": "Please carefully review the number and names of all floors. This information will be used as the basis for configuring other building components, including units and their connections to staircases and elevators."
+      },
+      "saveConfirm": {
+        "title": "Save Floor Structure",
+        "description": "Are you sure the number and names of the floors are correct? Once confirmed, the floor information will be saved to the system.",
+        "cancel": "Review Information",
+        "confirm": "Yes, Save",
+        "saving": "Saving..."
+      },
+      "actions": {
+        "generate": "Generate Floor List",
+        "save": "Save Floors"
       }
     }
   },
