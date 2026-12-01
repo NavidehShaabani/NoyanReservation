@@ -226,5 +226,34 @@ namespace TowerApi.Repositories.BuildingFloor
 
             return table;
         }
+        public async Task<int> DeleteByBuildingIdAsync(
+            long buildingId,
+            bool isAcceptor)
+        {
+            using var connection = _connectionFactory.CreateConnection();
+
+            var parameters = new DynamicParameters();
+
+            parameters.Add("@BuildingId", buildingId, DbType.Int64);
+            parameters.Add("@IsAcceptor", isAcceptor, DbType.Boolean);
+
+            parameters.Add(
+                "@ResultCode",
+                dbType: DbType.Int32,
+                direction: ParameterDirection.Output);
+
+            parameters.Add(
+                "@ResultMessage",
+                dbType: DbType.String,
+                size: 500,
+                direction: ParameterDirection.Output);
+
+            await connection.ExecuteAsync(
+                "dbo.BuildingFloors_DeleteByBuildingId",
+                parameters,
+                commandType: CommandType.StoredProcedure);
+
+            return parameters.Get<int>("@ResultCode");
+        }
     }
 }

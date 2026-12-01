@@ -1284,6 +1284,21 @@
   <data name="Unit.UpdateSuccessfully" xml:space="preserve">
     <value>اطلاعات واحد با موفقیت ویرایش شد.</value>
   </data>
+  <data name="BuildingFloors.DeleteByBuildingIdSuccessfully" xml:space="preserve">
+    <value>تمام طبقات ساختمان با موفقیت حذف شدند.</value>
+  </data>
+  <data name="BuildingFloors.DeleteByBuildingIdWithDependenciesSuccessfully" xml:space="preserve">
+    <value>تمام طبقات و اطلاعات وابسته آن‌ها با موفقیت حذف شدند.</value>
+  </data>
+  <data name="BuildingFloors.HasDependencies" xml:space="preserve">
+    <value>یک یا چند طبقه دارای اطلاعات وابسته هستند. برای حذف آن‌ها باید حذف وابستگی‌ها را تأیید کنید.</value>
+  </data>
+  <data name="BuildingFloors.InvalidBuildingId" xml:space="preserve">
+    <value>شناسه ساختمان معتبر نیست.</value>
+  </data>
+  <data name="BuildingFloors.NotFound" xml:space="preserve">
+    <value>ساختمان یا طبقات آن یافت نشدند.</value>
+  </data>
   <data name="BuildingStaircase.AssignedToActiveUnits" xml:space="preserve">
     <value>راه‌پله به واحدهای فعال تخصیص داده شده است و امکان غیرفعال‌سازی آن وجود ندارد.</value>
   </data>

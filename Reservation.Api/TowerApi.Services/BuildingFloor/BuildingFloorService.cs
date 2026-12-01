@@ -185,7 +185,37 @@ namespace TowerApi.Services.BuildingFloor
                 resultCode,
                 GetMessageKey(resultCode, "BulkSave"));
         }
+        public async Task<(int ResultCode, string MessageKey)> DeleteByBuildingIdAsync(
+            long buildingId,
+            bool isAcceptor)
+        {
+            if (buildingId <= 0)
+                return (400, "BuildingFloors.InvalidBuildingId");
 
+            var resultCode = await _repository.DeleteByBuildingIdAsync(
+                buildingId,
+                isAcceptor);
+
+            var messageKey = resultCode switch
+            {
+                200 when isAcceptor =>
+                    "BuildingFloors.DeleteByBuildingIdWithDependenciesSuccessfully",
+
+                200 =>
+                    "BuildingFloors.DeleteByBuildingIdSuccessfully",
+
+                404 =>
+                    "BuildingFloors.NotFound",
+
+                409 =>
+                    "BuildingFloors.HasDependencies",
+
+                _ =>
+                    "Common.InternalServerError"
+            };
+
+            return (resultCode, messageKey);
+        }
         private static int? ValidateUserId(long currentUserId)
         {
             if (currentUserId <= 0 || currentUserId > int.MaxValue)

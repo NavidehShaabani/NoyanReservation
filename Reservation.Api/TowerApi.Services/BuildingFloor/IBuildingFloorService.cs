@@ -30,5 +30,8 @@ namespace TowerApi.Services.BuildingFloor
         Task<(int ResultCode, string MessageKey)> BulkSaveAsync(
             BuildingFloorBulkSaveRequest request,
             long currentUserId);
+        Task<(int ResultCode, string MessageKey)> DeleteByBuildingIdAsync(
+            long buildingId,
+            bool isAcceptor);
     }
 }

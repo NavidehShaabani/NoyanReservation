@@ -101,4 +101,9 @@ namespace TowerApi.Models.BuildingFloor
     {
         public bool IsActive { get; set; }
     }
+    public class BuildingFloorsDeleteByBuildingRequest
+    {
+        public long BuildingId { get; set; }
+        public bool IsAcceptor { get; set; } = false;
+    }
 }

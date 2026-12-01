@@ -115,7 +115,19 @@ namespace TowerApi.Controllers
                 result.ResultCode,
                 result.MessageKey);
         }
+        [HttpDelete("by-building/{buildingId:long}")]
+        public async Task<IActionResult> DeleteByBuildingId(
+            long buildingId,
+            [FromQuery] bool isAcceptor = false)
+        {
+            var result = await _service.DeleteByBuildingIdAsync(
+                buildingId,
+                isAcceptor);
 
+            return CreateResponse(
+                result.ResultCode,
+                result.MessageKey);
+        }
         private IActionResult CreateResponse(
             int resultCode,
             string messageKey,

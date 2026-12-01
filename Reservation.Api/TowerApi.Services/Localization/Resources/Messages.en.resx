@@ -441,6 +441,21 @@
   <data name="BuildingFloorElevator.InvalidRelation" xml:space="preserve">
     <value>The floor-elevator relation data is invalid.</value>
   </data>
+  <data name="BuildingFloors.DeleteByBuildingIdSuccessfully" xml:space="preserve">
+    <value>All floors deleted successfully.</value>
+  </data>
+  <data name="BuildingFloors.DeleteByBuildingIdWithDependenciesSuccessfully" xml:space="preserve">
+    <value>All floors and their dependent records deleted successfully.</value>
+  </data>
+  <data name="BuildingFloors.HasDependencies" xml:space="preserve">
+    <value>One or more floors have dependent records. Confirm deletion to delete dependencies.</value>
+  </data>
+  <data name="BuildingFloors.InvalidBuildingId" xml:space="preserve">
+    <value>Invalid building ID.</value>
+  </data>
+  <data name="BuildingFloors.NotFound" xml:space="preserve">
+    <value>Building or floors not found.</value>
+  </data>
   <data name="BuildingFloorStaircases.BuildingNotFound" xml:space="preserve">
     <value>The requested building was not found.</value>
   </data>
