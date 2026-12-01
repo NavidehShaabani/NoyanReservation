@@ -3,7 +3,6 @@ using Microsoft.AspNetCore.Mvc;
 using TowerApi.Models.Unit;
 using TowerApi.Services;
 using TowerApi.Services.ApiResponses;
-using TowerApi.Services.Helper;
 using TowerApi.Services.Unit;
 
 namespace TowerApi.Controllers
@@ -11,13 +10,13 @@ namespace TowerApi.Controllers
     [ApiController]
     [Route("api/[controller]")]
     [Authorize]
-    public class UnitController : ControllerBase
+    public class UnitsController : ControllerBase
     {
         private readonly IUnitService _service;
         private readonly ICurrentUser _currentUser;
         private readonly IApiResponseFactory _responseFactory;
 
-        public UnitController(
+        public UnitsController(
             IUnitService service,
             ICurrentUser currentUser,
             IApiResponseFactory responseFactory)
@@ -28,132 +27,126 @@ namespace TowerApi.Controllers
         }
 
         [HttpGet]
-        public async Task<IActionResult> GetList(
-            [FromQuery] UnitQueryRequest request)
+        public async Task<IActionResult> Get([FromQuery] UnitQueryRequest request)
         {
-            var result = await _service.GetListAsync(request);
+            var result = await _service.GetAsync(request);
 
             return CreateResponse(
-                result.ResultCode, result.MessageKey, result.Data);
+                result.ResultCode,
+                result.MessageKey,
+                result.Data);
         }
 
         [HttpGet("{id:long}")]
-        public async Task<IActionResult> GetById(
-            long id,
-            [FromQuery] bool includeDeleted = false)
+        public async Task<IActionResult> GetById(long id)
         {
-            var result = await _service.GetByIdAsync(id, includeDeleted);
+            var result = await _service.GetByIdAsync(id);
 
             return CreateResponse(
-                result.ResultCode, result.MessageKey, result.Data);
+                result.ResultCode,
+                result.MessageKey,
+                result.Data);
         }
 
         [HttpPost]
-        public async Task<IActionResult> Add(
-            [FromBody] UnitCreateRequest request)
+        public async Task<IActionResult> Insert(
+            [FromBody] UnitInsertRequest request)
         {
-            if (!TryGetCurrentUserId(out var userId, out var error))
-                return error!;
-
-            var result = await _service.AddAsync(request, userId);
+            var result = await _service.InsertAsync(
+                request,
+                _currentUser.UserId ?? 0);
 
             return CreateResponse(
-                result.ResultCode, result.MessageKey, result.Data);
+                result.ResultCode,
+                result.MessageKey,
+                result.Data);
         }
 
         [HttpPut("{id:long}")]
-        public async Task<IActionResult> Edit(
+        public async Task<IActionResult> Update(
             long id,
             [FromBody] UnitUpdateRequest request)
         {
-            if (!TryGetCurrentUserId(out var userId, out var error))
-                return error!;
-
-            var result = await _service.EditAsync(id, request, userId);
+            var result = await _service.UpdateAsync(
+                id,
+                request,
+                _currentUser.UserId ?? 0);
 
             return CreateResponse(
-                result.ResultCode, result.MessageKey, result.Data);
+                result.ResultCode,
+                result.MessageKey,
+                result.Data);
+        }
+
+        [HttpPost("bulk")]
+        public async Task<IActionResult> BulkSave(
+            [FromBody] UnitBulkSaveRequest request)
+        {
+            var result = await _service.BulkSaveAsync(
+                request,
+                _currentUser.UserId ?? 0);
+
+            return CreateResponse(
+                result.ResultCode,
+                result.MessageKey,
+                result.Data);
+        }
+
+        [HttpPatch("{id:long}/active")]
+        public async Task<IActionResult> SetActive(
+            long id,
+            [FromBody] UnitSetActiveRequest request)
+        {
+            var result = await _service.SetActiveAsync(
+                id,
+                request.IsActive,
+                _currentUser.UserId ?? 0);
+
+            return CreateResponse(
+                result.ResultCode,
+                result.MessageKey);
         }
 
         [HttpDelete("{id:long}")]
         public async Task<IActionResult> Delete(long id)
         {
-            if (!TryGetCurrentUserId(out var userId, out var error))
-                return error!;
-
-            var result = await _service.DeleteAsync(id, userId);
-
-            return CreateResponse(
-                result.ResultCode, result.MessageKey, null);
-        }
-
-        [HttpPost("bulk-save")]
-        public async Task<IActionResult> BulkSave(
-            [FromBody] UnitBulkSaveRequest request)
-        {
-            var currentUserId = _currentUser.UserId;
-
-            if (!currentUserId.HasValue ||
-                currentUserId.Value <= 0 ||
-                currentUserId.Value > int.MaxValue)
-            {
-                return CreateResponse(
-                    400, "Common.InvalidUserId", null);
-            }
-
-            var result = await _service.BulkSaveAsync(
-                request, currentUserId.Value);
+            var result = await _service.DeleteAsync(
+                id,
+                _currentUser.UserId ?? 0);
 
             return CreateResponse(
-                result.Code, result.MessageKey, null);
-        }
-
-        private bool TryGetCurrentUserId(
-            out int userId,
-            out IActionResult? error)
-        {
-            userId = 0;
-            error = null;
-
-            var currentUserId = _currentUser.UserId;
-
-            if (!currentUserId.HasValue ||
-                currentUserId.Value <= 0 ||
-                currentUserId.Value > int.MaxValue)
-            {
-                error = CreateResponse(
-                    400, "Common.InvalidUserId", null);
-
-                return false;
-            }
-
-            userId = (int)currentUserId.Value;
-            return true;
+                result.ResultCode,
+                result.MessageKey);
         }
 
         private IActionResult CreateResponse(
             int resultCode,
-            string? messageKey,
-            object? data)
+            string messageKey,
+            object? data = null)
         {
-            var key = string.IsNullOrWhiteSpace(messageKey)
-                ? ApiResponseMessageMapper.GetMessageKey(resultCode)
-                : messageKey;
-
-            var statusCode =
-                ApiResponseMessageMapper.GetHttpStatusCode(resultCode);
-
-            if (resultCode >= 200 && resultCode < 300)
+            var statusCode = resultCode switch
             {
-                var response = _responseFactory.Success(
-                    resultCode, key, data);
+                200 => StatusCodes.Status200OK,
+                201 => StatusCodes.Status201Created,
+                400 => StatusCodes.Status400BadRequest,
+                401 => StatusCodes.Status401Unauthorized,
+                403 => StatusCodes.Status403Forbidden,
+                404 => StatusCodes.Status404NotFound,
+                409 => StatusCodes.Status409Conflict,
+                422 => StatusCodes.Status422UnprocessableEntity,
+                _ => StatusCodes.Status500InternalServerError
+            };
 
-                return StatusCode(statusCode, response);
+            if (statusCode >= 200 && statusCode < 300)
+            {
+                return StatusCode(
+                    statusCode,
+                    _responseFactory.Success(resultCode, messageKey, data));
             }
 
-            var errorResponse = _responseFactory.Error(resultCode, key);
-
-            return StatusCode(statusCode, errorResponse);
+            return StatusCode(
+                statusCode,
+                _responseFactory.Error(resultCode, messageKey));
         }
     }
 }

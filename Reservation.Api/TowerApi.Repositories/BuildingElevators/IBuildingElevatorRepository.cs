@@ -4,35 +4,28 @@ namespace TowerApi.Repositories.BuildingElevators
 {
     public interface IBuildingElevatorRepository
     {
-        Task<(int ResultCode, BuildingElevatorViewModel? Data)> AddAsync(
-            BuildingElevatorCreateRequest request,
-            int userId);
+        Task<(int ResultCode, List<dynamic> Data)> GetAsync(
+            BuildingElevatorQueryRequest request);
 
-        Task<(int ResultCode, BuildingElevatorViewModel? Data)> EditAsync(
-            long id,
+        Task<(int ResultCode, object? Data)> GetByIdAsync(
+            long buildingElevatorId, long buildingId);
+
+        Task<int> InsertAsync(
+            BuildingElevatorInsertRequest request, int userId);
+
+        Task<int> UpdateAsync(
+            long buildingElevatorId,
             BuildingElevatorUpdateRequest request,
             int userId);
 
-        Task<int> DeleteAsync(
-            long id,
-            long buildingId,
-            int userId);
-
-        Task<(int ResultCode, BuildingElevatorViewModel? Data)> GetByIdAsync(
-            long id,
-            long buildingId);
-
-        Task<(int ResultCode, List<BuildingElevatorViewModel> Data)> GetListAsync(
-            BuildingElevatorQueryRequest request);
+        Task<int> BulkSaveAsync(
+            BuildingElevatorBulkSaveRequest request, int userId);
 
         Task<int> SetActiveAsync(
-            long id,
-            long buildingId,
-            bool isActive,
-            int userId);
+            long buildingElevatorId, long buildingId,
+            bool isActive, int userId);
 
-        Task<int> BulkSaveAsync(
-            IEnumerable<BuildingElevatorBulkItem> items,
-            int userId);
+        Task<int> DeleteAsync(
+            long buildingElevatorId, long buildingId, int userId);
     }
 }

@@ -12,199 +12,173 @@ namespace TowerApi.Services.Unit
             _repository = repository;
         }
 
-        public async Task<(int ResultCode, string MessageKey, object? Data)>
-            GetListAsync(UnitQueryRequest request)
+        private static int? ValidateUserId(long currentUserId)
         {
-            if (request == null ||
-                request.PageNumber < 1 ||
-                request.PageSize < 1 ||
-                request.PageSize > 500 ||
-                (request.BuildingId.HasValue && request.BuildingId.Value <= 0) ||
-                (request.BuildingFloorId.HasValue && request.BuildingFloorId.Value <= 0))
-            {
-                return (400, "Units.InvalidQueryRequest", null);
-            }
-
-            var result = await _repository.GetListAsync(request);
-
-            return (result.ResultCode, result.ResultMessage, result.Data);
-        }
-
-        public async Task<(int ResultCode, string MessageKey, object? Data)>
-            GetByIdAsync(long unitId, bool includeDeleted)
-        {
-            if (unitId <= 0)
-                return (400, "Units.InvalidUnitId", null);
-
-            var result = await _repository.GetByIdAsync(unitId, includeDeleted);
-
-            return (result.ResultCode, result.ResultMessage, result.Data);
-        }
-
-        public async Task<(int ResultCode, string MessageKey, object? Data)>
-            AddAsync(UnitCreateRequest request, int userId)
-        {
-            if (request == null)
-                return (400, "Common.InvalidRequest", null);
-
-            if (userId <= 0)
-                return (400, "Common.InvalidUserId", null);
-
-            var validation = ValidateRequest(request);
-
-            if (validation != null)
-                return (400, validation, null);
-
-            var result = await _repository.AddAsync(request, userId);
-
-            return (result.ResultCode, result.ResultMessage, result.Data);
-        }
-
-        public async Task<(int ResultCode, string MessageKey, object? Data)>
-            EditAsync(long unitId, UnitUpdateRequest request, int userId)
-        {
-            if (unitId <= 0)
-                return (400, "Units.InvalidUnitId", null);
-
-            if (request == null)
-                return (400, "Common.InvalidRequest", null);
-
-            if (userId <= 0)
-                return (400, "Common.InvalidUserId", null);
-
-            var validation = ValidateRequest(request);
-
-            if (validation != null)
-                return (400, validation, null);
-
-            var result = await _repository.EditAsync(unitId, request, userId);
-
-            return (result.ResultCode, result.ResultMessage, result.Data);
-        }
-
-        public async Task<(int ResultCode, string MessageKey)>
-            DeleteAsync(long unitId, int userId)
-        {
-            if (unitId <= 0)
-                return (400, "Units.InvalidUnitId");
-
-            if (userId <= 0)
-                return (400, "Common.InvalidUserId");
-
-            return await _repository.DeleteAsync(unitId, userId);
-        }
-
-        public async Task<UnitBulkServiceResult>
-            BulkSaveAsync(UnitBulkSaveRequest request, long currentUserId)
-        {
-            if (request?.Units == null || request.Units.Count == 0)
-            {
-                return new UnitBulkServiceResult
-                {
-                    Code = 400,
-                    MessageKey = "Units.InvalidBulkData"
-                };
-            }
-
             if (currentUserId <= 0 || currentUserId > int.MaxValue)
+                return null;
+
+            return (int)currentUserId;
+        }
+
+        private static string GetMessageKey(int resultCode, string operation)
+        {
+            return resultCode switch
             {
-                return new UnitBulkServiceResult
-                {
-                    Code = 400,
-                    MessageKey = "Common.InvalidUserId"
-                };
-            }
-
-            var duplicateIds = request.Units
-                .Where(x => x.UnitId.HasValue && x.UnitId.Value > 0)
-                .GroupBy(x => x.UnitId)
-                .Any(g => g.Count() > 1);
-
-            if (duplicateIds)
-            {
-                return new UnitBulkServiceResult
-                {
-                    Code = 400,
-                    MessageKey = "Units.DuplicateIds"
-                };
-            }
-
-            foreach (var item in request.Units)
-            {
-                var validation = ValidateBulkItem(item);
-
-                if (validation != null)
-                {
-                    return new UnitBulkServiceResult
-                    {
-                        Code = 400,
-                        MessageKey = validation
-                    };
-                }
-            }
-
-            // برای تشخیص تکرار شماره واحد در درخواست گروهی،
-            // سیاست نهایی شماره‌گذاری از BuildingConfigurations خوانده می‌شود.
-            // بنابراین کنترل قطعی تکرار در Stored Procedure انجام می‌شود.
-
-            var result = await _repository.BulkSaveAsync(
-                request.Units, currentUserId);
-
-            return new UnitBulkServiceResult
-            {
-                Code = result.ResultCode,
-                MessageKey = result.ResultMessage ?? "Common.SystemError"
+                200 => $"Unit.{operation}Successfully",
+                201 => "Unit.CreatedSuccessfully",
+                400 => "Unit.InvalidData",
+                404 => "Unit.NotFound",
+                409 => "Unit.Conflict",
+                _ => "Common.InternalServerError"
             };
         }
 
-        private static string? ValidateRequest(UnitCreateRequest request)
+        public async Task<(int ResultCode, string MessageKey, object? Data)> GetAsync(
+            UnitQueryRequest request)
         {
-            if (request.BuildingId <= 0)
-                return "Units.InvalidBuildingId";
+            if (request == null)
+                return (400, "Unit.InvalidQuery", null);
 
-            if (request.BuildingFloorId.HasValue &&
-                request.BuildingFloorId.Value <= 0)
-                return "Units.InvalidBuildingFloorId";
+            if (request.BuildingId.HasValue && request.BuildingId <= 0)
+                return (400, "Building.InvalidId", null);
 
-            if (string.IsNullOrWhiteSpace(request.UnitNumber) ||
-                request.UnitNumber.Trim().Length > 100)
-                return "Units.InvalidUnitNumber";
+            if (request.BuildingFloorId.HasValue && request.BuildingFloorId <= 0)
+                return (400, "BuildingFloor.InvalidId", null);
 
-            if (request.Area.HasValue && request.Area.Value < 0)
-                return "Units.InvalidArea";
+            var result = await _repository.GetAsync(request);
 
-            if (request.UnitDescription?.Length > 2000)
-                return "Units.InvalidDescription";
-
-            return null;
+            return (
+                result.ResultCode,
+                GetMessageKey(result.ResultCode, "Get"),
+                result.Data
+            );
         }
 
-        private static string? ValidateBulkItem(UnitBulkItem item)
+        public async Task<(int ResultCode, string MessageKey, object? Data)> GetByIdAsync(
+            long unitId)
         {
-            if (item == null)
-                return "Units.InvalidBulkData";
+            if (unitId <= 0)
+                return (400, "Unit.InvalidId", null);
 
-            if (item.UnitId.HasValue && item.UnitId.Value < 0)
-                return "Units.InvalidUnitId";
+            var result = await _repository.GetByIdAsync(unitId);
 
-            if (item.BuildingId <= 0)
-                return "Units.InvalidBuildingId";
+            return (
+                result.ResultCode,
+                GetMessageKey(result.ResultCode, "Get"),
+                result.Data
+            );
+        }
 
-            if (item.BuildingFloorId.HasValue &&
-                item.BuildingFloorId.Value <= 0)
-                return "Units.InvalidBuildingFloorId";
+        public async Task<(int ResultCode, string MessageKey, object? Data)> InsertAsync(
+            UnitInsertRequest request, long currentUserId)
+        {
+            if (request == null ||
+                request.BuildingId <= 0 ||
+                string.IsNullOrWhiteSpace(request.UnitNumber) ||
+                (request.Area.HasValue && request.Area <= 0))
+            {
+                return (400, "Unit.InvalidData", null);
+            }
 
-            if (string.IsNullOrWhiteSpace(item.UnitNumber) ||
-                item.UnitNumber.Trim().Length > 100)
-                return "Units.InvalidUnitNumber";
+            var userId = ValidateUserId(currentUserId);
+            if (!userId.HasValue)
+                return (401, "Common.Unauthorized", null);
 
-            if (item.Area.HasValue && item.Area.Value < 0)
-                return "Units.InvalidArea";
+            var result = await _repository.InsertAsync(request, userId.Value);
 
-            if (item.UnitDescription?.Length > 2000)
-                return "Units.InvalidDescription";
+            return (
+                result.ResultCode,
+                GetMessageKey(result.ResultCode, "Insert"),
+                result.Data
+            );
+        }
 
-            return null;
+        public async Task<(int ResultCode, string MessageKey, object? Data)> UpdateAsync(
+            long unitId, UnitUpdateRequest request, long currentUserId)
+        {
+            if (unitId <= 0)
+                return (400, "Unit.InvalidId", null);
+
+            if (request == null ||
+                string.IsNullOrWhiteSpace(request.UnitNumber) ||
+                (request.Area.HasValue && request.Area <= 0) ||
+                (request.BuildingFloorId.HasValue && request.BuildingFloorId <= 0))
+            {
+                return (400, "Unit.InvalidData", null);
+            }
+
+            var userId = ValidateUserId(currentUserId);
+            if (!userId.HasValue)
+                return (401, "Common.Unauthorized", null);
+
+            var result = await _repository.UpdateAsync(
+                unitId, request, userId.Value);
+
+            return (
+                result.ResultCode,
+                GetMessageKey(result.ResultCode, "Update"),
+                result.Data
+            );
+        }
+
+        public async Task<(int ResultCode, string MessageKey, object? Data)> BulkSaveAsync(
+            UnitBulkSaveRequest request, long currentUserId)
+        {
+            if (request?.Items == null || request.Items.Count == 0)
+                return (400, "Unit.EmptyItems", null);
+
+            if (request.Items.Any(x =>
+                x.BuildingId <= 0 ||
+                string.IsNullOrWhiteSpace(x.UnitNumber) ||
+                (x.Area.HasValue && x.Area <= 0) ||
+                x.UnitId < 0 ||
+                (x.BuildingFloorId.HasValue && x.BuildingFloorId <= 0)))
+            {
+                return (400, "Unit.InvalidData", null);
+            }
+
+            var userId = ValidateUserId(currentUserId);
+            if (!userId.HasValue)
+                return (401, "Common.Unauthorized", null);
+
+            var result = await _repository.BulkSaveAsync(request, userId.Value);
+
+            return (
+                result.ResultCode,
+                GetMessageKey(result.ResultCode, "BulkSave"),
+                result.Data
+            );
+        }
+
+        public async Task<(int ResultCode, string MessageKey)> SetActiveAsync(
+            long unitId, bool isActive, long currentUserId)
+        {
+            if (unitId <= 0)
+                return (400, "Unit.InvalidId");
+
+            var userId = ValidateUserId(currentUserId);
+            if (!userId.HasValue)
+                return (401, "Common.Unauthorized");
+
+            var resultCode = await _repository.SetActiveAsync(
+                unitId, isActive, userId.Value);
+
+            return (resultCode, GetMessageKey(resultCode, "SetActive"));
+        }
+
+        public async Task<(int ResultCode, string MessageKey)> DeleteAsync(
+            long unitId, long currentUserId)
+        {
+            if (unitId <= 0)
+                return (400, "Unit.InvalidId");
+
+            var userId = ValidateUserId(currentUserId);
+            if (!userId.HasValue)
+                return (401, "Common.Unauthorized");
+
+            var resultCode = await _repository.DeleteAsync(unitId, userId.Value);
+
+            return (resultCode, GetMessageKey(resultCode, "Delete"));
         }
     }
 }

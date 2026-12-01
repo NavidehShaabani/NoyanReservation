@@ -312,68 +312,50 @@
   <data name="BuildingConfiguration.UpdatedSuccessfully" xml:space="preserve">
     <value>Configuration updated successfully.</value>
   </data>
-  <data name="BuildingElevator.AddSuccess" xml:space="preserve">
-    <value>Elevator created successfully.</value>
+  <data name="BuildingElevator.BulkSaveSuccessfully" xml:space="preserve">
+    <value>Building elevators saved successfully.</value>
   </data>
-  <data name="BuildingElevator.BulkEmpty" xml:space="preserve">
-    <value>The elevator list for bulk save is empty.</value>
-  </data>
-  <data name="BuildingElevator.BulkSaveSuccess" xml:space="preserve">
-    <value>Elevators saved successfully.</value>
-  </data>
-  <data name="BuildingElevator.DeleteSuccess" xml:space="preserve">
-    <value>Elevator deleted successfully.</value>
+  <data name="BuildingElevator.DeleteSuccessfully" xml:space="preserve">
+    <value>Building elevator deleted successfully.</value>
   </data>
   <data name="BuildingElevator.DuplicateCode" xml:space="preserve">
-    <value>This elevator code already exists in the building.</value>
+    <value>An elevator with this code already exists in this building.</value>
   </data>
-  <data name="BuildingElevator.DuplicateCodeInRequest" xml:space="preserve">
-    <value>Duplicate elevator codes were found in the request.</value>
+  <data name="BuildingElevator.DuplicateItems" xml:space="preserve">
+    <value>Duplicate elevator codes in the submitted items.</value>
   </data>
-  <data name="BuildingElevator.DuplicateIdInRequest" xml:space="preserve">
-    <value>Duplicate elevator IDs were found in the request.</value>
+  <data name="BuildingElevator.EmptyItems" xml:space="preserve">
+    <value>No elevators were supplied.</value>
   </data>
-  <data name="BuildingElevator.EditSuccess" xml:space="preserve">
-    <value>Elevator updated successfully.</value>
+  <data name="BuildingElevator.GetSuccessfully" xml:space="preserve">
+    <value>Building elevators retrieved successfully.</value>
   </data>
-  <data name="BuildingElevator.HasDependencies" xml:space="preserve">
-    <value>The elevator cannot be deleted because it has floor or staircase associations.</value>
+  <data name="BuildingElevator.InsertSuccessfully" xml:space="preserve">
+    <value>Building elevator created successfully.</value>
   </data>
-  <data name="BuildingElevator.InvalidCapacity" xml:space="preserve">
-    <value>Elevator capacity must be greater than zero.</value>
-  </data>
-  <data name="BuildingElevator.InvalidCode" xml:space="preserve">
-    <value>Elevator code is required and cannot exceed 60 characters.</value>
-  </data>
-  <data name="BuildingElevator.InvalidDescription" xml:space="preserve">
-    <value>Elevator description cannot exceed 1000 characters.</value>
-  </data>
-  <data name="BuildingElevator.InvalidDisplayOrder" xml:space="preserve">
-    <value>Display order must be greater than zero.</value>
-  </data>
-  <data name="BuildingElevator.InvalidEnglishName" xml:space="preserve">
-    <value>English elevator name cannot exceed 200 characters.</value>
+  <data name="BuildingElevator.InvalidData" xml:space="preserve">
+    <value>Invalid elevator data.</value>
   </data>
   <data name="BuildingElevator.InvalidId" xml:space="preserve">
-    <value>Invalid elevator ID.</value>
+    <value>Invalid building or elevator ID.</value>
   </data>
-  <data name="BuildingElevator.InvalidMaxWeight" xml:space="preserve">
-    <value>Maximum weight must be greater than zero.</value>
+  <data name="BuildingElevator.InvalidPagination" xml:space="preserve">
+    <value>Invalid page number or page size.</value>
   </data>
-  <data name="BuildingElevator.InvalidName" xml:space="preserve">
-    <value>Elevator name is required and cannot exceed 200 characters.</value>
-  </data>
-  <data name="BuildingElevator.InvalidSearch" xml:space="preserve">
-    <value>Invalid search text.</value>
+  <data name="BuildingElevator.InvalidQuery" xml:space="preserve">
+    <value>Invalid search parameters.</value>
   </data>
   <data name="BuildingElevator.InvalidType" xml:space="preserve">
     <value>Invalid elevator type.</value>
   </data>
-  <data name="BuildingElevator.ListSuccess" xml:space="preserve">
-    <value>Elevators retrieved successfully.</value>
-  </data>
   <data name="BuildingElevator.NotFound" xml:space="preserve">
-    <value>The requested elevator was not found.</value>
+    <value>The requested elevator was not found in this building.</value>
+  </data>
+  <data name="BuildingElevator.SetActiveSuccessfully" xml:space="preserve">
+    <value>Building elevator status updated successfully.</value>
+  </data>
+  <data name="BuildingElevator.UpdateSuccessfully" xml:space="preserve">
+    <value>Building elevator updated successfully.</value>
   </data>
   <data name="BuildingFloor.BuildingNotFound" xml:space="preserve">
     <value>Building not found.</value>
@@ -1251,77 +1233,41 @@
   <data name="SpaceAmenity.Save.Success" xml:space="preserve">
     <value>Space amenity saved successfully.</value>
   </data>
-  <data name="Units.BuildingNotFound" xml:space="preserve">
-    <value>The requested building was not found.</value>
+  <data name="Unit.BulkSaveSuccessfully" xml:space="preserve">
+    <value>Units saved successfully.</value>
   </data>
-  <data name="Units.BulkSaveSuccessfully" xml:space="preserve">
-    <value>Units were saved and updated successfully.</value>
+  <data name="Unit.Conflict" xml:space="preserve">
+    <value>The submitted data conflicts with existing data or building/floor constraints.</value>
   </data>
-  <data name="Units.Conflict" xml:space="preserve">
-    <value>A unit with the same number already exists on this floor of the building.</value>
+  <data name="Unit.CreatedSuccessfully" xml:space="preserve">
+    <value>Unit created successfully.</value>
   </data>
-  <data name="Units.CreatedSuccessfully" xml:space="preserve">
-    <value>The unit was created successfully.</value>
+  <data name="Unit.DeleteSuccessfully" xml:space="preserve">
+    <value>Unit deleted successfully.</value>
   </data>
-  <data name="Units.DeletedSuccessfully" xml:space="preserve">
-    <value>The unit was deleted successfully.</value>
+  <data name="Unit.EmptyItems" xml:space="preserve">
+    <value>No records were supplied.</value>
   </data>
-  <data name="Units.DuplicateIds" xml:space="preserve">
-    <value>Duplicate IDs were found in the submitted data.</value>
+  <data name="Unit.GetSuccessfully" xml:space="preserve">
+    <value>Units retrieved successfully.</value>
   </data>
-  <data name="Units.DuplicateUnitNumber" xml:space="preserve">
-    <value>This unit number already exists in the building or floor.</value>
+  <data name="Unit.InvalidData" xml:space="preserve">
+    <value>Invalid unit data.</value>
   </data>
-  <data name="Units.FloorCapacityExceeded" xml:space="preserve">
-    <value>The floor's maximum unit capacity has been reached.</value>
+  <data name="Unit.InvalidId" xml:space="preserve">
+    <value>Invalid unit ID.</value>
   </data>
-  <data name="Units.FloorInactive" xml:space="preserve">
-    <value>The selected floor is inactive.</value>
+  <data name="Unit.InvalidQuery" xml:space="preserve">
+    <value>Invalid search parameters.</value>
   </data>
-  <data name="Units.FloorNotFound" xml:space="preserve">
-    <value>The requested floor was not found or does not belong to the selected building.</value>
+  <data name="Unit.NotFound" xml:space="preserve">
+    <value>Unit not found.</value>
   </data>
-  <data name="Units.InvalidArea" xml:space="preserve">
-    <value>The unit area cannot be negative.</value>
+  <data name="Unit.SetActiveSuccessfully" xml:space="preserve">
+    <value>Unit status updated successfully.</value>
   </data>
-  <data name="Units.InvalidBuildingConfiguration" xml:space="preserve">
-    <value>The building's unit numbering configuration is invalid.</value>
-  </data>
-  <data name="Units.InvalidBuildingFloorId" xml:space="preserve">
-    <value>The floor ID is invalid.</value>
-  </data>
-  <data name="Units.InvalidBuildingId" xml:space="preserve">
-    <value>The building ID is invalid.</value>
-  </data>
-  <data name="Units.InvalidBulkData" xml:space="preserve">
-    <value>The submitted bulk data is invalid.</value>
-  </data>
-  <data name="Units.InvalidData" xml:space="preserve">
-    <value>The submitted unit data is invalid.</value>
-  </data>
-  <data name="Units.InvalidDescription" xml:space="preserve">
-    <value>The unit description must not exceed 2000 characters.</value>
-  </data>
-  <data name="Units.InvalidFloorNumber" xml:space="preserve">
-    <value>The floor number does not match the selected floor.</value>
-  </data>
-  <data name="Units.InvalidQueryRequest" xml:space="preserve">
-    <value>The query or pagination parameters are invalid.</value>
-  </data>
-  <data name="Units.InvalidUnitId" xml:space="preserve">
-    <value>The unit ID is invalid.</value>
-  </data>
-  <data name="Units.InvalidUnitNumber" xml:space="preserve">
-    <value>The unit number is required and must not exceed 100 characters.</value>
-  </data>
-  <data name="Units.NotFound" xml:space="preserve">
-    <value>The requested unit was not found.</value>
-  </data>
-  <data name="Units.ReferenceNotFound" xml:space="preserve">
-    <value>The selected building or one of the submitted units was not found, has been deleted, or is inactive.</value>
-  </data>
-  <data name="Units.UpdatedSuccessfully" xml:space="preserve">
-    <value>The unit was updated successfully.</value>
+  <data name="Unit.UpdateSuccessfully" xml:space="preserve">
+    <value>Unit updated successfully.</value>
   </data>
   <data name="UnitStaircases.BulkSaveSuccessfully" xml:space="preserve">
     <value>The unit-staircase relations were saved successfully.</value>

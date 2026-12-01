@@ -5,22 +5,25 @@ namespace TowerApi.Services.Unit
 {
     public interface IUnitService
     {
-        Task<(int ResultCode, string MessageKey, object? Data)>
-            GetListAsync(UnitQueryRequest request);
+        Task<(int ResultCode, string MessageKey, object? Data)> GetAsync(
+            UnitQueryRequest request);
 
-        Task<(int ResultCode, string MessageKey, object? Data)>
-            GetByIdAsync(long unitId, bool includeDeleted);
+        Task<(int ResultCode, string MessageKey, object? Data)> GetByIdAsync(
+            long unitId);
 
-        Task<(int ResultCode, string MessageKey, object? Data)>
-            AddAsync(UnitCreateRequest request, int userId);
+        Task<(int ResultCode, string MessageKey, object? Data)> InsertAsync(
+            UnitInsertRequest request, long currentUserId);
 
-        Task<(int ResultCode, string MessageKey, object? Data)>
-            EditAsync(long unitId, UnitUpdateRequest request, int userId);
+        Task<(int ResultCode, string MessageKey, object? Data)> UpdateAsync(
+            long unitId, UnitUpdateRequest request, long currentUserId);
 
-        Task<(int ResultCode, string MessageKey)>
-            DeleteAsync(long unitId, int userId);
+        Task<(int ResultCode, string MessageKey, object? Data)> BulkSaveAsync(
+            UnitBulkSaveRequest request, long currentUserId);
 
-        Task<UnitBulkServiceResult>
-            BulkSaveAsync(UnitBulkSaveRequest request, long currentUserId);
+        Task<(int ResultCode, string MessageKey)> SetActiveAsync(
+            long unitId, bool isActive, long currentUserId);
+
+        Task<(int ResultCode, string MessageKey)> DeleteAsync(
+            long unitId, long currentUserId);
     }
 }

@@ -27,29 +27,11 @@ namespace TowerApi.Controllers
             _responseFactory = responseFactory;
         }
 
-        [HttpPost]
-        public async Task<IActionResult> Add(
-            [FromBody] BuildingElevatorCreateRequest request)
+        [HttpGet]
+        public async Task<IActionResult> Get(
+            [FromQuery] BuildingElevatorQueryRequest request)
         {
-            var result = await _service.AddAsync(
-                request,
-                _currentUser.UserId ?? 0);
-
-            return CreateResponse(
-                result.ResultCode,
-                result.MessageKey,
-                result.Data);
-        }
-
-        [HttpPut("{id:long}")]
-        public async Task<IActionResult> Edit(
-            long id,
-            [FromBody] BuildingElevatorUpdateRequest request)
-        {
-            var result = await _service.EditAsync(
-                id,
-                request,
-                _currentUser.UserId ?? 0);
+            var result = await _service.GetAsync(request);
 
             return CreateResponse(
                 result.ResultCode,
@@ -70,19 +52,35 @@ namespace TowerApi.Controllers
                 result.Data);
         }
 
-        [HttpGet]
-        public async Task<IActionResult> GetList(
-            [FromQuery] BuildingElevatorQueryRequest request)
+        [HttpPost]
+        public async Task<IActionResult> Insert(
+            [FromBody] BuildingElevatorInsertRequest request)
         {
-            var result = await _service.GetListAsync(request);
+            var result = await _service.InsertAsync(
+                request,
+                _currentUser.UserId ?? 0);
 
             return CreateResponse(
                 result.ResultCode,
-                result.MessageKey,
-                result.Data);
+                result.MessageKey);
         }
 
-        [HttpPost("bulk-save")]
+        [HttpPut("{id:long}")]
+        public async Task<IActionResult> Update(
+            long id,
+            [FromBody] BuildingElevatorUpdateRequest request)
+        {
+            var result = await _service.UpdateAsync(
+                id,
+                request,
+                _currentUser.UserId ?? 0);
+
+            return CreateResponse(
+                result.ResultCode,
+                result.MessageKey);
+        }
+
+        [HttpPost("bulk")]
         public async Task<IActionResult> BulkSave(
             [FromBody] BuildingElevatorBulkSaveRequest request)
         {
@@ -98,12 +96,11 @@ namespace TowerApi.Controllers
         [HttpPatch("{id:long}/active")]
         public async Task<IActionResult> SetActive(
             long id,
-            [FromQuery] long buildingId,
             [FromBody] BuildingElevatorActiveRequest request)
         {
             var result = await _service.SetActiveAsync(
                 id,
-                buildingId,
+                request.BuildingId,
                 request.IsActive,
                 _currentUser.UserId ?? 0);
 
@@ -132,27 +129,10 @@ namespace TowerApi.Controllers
             string messageKey,
             object? data = null)
         {
-            if (resultCode >= 200 && resultCode < 300)
+            var statusCode = resultCode switch
             {
-                return StatusCode(
-                    resultCode,
-                    _responseFactory.Success(
-                        resultCode,
-                        messageKey,
-                        data));
-            }
-
-            return StatusCode(
-                GetHttpStatusCode(resultCode),
-                _responseFactory.Error(
-                    resultCode,
-                    messageKey));
-        }
-
-        private static int GetHttpStatusCode(int resultCode)
-        {
-            return resultCode switch
-            {
+                200 => StatusCodes.Status200OK,
+                201 => StatusCodes.Status201Created,
                 400 => StatusCodes.Status400BadRequest,
                 401 => StatusCodes.Status401Unauthorized,
                 403 => StatusCodes.Status403Forbidden,
@@ -161,6 +141,17 @@ namespace TowerApi.Controllers
                 422 => StatusCodes.Status422UnprocessableEntity,
                 _ => StatusCodes.Status500InternalServerError
             };
+
+            if (statusCode >= 200 && statusCode < 300)
+            {
+                return StatusCode(
+                    statusCode,
+                    _responseFactory.Success(resultCode, messageKey, data));
+            }
+
+            return StatusCode(
+                statusCode,
+                _responseFactory.Error(resultCode, messageKey));
         }
     }
 }

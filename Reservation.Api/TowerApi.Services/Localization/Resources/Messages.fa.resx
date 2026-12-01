@@ -378,18 +378,6 @@
   <data name="Geo.GetByIdSuccessfully" xml:space="preserve">
     <value>اطلاعات موقعیت جغرافیایی با موفقیت دریافت شد.</value>
   </data>
-  <data name="Units.BulkSaveSuccessfully" xml:space="preserve">
-    <value>عملیات ثبت و ویرایش واحدها با موفقیت انجام شد.</value>
-  </data>
-  <data name="Units.Conflict" xml:space="preserve">
-    <value>شماره واحد در این ساختمان و طبقه قبلاً ثبت شده است.</value>
-  </data>
-  <data name="Units.InvalidData" xml:space="preserve">
-    <value>اطلاعات ارسالی واحدها معتبر نیست.</value>
-  </data>
-  <data name="Units.ReferenceNotFound" xml:space="preserve">
-    <value>ساختمان انتخاب‌شده یا یکی از واحدهای ارسالی یافت نشد، حذف شده یا غیرفعال است.</value>
-  </data>
   <data name="Common.UnexpectedError" xml:space="preserve">
     <value>خطای پیش‌بینی‌نشده‌ای رخ داد.</value>
   </data>
@@ -876,66 +864,6 @@
   <data name="BuildingFloorStaircases.UpdatedSuccessfully" xml:space="preserve">
     <value>ارتباط طبقه و راه‌پله با موفقیت ویرایش شد.</value>
   </data>
-  <data name="Units.BuildingNotFound" xml:space="preserve">
-    <value>ساختمان موردنظر یافت نشد.</value>
-  </data>
-  <data name="Units.CreatedSuccessfully" xml:space="preserve">
-    <value>واحد با موفقیت ثبت شد.</value>
-  </data>
-  <data name="Units.DeletedSuccessfully" xml:space="preserve">
-    <value>واحد با موفقیت حذف شد.</value>
-  </data>
-  <data name="Units.DuplicateIds" xml:space="preserve">
-    <value>شناسه تکراری در اطلاعات ارسالی وجود دارد.</value>
-  </data>
-  <data name="Units.DuplicateUnitNumber" xml:space="preserve">
-    <value>شماره واحد در این ساختمان یا طبقه قبلاً ثبت شده است.</value>
-  </data>
-  <data name="Units.FloorCapacityExceeded" xml:space="preserve">
-    <value>ظرفیت مجاز طبقه تکمیل شده است.</value>
-  </data>
-  <data name="Units.FloorInactive" xml:space="preserve">
-    <value>طبقه انتخاب‌شده غیرفعال است.</value>
-  </data>
-  <data name="Units.FloorNotFound" xml:space="preserve">
-    <value>طبقه موردنظر یافت نشد یا به ساختمان انتخاب‌شده تعلق ندارد.</value>
-  </data>
-  <data name="Units.InvalidArea" xml:space="preserve">
-    <value>مساحت واحد نمی‌تواند منفی باشد.</value>
-  </data>
-  <data name="Units.InvalidBuildingConfiguration" xml:space="preserve">
-    <value>تنظیمات شماره‌گذاری واحدهای ساختمان معتبر نیست.</value>
-  </data>
-  <data name="Units.InvalidBuildingFloorId" xml:space="preserve">
-    <value>شناسه طبقه نامعتبر است.</value>
-  </data>
-  <data name="Units.InvalidBuildingId" xml:space="preserve">
-    <value>شناسه ساختمان نامعتبر است.</value>
-  </data>
-  <data name="Units.InvalidBulkData" xml:space="preserve">
-    <value>اطلاعات ارسالی برای ثبت گروهی نامعتبر است.</value>
-  </data>
-  <data name="Units.InvalidDescription" xml:space="preserve">
-    <value>توضیحات واحد نباید بیشتر از ۲۰۰۰ کاراکتر باشد.</value>
-  </data>
-  <data name="Units.InvalidFloorNumber" xml:space="preserve">
-    <value>شماره طبقه با اطلاعات طبقه انتخاب‌شده مطابقت ندارد.</value>
-  </data>
-  <data name="Units.InvalidQueryRequest" xml:space="preserve">
-    <value>اطلاعات فیلتر یا صفحه‌بندی نامعتبر است.</value>
-  </data>
-  <data name="Units.InvalidUnitId" xml:space="preserve">
-    <value>شناسه واحد نامعتبر است.</value>
-  </data>
-  <data name="Units.InvalidUnitNumber" xml:space="preserve">
-    <value>شماره واحد الزامی است و نباید بیشتر از ۱۰۰ کاراکتر باشد.</value>
-  </data>
-  <data name="Units.NotFound" xml:space="preserve">
-    <value>واحد موردنظر یافت نشد.</value>
-  </data>
-  <data name="Units.UpdatedSuccessfully" xml:space="preserve">
-    <value>اطلاعات واحد با موفقیت ویرایش شد.</value>
-  </data>
   <data name="UnitStaircases.BulkSaveSuccessfully" xml:space="preserve">
     <value>ارتباط‌های واحدها با موفقیت ذخیره شدند.</value>
   </data>
@@ -1155,69 +1083,6 @@
   <data name="Building.InvalidId" xml:space="preserve">
     <value>شناسه ساختمان معتبر نیست.</value>
   </data>
-  <data name="BuildingElevator.AddSuccess" xml:space="preserve">
-    <value>آسانسور با موفقیت ثبت شد.</value>
-  </data>
-  <data name="BuildingElevator.BulkEmpty" xml:space="preserve">
-    <value>فهرست آسانسورها برای ثبت گروهی خالی است.</value>
-  </data>
-  <data name="BuildingElevator.BulkSaveSuccess" xml:space="preserve">
-    <value>اطلاعات آسانسورها با موفقیت ثبت یا به‌روزرسانی شد.</value>
-  </data>
-  <data name="BuildingElevator.DeleteSuccess" xml:space="preserve">
-    <value>آسانسور با موفقیت حذف شد.</value>
-  </data>
-  <data name="BuildingElevator.DuplicateCode" xml:space="preserve">
-    <value>این کد آسانسور قبلاً در ساختمان ثبت شده است.</value>
-  </data>
-  <data name="BuildingElevator.DuplicateCodeInRequest" xml:space="preserve">
-    <value>در اطلاعات ارسالی، کد آسانسور تکراری وجود دارد.</value>
-  </data>
-  <data name="BuildingElevator.DuplicateIdInRequest" xml:space="preserve">
-    <value>در اطلاعات ارسالی، شناسه آسانسور تکراری وجود دارد.</value>
-  </data>
-  <data name="BuildingElevator.EditSuccess" xml:space="preserve">
-    <value>اطلاعات آسانسور با موفقیت ویرایش شد.</value>
-  </data>
-  <data name="BuildingElevator.HasDependencies" xml:space="preserve">
-    <value>به دلیل وجود ارتباط با طبقات یا راه‌پله‌ها، امکان حذف آسانسور وجود ندارد.</value>
-  </data>
-  <data name="BuildingElevator.InvalidCapacity" xml:space="preserve">
-    <value>ظرفیت آسانسور باید بیشتر از صفر باشد.</value>
-  </data>
-  <data name="BuildingElevator.InvalidCode" xml:space="preserve">
-    <value>کد آسانسور الزامی است و حداکثر ۶۰ کاراکتر می‌تواند باشد.</value>
-  </data>
-  <data name="BuildingElevator.InvalidDescription" xml:space="preserve">
-    <value>توضیحات آسانسور حداکثر ۱۰۰۰ کاراکتر می‌تواند باشد.</value>
-  </data>
-  <data name="BuildingElevator.InvalidDisplayOrder" xml:space="preserve">
-    <value>ترتیب نمایش باید بیشتر از صفر باشد.</value>
-  </data>
-  <data name="BuildingElevator.InvalidEnglishName" xml:space="preserve">
-    <value>نام انگلیسی آسانسور حداکثر ۲۰۰ کاراکتر می‌تواند باشد.</value>
-  </data>
-  <data name="BuildingElevator.InvalidId" xml:space="preserve">
-    <value>شناسه آسانسور معتبر نیست.</value>
-  </data>
-  <data name="BuildingElevator.InvalidMaxWeight" xml:space="preserve">
-    <value>حداکثر وزن باید بیشتر از صفر باشد.</value>
-  </data>
-  <data name="BuildingElevator.InvalidName" xml:space="preserve">
-    <value>نام آسانسور الزامی است و حداکثر ۲۰۰ کاراکتر می‌تواند باشد.</value>
-  </data>
-  <data name="BuildingElevator.InvalidSearch" xml:space="preserve">
-    <value>عبارت جستجو معتبر نیست.</value>
-  </data>
-  <data name="BuildingElevator.InvalidType" xml:space="preserve">
-    <value>نوع آسانسور معتبر نیست.</value>
-  </data>
-  <data name="BuildingElevator.ListSuccess" xml:space="preserve">
-    <value>اطلاعات آسانسورها با موفقیت دریافت شد.</value>
-  </data>
-  <data name="BuildingElevator.NotFound" xml:space="preserve">
-    <value>آسانسور موردنظر پیدا نشد.</value>
-  </data>
   <data name="Common.BulkLimitExceeded" xml:space="preserve">
     <value>تعداد رکوردهای ارسالی از حد مجاز بیشتر است.</value>
   </data>
@@ -1391,5 +1256,86 @@
   </data>
   <data name="BuildingFloor.UpdatedSuccessfully" xml:space="preserve">
     <value>اطلاعات طبقه با موفقیت ویرایش شد.</value>
+  </data>
+  <data name="BuildingElevator.BulkSaveSuccessfully" xml:space="preserve">
+    <value>اطلاعات آسانسورها با موفقیت ذخیره شد.</value>
+  </data>
+  <data name="BuildingElevator.DeleteSuccessfully" xml:space="preserve">
+    <value>آسانسور با موفقیت حذف شد.</value>
+  </data>
+  <data name="BuildingElevator.DuplicateCode" xml:space="preserve">
+    <value>کد آسانسور در این ساختمان قبلاً ثبت شده است.</value>
+  </data>
+  <data name="BuildingElevator.DuplicateItems" xml:space="preserve">
+    <value>کد آسانسور در اطلاعات ارسالی تکراری است.</value>
+  </data>
+  <data name="BuildingElevator.EmptyItems" xml:space="preserve">
+    <value>هیچ آسانسوری برای ذخیره ارسال نشده است.</value>
+  </data>
+  <data name="BuildingElevator.GetSuccessfully" xml:space="preserve">
+    <value>اطلاعات آسانسورها با موفقیت دریافت شد.</value>
+  </data>
+  <data name="BuildingElevator.InsertSuccessfully" xml:space="preserve">
+    <value>آسانسور با موفقیت ثبت شد.</value>
+  </data>
+  <data name="BuildingElevator.InvalidData" xml:space="preserve">
+    <value>اطلاعات واردشده برای آسانسور نامعتبر است.</value>
+  </data>
+  <data name="BuildingElevator.InvalidId" xml:space="preserve">
+    <value>شناسه ساختمان یا آسانسور نامعتبر است.</value>
+  </data>
+  <data name="BuildingElevator.InvalidPagination" xml:space="preserve">
+    <value>شماره صفحه یا تعداد رکوردهای درخواستی نامعتبر است.</value>
+  </data>
+  <data name="BuildingElevator.InvalidQuery" xml:space="preserve">
+    <value>اطلاعات جستجو نامعتبر است.</value>
+  </data>
+  <data name="BuildingElevator.InvalidType" xml:space="preserve">
+    <value>نوع آسانسور نامعتبر است.</value>
+  </data>
+  <data name="BuildingElevator.NotFound" xml:space="preserve">
+    <value>آسانسور موردنظر در ساختمان پیدا نشد.</value>
+  </data>
+  <data name="BuildingElevator.SetActiveSuccessfully" xml:space="preserve">
+    <value>وضعیت آسانسور با موفقیت تغییر کرد.</value>
+  </data>
+  <data name="BuildingElevator.UpdateSuccessfully" xml:space="preserve">
+    <value>اطلاعات آسانسور با موفقیت ویرایش شد.</value>
+  </data>
+  <data name="Unit.BulkSaveSuccessfully" xml:space="preserve">
+    <value>اطلاعات واحدها با موفقیت ثبت و به‌روزرسانی شد.</value>
+  </data>
+  <data name="Unit.Conflict" xml:space="preserve">
+    <value>اطلاعات ارسالی با اطلاعات موجود یا محدودیت‌های ساختمان و طبقه مغایرت دارد.</value>
+  </data>
+  <data name="Unit.CreatedSuccessfully" xml:space="preserve">
+    <value>واحد با موفقیت ثبت شد.</value>
+  </data>
+  <data name="Unit.DeleteSuccessfully" xml:space="preserve">
+    <value>واحد با موفقیت حذف شد.</value>
+  </data>
+  <data name="Unit.EmptyItems" xml:space="preserve">
+    <value>هیچ رکوردی برای ثبت ارسال نشده است.</value>
+  </data>
+  <data name="Unit.GetSuccessfully" xml:space="preserve">
+    <value>اطلاعات واحدها با موفقیت دریافت شد.</value>
+  </data>
+  <data name="Unit.InvalidData" xml:space="preserve">
+    <value>اطلاعات واحد نامعتبر است.</value>
+  </data>
+  <data name="Unit.InvalidId" xml:space="preserve">
+    <value>شناسه واحد نامعتبر است.</value>
+  </data>
+  <data name="Unit.InvalidQuery" xml:space="preserve">
+    <value>اطلاعات جستجو نامعتبر است.</value>
+  </data>
+  <data name="Unit.NotFound" xml:space="preserve">
+    <value>واحد موردنظر پیدا نشد.</value>
+  </data>
+  <data name="Unit.SetActiveSuccessfully" xml:space="preserve">
+    <value>وضعیت واحد با موفقیت تغییر کرد.</value>
+  </data>
+  <data name="Unit.UpdateSuccessfully" xml:space="preserve">
+    <value>اطلاعات واحد با موفقیت ویرایش شد.</value>
   </data>
 </root>
