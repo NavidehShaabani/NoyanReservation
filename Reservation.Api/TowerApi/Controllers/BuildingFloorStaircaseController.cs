@@ -12,13 +12,13 @@ namespace TowerApi.Controllers
     [ApiController]
     [Route("api/[controller]")]
     [Authorize]
-    public class BuildingFloorStaircaseController : ControllerBase
+    public class BuildingFloorStaircasesController : ControllerBase
     {
         private readonly IBuildingFloorStaircaseService _service;
         private readonly ICurrentUser _currentUser;
         private readonly IApiResponseFactory _responseFactory;
 
-        public BuildingFloorStaircaseController(
+        public BuildingFloorStaircasesController(
             IBuildingFloorStaircaseService service,
             ICurrentUser currentUser,
             IApiResponseFactory responseFactory)
@@ -28,14 +28,39 @@ namespace TowerApi.Controllers
             _responseFactory = responseFactory;
         }
 
+        private IActionResult CreateResponse(
+            int resultCode,
+            string messageKey,
+            object? data = null)
+        {
+            var statusCode =
+                ApiResponseMessageMapper.GetHttpStatusCode(resultCode);
+
+            if (statusCode >= 200 && statusCode < 300)
+            {
+                var response = _responseFactory.Success(
+                    resultCode,
+                    messageKey,
+                    data);
+
+                return StatusCode(statusCode, response);
+            }
+
+            var error = _responseFactory.Error(resultCode, messageKey);
+
+            return StatusCode(statusCode, error);
+        }
+
         [HttpGet]
-        public async Task<IActionResult> GetList(
+        public async Task<IActionResult> Get(
             [FromQuery] BuildingFloorStaircaseQueryRequest request)
         {
-            var result = await _service.GetListAsync(request);
+            var result = await _service.GetAsync(request);
 
             return CreateResponse(
-                result.ResultCode, result.MessageKey, result.Data);
+                result.ResultCode,
+                result.MessageKey,
+                result.Data);
         }
 
         [HttpGet("{id:long}")]
@@ -44,112 +69,74 @@ namespace TowerApi.Controllers
             var result = await _service.GetByIdAsync(id);
 
             return CreateResponse(
-                result.ResultCode, result.MessageKey, result.Data);
+                result.ResultCode,
+                result.MessageKey,
+                result.Data);
         }
 
         [HttpPost]
-        public async Task<IActionResult> Add(
-            [FromBody] BuildingFloorStaircaseCreateRequest request)
+        public async Task<IActionResult> Insert(
+            [FromBody] BuildingFloorStaircaseInsertRequest request)
         {
-            if (!TryGetCurrentUserId(out var userId, out var error))
-                return error!;
-
-            var result = await _service.AddAsync(request, userId);
+            var result = await _service.InsertAsync(
+                request,
+                _currentUser.UserId ?? 0);
 
             return CreateResponse(
-                result.ResultCode, result.MessageKey, result.Data);
+                result.ResultCode,
+                result.MessageKey);
         }
 
         [HttpPut("{id:long}")]
-        public async Task<IActionResult> Edit(
+        public async Task<IActionResult> Update(
             long id,
             [FromBody] BuildingFloorStaircaseUpdateRequest request)
         {
-            if (!TryGetCurrentUserId(out var userId, out var error))
-                return error!;
-
-            var result = await _service.EditAsync(id, request, userId);
+            var result = await _service.UpdateAsync(
+                id,
+                request,
+                _currentUser.UserId ?? 0);
 
             return CreateResponse(
-                result.ResultCode, result.MessageKey, result.Data);
+                result.ResultCode,
+                result.MessageKey);
+        }
+
+        [HttpPost("bulk")]
+        public async Task<IActionResult> BulkSave(
+            [FromBody] BuildingFloorStaircaseBulkSaveRequest request)
+        {
+            var result = await _service.BulkSaveAsync(
+                request,
+                _currentUser.UserId ?? 0);
+
+            return CreateResponse(
+                result.ResultCode,
+                result.MessageKey);
+        }
+
+        [HttpPatch("{id:long}/active")]
+        public async Task<IActionResult> SetActive(
+            long id,
+            [FromBody] BuildingFloorStaircaseActiveRequest request)
+        {
+            var result = await _service.SetActiveAsync(
+                id,
+                request.IsActive);
+
+            return CreateResponse(
+                result.ResultCode,
+                result.MessageKey);
         }
 
         [HttpDelete("{id:long}")]
         public async Task<IActionResult> Delete(long id)
         {
-            if (!TryGetCurrentUserId(out var userId, out var error))
-                return error!;
-
-            var result = await _service.DeleteAsync(id, userId);
+            var result = await _service.DeleteAsync(id);
 
             return CreateResponse(
-                result.ResultCode, result.MessageKey, null);
-        }
-
-        [HttpPost("bulk-save")]
-        public async Task<IActionResult> BulkSave(
-            [FromBody] BuildingFloorStaircaseBulkSaveRequest request)
-        {
-            var currentUserId = _currentUser.UserId;
-
-            if (!currentUserId.HasValue ||
-                currentUserId.Value <= 0 ||
-                currentUserId.Value > int.MaxValue)
-            {
-                return CreateResponse(
-                    400, "Common.InvalidUserId", null);
-            }
-
-            var result = await _service.BulkSaveAsync(
-                request, currentUserId.Value);
-
-            return CreateResponse(
-                result.Code, result.MessageKey, null);
-        }
-
-        private bool TryGetCurrentUserId(
-            out int userId, out IActionResult? error)
-        {
-            userId = 0;
-            error = null;
-
-            var currentUserId = _currentUser.UserId;
-
-            if (!currentUserId.HasValue ||
-                currentUserId.Value <= 0 ||
-                currentUserId.Value > int.MaxValue)
-            {
-                error = CreateResponse(
-                    400, "Common.InvalidUserId", null);
-
-                return false;
-            }
-
-            userId = (int)currentUserId.Value;
-            return true;
-        }
-
-        private IActionResult CreateResponse(
-            int resultCode, string? messageKey, object? data)
-        {
-            var key = string.IsNullOrWhiteSpace(messageKey)
-                ? ApiResponseMessageMapper.GetMessageKey(resultCode)
-                : messageKey;
-
-            var statusCode =
-                ApiResponseMessageMapper.GetHttpStatusCode(resultCode);
-
-            if (resultCode >= 200 && resultCode < 300)
-            {
-                var response = _responseFactory.Success(
-                    resultCode, key, data);
-
-                return StatusCode(statusCode, response);
-            }
-
-            var errorResponse = _responseFactory.Error(resultCode, key);
-
-            return StatusCode(statusCode, errorResponse);
+                result.ResultCode,
+                result.MessageKey);
         }
     }
 }

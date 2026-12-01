@@ -15,183 +15,144 @@ namespace TowerApi.Repositories.UnitStaircase
             _connectionFactory = connectionFactory;
         }
 
-        public async Task<(
-            int ResultCode,
-            string ResultMessage,
-            UnitStaircaseViewModel? Data)>
-            AddAsync(UnitStaircaseCreateRequest request, int? userCreater)
-        {
-            using var connection = _connectionFactory.CreateConnection();
-
-            var parameters = CreateParameters(request);
-
-            parameters.Add("@UserCreater", userCreater, DbType.Int32);
-            AddOutputParameters(parameters);
-
-            var data = await connection.QueryFirstOrDefaultAsync<UnitStaircaseViewModel>(
-                "dbo.UnitStaircasesAdd",
-                parameters,
-                commandType: CommandType.StoredProcedure);
-
-            return (
-                parameters.Get<int>("@ResultCode"),
-                parameters.Get<string>("@ResultMessage")
-                    ?? "Common.SystemError",
-                data
-            );
-        }
-
-        public async Task<(
-            int ResultCode,
-            string ResultMessage,
-            UnitStaircaseViewModel? Data)>
-            EditAsync(
-                long unitStaircaseId,
-                UnitStaircaseUpdateRequest request)
-        {
-            using var connection = _connectionFactory.CreateConnection();
-
-            var parameters = CreateParameters(request);
-
-            parameters.Add(
-                "@UnitStaircaseId",
-                unitStaircaseId,
-                DbType.Int64);
-
-            AddOutputParameters(parameters);
-
-            var data = await connection.QueryFirstOrDefaultAsync<UnitStaircaseViewModel>(
-                "dbo.UnitStaircasesEdit",
-                parameters,
-                commandType: CommandType.StoredProcedure);
-
-            return (
-                parameters.Get<int>("@ResultCode"),
-                parameters.Get<string>("@ResultMessage")
-                    ?? "Common.SystemError",
-                data
-            );
-        }
-
-        public async Task<(int ResultCode, string ResultMessage)>
-            DeleteAsync(long unitStaircaseId)
+        public async Task<(int ResultCode, List<dynamic> Data)> GetAsync(
+            UnitStaircaseGetRequest request)
         {
             using var connection = _connectionFactory.CreateConnection();
 
             var parameters = new DynamicParameters();
 
-            parameters.Add(
-                "@UnitStaircaseId",
-                unitStaircaseId,
-                DbType.Int64);
+            parameters.Add("@UnitId", request.UnitId);
+            parameters.Add("@BuildingFloorId", request.BuildingFloorId);
+            parameters.Add("@BuildingStaircaseId", request.BuildingStaircaseId);
+            parameters.Add("@IsActive", request.IsActive);
 
-            AddOutputParameters(parameters);
+            parameters.Add("@ResultCode", dbType: DbType.Int32,
+                direction: ParameterDirection.Output);
 
-            await connection.ExecuteAsync(
-                "dbo.UnitStaircasesDel",
-                parameters,
-                commandType: CommandType.StoredProcedure);
+            parameters.Add("@ResultMessage", dbType: DbType.String,
+                size: 500, direction: ParameterDirection.Output);
 
-            return (
-                parameters.Get<int>("@ResultCode"),
-                parameters.Get<string>("@ResultMessage")
-                    ?? "Common.SystemError"
-            );
-        }
-
-        public async Task<(
-            int ResultCode,
-            string ResultMessage,
-            UnitStaircaseViewModel? Data)>
-            GetByIdAsync(long unitStaircaseId)
-        {
-            using var connection = _connectionFactory.CreateConnection();
-
-            var parameters = new DynamicParameters();
-
-            parameters.Add(
-                "@UnitStaircaseId",
-                unitStaircaseId,
-                DbType.Int64);
-
-            parameters.Add("@UnitId", null, DbType.Int64);
-            parameters.Add("@BuildingFloorId", null, DbType.Int64);
-            parameters.Add("@BuildingStaircaseId", null, DbType.Int64);
-            parameters.Add("@IsPrimary", null, DbType.Boolean);
-            parameters.Add("@IsActive", null, DbType.Boolean);
-            parameters.Add("@PageNumber", 1, DbType.Int32);
-            parameters.Add("@PageSize", 1, DbType.Int32);
-
-            AddOutputParameters(parameters);
-
-            var data = await connection.QueryFirstOrDefaultAsync<UnitStaircaseViewModel>(
-                "dbo.UnitStaircasesGet",
-                parameters,
-                commandType: CommandType.StoredProcedure);
-
-            var code = parameters.Get<int>("@ResultCode");
-            var message = parameters.Get<string>("@ResultMessage")
-                          ?? "Common.SystemError";
-
-            if (code == 200 && data == null)
-                return (404, "UnitStaircases.NotFound", null);
-
-            return (code, message, data);
-        }
-
-        public async Task<(
-            int ResultCode,
-            string ResultMessage,
-            List<UnitStaircaseViewModel> Data)>
-            GetListAsync(UnitStaircaseQueryRequest request)
-        {
-            using var connection = _connectionFactory.CreateConnection();
-
-            var parameters = new DynamicParameters();
-
-            parameters.Add("@UnitStaircaseId", null, DbType.Int64);
-            parameters.Add("@UnitId", request.UnitId, DbType.Int64);
-            parameters.Add(
-                "@BuildingFloorId",
-                request.BuildingFloorId,
-                DbType.Int64);
-
-            parameters.Add(
-                "@BuildingStaircaseId",
-                request.BuildingStaircaseId,
-                DbType.Int64);
-
-            parameters.Add("@IsPrimary", request.IsPrimary, DbType.Boolean);
-            parameters.Add("@IsActive", request.IsActive, DbType.Boolean);
-            parameters.Add("@PageNumber", request.PageNumber, DbType.Int32);
-            parameters.Add("@PageSize", request.PageSize, DbType.Int32);
-
-            AddOutputParameters(parameters);
-
-            var data = (await connection.QueryAsync<UnitStaircaseViewModel>(
-                "dbo.UnitStaircasesGet",
+            var data = (await connection.QueryAsync<dynamic>(
+                "dbo.UnitStaircases_Get",
                 parameters,
                 commandType: CommandType.StoredProcedure)).ToList();
 
-            return (
-                parameters.Get<int>("@ResultCode"),
-                parameters.Get<string>("@ResultMessage")
-                    ?? "Common.SystemError",
-                data
-            );
+            var resultCode = parameters.Get<int>("@ResultCode");
+
+            return (resultCode, data);
         }
 
-        public async Task<(int ResultCode, string? ResultMessage)>
-            BulkSaveAsync(
-                IEnumerable<UnitStaircaseBulkItem> items,
-                long currentUserId)
+        public async Task<(int ResultCode, object? Data)> GetByIdAsync(
+            long unitStaircaseId)
         {
-            if (currentUserId <= 0 || currentUserId > int.MaxValue)
-                return (400, "Common.InvalidUserId");
-
             using var connection = _connectionFactory.CreateConnection();
 
-            var table = CreateBulkDataTable(items);
+            var parameters = new DynamicParameters();
+
+            parameters.Add("@UnitStaircaseId", unitStaircaseId);
+
+            parameters.Add("@ResultCode", dbType: DbType.Int32,
+                direction: ParameterDirection.Output);
+
+            parameters.Add("@ResultMessage", dbType: DbType.String,
+                size: 500, direction: ParameterDirection.Output);
+
+            var data = await connection.QueryFirstOrDefaultAsync<dynamic>(
+                "dbo.UnitStaircases_GetById",
+                parameters,
+                commandType: CommandType.StoredProcedure);
+
+            var resultCode = parameters.Get<int>("@ResultCode");
+
+            return (resultCode, data);
+        }
+
+        public async Task<int> InsertAsync(
+            long unitId,
+            long buildingStaircaseId,
+            bool isPrimary,
+            int? userId)
+        {
+            using var connection = _connectionFactory.CreateConnection();
+
+            var parameters = new DynamicParameters();
+
+            parameters.Add("@UnitId", unitId);
+            parameters.Add("@BuildingStaircaseId", buildingStaircaseId);
+            parameters.Add("@IsPrimary", isPrimary);
+            parameters.Add("@UserId", userId);
+
+            parameters.Add("@ResultCode", dbType: DbType.Int32,
+                direction: ParameterDirection.Output);
+
+            parameters.Add("@ResultMessage", dbType: DbType.String,
+                size: 500, direction: ParameterDirection.Output);
+
+            await connection.ExecuteAsync(
+                "dbo.UnitStaircases_Insert",
+                parameters,
+                commandType: CommandType.StoredProcedure);
+
+            return parameters.Get<int>("@ResultCode");
+        }
+
+        public async Task<int> UpdateAsync(
+            long unitStaircaseId,
+            bool isPrimary,
+            bool isActive,
+            int? userId)
+        {
+            using var connection = _connectionFactory.CreateConnection();
+
+            var parameters = new DynamicParameters();
+
+            parameters.Add("@UnitStaircaseId", unitStaircaseId);
+            parameters.Add("@IsPrimary", isPrimary);
+            parameters.Add("@IsActive", isActive);
+            parameters.Add("@UserId", userId);
+
+            parameters.Add("@ResultCode", dbType: DbType.Int32,
+                direction: ParameterDirection.Output);
+
+            parameters.Add("@ResultMessage", dbType: DbType.String,
+                size: 500, direction: ParameterDirection.Output);
+
+            await connection.ExecuteAsync(
+                "dbo.UnitStaircases_Update",
+                parameters,
+                commandType: CommandType.StoredProcedure);
+
+            return parameters.Get<int>("@ResultCode");
+        }
+
+        public async Task<int> BulkSaveAsync(
+            UnitStaircaseBulkSaveRequest request,
+            int? userId)
+        {
+            using var connection = _connectionFactory.CreateConnection();
+
+            var table = new DataTable();
+
+            // ترتیب و نوع ستون‌ها باید با CREATE TYPE واقعی تطبیق داده شود.
+            table.Columns.Add("UnitStaircaseId", typeof(long));
+            table.Columns.Add("UnitId", typeof(long));
+            table.Columns.Add("BuildingFloorId", typeof(long));
+            table.Columns.Add("BuildingStaircaseId", typeof(long));
+            table.Columns.Add("IsPrimary", typeof(bool));
+            table.Columns.Add("IsActive", typeof(bool));
+
+            foreach (var item in request.Items)
+            {
+                table.Rows.Add(
+                    item.UnitStaircaseId,
+                    item.UnitId,
+                    item.BuildingFloorId,
+                    item.BuildingStaircaseId,
+                    item.IsPrimary,
+                    item.IsActive
+                );
+            }
 
             var parameters = new DynamicParameters();
 
@@ -200,91 +161,67 @@ namespace TowerApi.Repositories.UnitStaircase
                 table.AsTableValuedParameter(
                     "dbo.UnitStaircaseBulkSaveType"));
 
-            parameters.Add(
-                "@CurrentUserId",
-                currentUserId,
-                DbType.Int64);
+            parameters.Add("@UserId", userId);
 
-            AddOutputParameters(parameters);
+            parameters.Add("@ResultCode", dbType: DbType.Int32,
+                direction: ParameterDirection.Output);
+
+            parameters.Add("@ResultMessage", dbType: DbType.String,
+                size: 500, direction: ParameterDirection.Output);
 
             await connection.ExecuteAsync(
                 "dbo.UnitStaircases_BulkSave",
                 parameters,
                 commandType: CommandType.StoredProcedure);
 
-            return (
-                parameters.Get<int>("@ResultCode"),
-                parameters.Get<string>("@ResultMessage")
-                    ?? "Common.SystemError"
-            );
+            return parameters.Get<int>("@ResultCode");
         }
 
-        private static DynamicParameters CreateParameters(
-            UnitStaircaseCreateRequest request)
+        public async Task<int> SetActiveAsync(
+            long unitStaircaseId,
+            bool isActive)
         {
+            using var connection = _connectionFactory.CreateConnection();
+
             var parameters = new DynamicParameters();
 
-            parameters.Add("@UnitId", request.UnitId, DbType.Int64);
-            parameters.Add(
-                "@BuildingFloorId",
-                request.BuildingFloorId,
-                DbType.Int64);
+            parameters.Add("@UnitStaircaseId", unitStaircaseId);
+            parameters.Add("@IsActive", isActive);
 
-            parameters.Add(
-                "@BuildingStaircaseId",
-                request.BuildingStaircaseId,
-                DbType.Int64);
-
-            parameters.Add("@IsPrimary", request.IsPrimary, DbType.Boolean);
-            parameters.Add("@IsActive", request.IsActive, DbType.Boolean);
-
-            return parameters;
-        }
-
-        private static void AddOutputParameters(
-            DynamicParameters parameters)
-        {
-            parameters.Add(
-                "@ResultCode",
-                dbType: DbType.Int32,
+            parameters.Add("@ResultCode", dbType: DbType.Int32,
                 direction: ParameterDirection.Output);
 
-            parameters.Add(
-                "@ResultMessage",
-                dbType: DbType.String,
-                size: 500,
-                direction: ParameterDirection.Output);
+            parameters.Add("@ResultMessage", dbType: DbType.String,
+                size: 500, direction: ParameterDirection.Output);
+
+            await connection.ExecuteAsync(
+                "dbo.UnitStaircases_SetActive",
+                parameters,
+                commandType: CommandType.StoredProcedure);
+
+            return parameters.Get<int>("@ResultCode");
         }
 
-        private static DataTable CreateBulkDataTable(
-            IEnumerable<UnitStaircaseBulkItem> items)
+        public async Task<int> DeleteAsync(long unitStaircaseId)
         {
-            var table = new DataTable();
+            using var connection = _connectionFactory.CreateConnection();
 
-            table.Columns.Add("UnitStaircaseId", typeof(long));
-            table.Columns.Add("UnitId", typeof(long));
-            table.Columns.Add("BuildingFloorId", typeof(long));
-            table.Columns.Add("BuildingStaircaseId", typeof(long));
-            table.Columns.Add("IsPrimary", typeof(bool));
-            table.Columns.Add("IsActive", typeof(bool));
+            var parameters = new DynamicParameters();
 
-            foreach (var item in items)
-            {
-                table.Rows.Add(
-                    item.UnitStaircaseId.HasValue &&
-                    item.UnitStaircaseId.Value > 0
-                        ? item.UnitStaircaseId.Value
-                        : DBNull.Value,
+            parameters.Add("@UnitStaircaseId", unitStaircaseId);
 
-                    item.UnitId,
-                    item.BuildingFloorId,
-                    item.BuildingStaircaseId,
-                    item.IsPrimary ?? false,
-                    item.IsActive ?? true
-                );
-            }
+            parameters.Add("@ResultCode", dbType: DbType.Int32,
+                direction: ParameterDirection.Output);
 
-            return table;
+            parameters.Add("@ResultMessage", dbType: DbType.String,
+                size: 500, direction: ParameterDirection.Output);
+
+            await connection.ExecuteAsync(
+                "dbo.UnitStaircases_Delete",
+                parameters,
+                commandType: CommandType.StoredProcedure);
+
+            return parameters.Get<int>("@ResultCode");
         }
     }
 }

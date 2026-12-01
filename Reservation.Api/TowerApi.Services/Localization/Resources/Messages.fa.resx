@@ -759,123 +759,6 @@
   <data name="Common.InvalidPaginationParameters" xml:space="preserve">
     <value>مقادیر صفحه‌بندی نامعتبر است.</value>
   </data>
-  <data name="BuildingFloorStaircases.BuildingNotFound" xml:space="preserve">
-    <value>ساختمان موردنظر یافت نشد.</value>
-  </data>
-  <data name="BuildingFloorStaircases.BulkSaveSuccessfully" xml:space="preserve">
-    <value>ارتباط‌های طبقات و راه‌پله‌ها با موفقیت ذخیره شدند.</value>
-  </data>
-  <data name="BuildingFloorStaircases.Conflict" xml:space="preserve">
-    <value>این ارتباط قبلاً ثبت شده یا با اطلاعات موجود تداخل دارد.</value>
-  </data>
-  <data name="BuildingFloorStaircases.CreatedSuccessfully" xml:space="preserve">
-    <value>ارتباط طبقه و راه‌پله با موفقیت ثبت شد.</value>
-  </data>
-  <data name="BuildingFloorStaircases.DeletedSuccessfully" xml:space="preserve">
-    <value>ارتباط طبقه و راه‌پله با موفقیت غیرفعال شد.</value>
-  </data>
-  <data name="BuildingFloorStaircases.DuplicateIds" xml:space="preserve">
-    <value>شناسه تکراری در اطلاعات ارسالی وجود دارد.</value>
-  </data>
-  <data name="BuildingFloorStaircases.DuplicateMappings" xml:space="preserve">
-    <value>ارتباط تکراری بین طبقه و راه‌پله در اطلاعات ارسالی وجود دارد.</value>
-  </data>
-  <data name="BuildingFloorStaircases.FloorNotFound" xml:space="preserve">
-    <value>طبقه موردنظر یافت نشد یا غیرفعال است.</value>
-  </data>
-  <data name="BuildingFloorStaircases.InvalidBuildingFloorId" xml:space="preserve">
-    <value>شناسه طبقه نامعتبر است.</value>
-  </data>
-  <data name="BuildingFloorStaircases.InvalidBuildingId" xml:space="preserve">
-    <value>شناسه ساختمان نامعتبر است.</value>
-  </data>
-  <data name="BuildingFloorStaircases.InvalidBuildingStaircaseId" xml:space="preserve">
-    <value>شناسه راه‌پله نامعتبر است.</value>
-  </data>
-  <data name="BuildingFloorStaircases.InvalidBulkData" xml:space="preserve">
-    <value>اطلاعات ارسالی برای ثبت گروهی نامعتبر است.</value>
-  </data>
-  <data name="BuildingFloorStaircases.InvalidId" xml:space="preserve">
-    <value>شناسه ارتباط طبقه و راه‌پله نامعتبر است.</value>
-  </data>
-  <data name="BuildingFloorStaircases.InvalidQueryRequest" xml:space="preserve">
-    <value>اطلاعات فیلتر یا صفحه‌بندی نامعتبر است.</value>
-  </data>
-  <data name="BuildingFloorStaircases.NotFound" xml:space="preserve">
-    <value>ارتباط موردنظر بین طبقه و راه‌پله یافت نشد.</value>
-  </data>
-  <data name="BuildingFloorStaircases.StaircaseNotFound" xml:space="preserve">
-    <value>راه‌پله موردنظر یافت نشد یا غیرفعال و حذف‌شده است.</value>
-  </data>
-  <data name="BuildingFloorStaircases.UpdatedSuccessfully" xml:space="preserve">
-    <value>ارتباط طبقه و راه‌پله با موفقیت ویرایش شد.</value>
-  </data>
-  <data name="UnitStaircases.BulkSaveSuccessfully" xml:space="preserve">
-    <value>ارتباط‌های واحدها با موفقیت ذخیره شدند.</value>
-  </data>
-  <data name="UnitStaircases.CreatedSuccessfully" xml:space="preserve">
-    <value>ارتباط واحد و راه‌پله با موفقیت ثبت شد.</value>
-  </data>
-  <data name="UnitStaircases.DeletedSuccessfully" xml:space="preserve">
-    <value>ارتباط واحد و راه‌پله با موفقیت غیرفعال شد.</value>
-  </data>
-  <data name="UnitStaircases.DuplicateIds" xml:space="preserve">
-    <value>شناسه تکراری در اطلاعات ارسالی وجود دارد.</value>
-  </data>
-  <data name="UnitStaircases.DuplicateRelation" xml:space="preserve">
-    <value>این ارتباط قبلاً ثبت شده است.</value>
-  </data>
-  <data name="UnitStaircases.FloorMismatch" xml:space="preserve">
-    <value>طبقه انتخاب‌شده با طبقه واحد مطابقت ندارد.</value>
-  </data>
-  <data name="UnitStaircases.FloorNotFound" xml:space="preserve">
-    <value>طبقه موردنظر یافت نشد.</value>
-  </data>
-  <data name="UnitStaircases.FloorStaircaseNotAssigned" xml:space="preserve">
-    <value>این راه‌پله برای طبقه انتخاب‌شده تعریف نشده است.</value>
-  </data>
-  <data name="UnitStaircases.InvalidBuildingFloorId" xml:space="preserve">
-    <value>شناسه طبقه نامعتبر است.</value>
-  </data>
-  <data name="UnitStaircases.InvalidBuildingStaircaseId" xml:space="preserve">
-    <value>شناسه راه‌پله نامعتبر است.</value>
-  </data>
-  <data name="UnitStaircases.InvalidBulkData" xml:space="preserve">
-    <value>اطلاعات ارسالی برای ثبت گروهی نامعتبر است.</value>
-  </data>
-  <data name="UnitStaircases.InvalidId" xml:space="preserve">
-    <value>شناسه ارتباط واحد و راه‌پله نامعتبر است.</value>
-  </data>
-  <data name="UnitStaircases.InvalidQueryRequest" xml:space="preserve">
-    <value>اطلاعات فیلتر یا صفحه‌بندی نامعتبر است.</value>
-  </data>
-  <data name="UnitStaircases.InvalidUnitId" xml:space="preserve">
-    <value>شناسه واحد نامعتبر است.</value>
-  </data>
-  <data name="UnitStaircases.MultiplePrimaryForUnit" xml:space="preserve">
-    <value>هر واحد فقط می‌تواند یک راه‌پله اصلی فعال داشته باشد.</value>
-  </data>
-  <data name="UnitStaircases.NotFound" xml:space="preserve">
-    <value>ارتباط موردنظر یافت نشد.</value>
-  </data>
-  <data name="UnitStaircases.PrimaryAlreadyExists" xml:space="preserve">
-    <value>برای این واحد قبلاً یک راه‌پله اصلی فعال تعریف شده است.</value>
-  </data>
-  <data name="UnitStaircases.StaircaseInactive" xml:space="preserve">
-    <value>راه‌پله غیرفعال یا حذف شده است.</value>
-  </data>
-  <data name="UnitStaircases.StaircaseNotFound" xml:space="preserve">
-    <value>راه‌پله موردنظر یافت نشد.</value>
-  </data>
-  <data name="UnitStaircases.UnitInactive" xml:space="preserve">
-    <value>واحد غیرفعال یا حذف شده است.</value>
-  </data>
-  <data name="UnitStaircases.UnitNotFound" xml:space="preserve">
-    <value>واحد موردنظر یافت نشد.</value>
-  </data>
-  <data name="UnitStaircases.UpdatedSuccessfully" xml:space="preserve">
-    <value>ارتباط واحد و راه‌پله با موفقیت ویرایش شد.</value>
-  </data>
   <data name="CommissionPlan.ActivePlanNotFound" xml:space="preserve">
     <value>طرح کارمزد فعال و معتبر پیدا نشد.</value>
   </data>
@@ -1058,27 +941,6 @@
   </data>
   <data name="BuildingFloorElevator.InvalidRelation" xml:space="preserve">
     <value>اطلاعات ارتباط طبقه و آسانسور معتبر نیست.</value>
-  </data>
-  <data name="BuildingStaircaseElevator.DuplicateId" xml:space="preserve">
-    <value>شناسه ارتباط در اطلاعات ارسالی تکراری است.</value>
-  </data>
-  <data name="BuildingStaircaseElevator.DuplicateRelation" xml:space="preserve">
-    <value>ارتباط این راه‌پله با این آسانسور در اطلاعات ارسالی تکراری است.</value>
-  </data>
-  <data name="BuildingStaircaseElevator.EmptyBulkItems" xml:space="preserve">
-    <value>لیست ارتباط‌های راه‌پله و آسانسور برای ذخیره گروهی خالی است.</value>
-  </data>
-  <data name="BuildingStaircaseElevator.InvalidElevatorId" xml:space="preserve">
-    <value>شناسه آسانسور معتبر نیست.</value>
-  </data>
-  <data name="BuildingStaircaseElevator.InvalidId" xml:space="preserve">
-    <value>شناسه ارتباط راه‌پله و آسانسور معتبر نیست.</value>
-  </data>
-  <data name="BuildingStaircaseElevator.InvalidRelation" xml:space="preserve">
-    <value>اطلاعات ارتباط راه‌پله و آسانسور معتبر نیست.</value>
-  </data>
-  <data name="BuildingStaircaseElevator.InvalidStaircaseId" xml:space="preserve">
-    <value>شناسه راه‌پله معتبر نیست.</value>
   </data>
   <data name="BuildingConfiguration.AlreadyExists" xml:space="preserve">
     <value>برای این ساختمان قبلاً تنظیمات ثبت شده است.</value>
@@ -1346,5 +1208,125 @@
   </data>
   <data name="BuildingStaircase.UpdateSuccessfully" xml:space="preserve">
     <value>اطلاعات راه‌پله با موفقیت ویرایش شد.</value>
+  </data>
+  <data name="BuildingFloorStaircase.BulkSaveSuccessfully" xml:space="preserve">
+    <value>ارتباط‌های راه‌پله و طبقه با موفقیت ذخیره شدند.</value>
+  </data>
+  <data name="BuildingFloorStaircase.DeleteSuccessfully" xml:space="preserve">
+    <value>ارتباط با موفقیت حذف شد.</value>
+  </data>
+  <data name="BuildingFloorStaircase.EmptyItems" xml:space="preserve">
+    <value>لیست ارتباط‌ها خالی است.</value>
+  </data>
+  <data name="BuildingFloorStaircase.GetByIdSuccessfully" xml:space="preserve">
+    <value>دریافت اطلاعات ارتباط با موفقیت انجام شد.</value>
+  </data>
+  <data name="BuildingFloorStaircase.GetSuccessfully" xml:space="preserve">
+    <value>دریافت ارتباط راه‌پله و طبقه با موفقیت انجام شد.</value>
+  </data>
+  <data name="BuildingFloorStaircase.InsertSuccessfully" xml:space="preserve">
+    <value>ارتباط راه‌پله و طبقه با موفقیت ثبت شد.</value>
+  </data>
+  <data name="BuildingFloorStaircase.InvalidData" xml:space="preserve">
+    <value>اطلاعات ارتباط معتبر نیست.</value>
+  </data>
+  <data name="BuildingFloorStaircase.InvalidId" xml:space="preserve">
+    <value>شناسه ارتباط معتبر نیست.</value>
+  </data>
+  <data name="BuildingFloorStaircase.InvalidUserId" xml:space="preserve">
+    <value>شناسه کاربر معتبر نیست.</value>
+  </data>
+  <data name="BuildingFloorStaircase.NotFound" xml:space="preserve">
+    <value>ارتباط موردنظر یافت نشد.</value>
+  </data>
+  <data name="BuildingFloorStaircase.RelationshipConflict" xml:space="preserve">
+    <value>طبقه یا راه‌پله نامعتبر، غیرفعال یا دارای ارتباط تکراری است.</value>
+  </data>
+  <data name="BuildingFloorStaircase.SetActiveSuccessfully" xml:space="preserve">
+    <value>وضعیت ارتباط با موفقیت تغییر کرد.</value>
+  </data>
+  <data name="BuildingFloorStaircase.UpdateSuccessfully" xml:space="preserve">
+    <value>ارتباط راه‌پله و طبقه با موفقیت ویرایش شد.</value>
+  </data>
+  <data name="BuildingFloorStaircase.UsedByActiveUnits" xml:space="preserve">
+    <value>این ارتباط توسط واحدهای فعال استفاده شده و امکان غیرفعال‌سازی آن وجود ندارد.</value>
+  </data>
+  <data name="BuildingFloorStaircase.UsedByUnits" xml:space="preserve">
+    <value>این ارتباط توسط واحدها استفاده شده و امکان حذف آن وجود ندارد.</value>
+  </data>
+  <data name="BuildingStaircaseElevator.ActiveSuccessfully" xml:space="preserve">
+    <value>وضعیت فعال بودن ارتباط با موفقیت تغییر کرد.</value>
+  </data>
+  <data name="BuildingStaircaseElevator.BulkSaveSuccessfully" xml:space="preserve">
+    <value>اطلاعات ارتباط‌های راه‌پله و آسانسور با موفقیت ذخیره شد.</value>
+  </data>
+  <data name="BuildingStaircaseElevator.CannotActivate" xml:space="preserve">
+    <value>امکان فعال‌سازی ارتباط وجود ندارد؛ راه‌پله یا آسانسور مربوطه فعال و معتبر نیست.</value>
+  </data>
+  <data name="BuildingStaircaseElevator.DeleteSuccessfully" xml:space="preserve">
+    <value>ارتباط با موفقیت حذف شد.</value>
+  </data>
+  <data name="BuildingStaircaseElevator.EmptyItems" xml:space="preserve">
+    <value>لیست اطلاعات ارسالی خالی است.</value>
+  </data>
+  <data name="BuildingStaircaseElevator.GetByIdSuccessfully" xml:space="preserve">
+    <value>دریافت اطلاعات ارتباط با موفقیت انجام شد.</value>
+  </data>
+  <data name="BuildingStaircaseElevator.GetSuccessfully" xml:space="preserve">
+    <value>دریافت ارتباط‌های راه‌پله و آسانسور با موفقیت انجام شد.</value>
+  </data>
+  <data name="BuildingStaircaseElevator.InsertSuccessfully" xml:space="preserve">
+    <value>ارتباط راه‌پله و آسانسور با موفقیت ثبت شد.</value>
+  </data>
+  <data name="BuildingStaircaseElevator.InvalidData" xml:space="preserve">
+    <value>اطلاعات ارسالی معتبر نیست.</value>
+  </data>
+  <data name="BuildingStaircaseElevator.InvalidUserId" xml:space="preserve">
+    <value>شناسه کاربر معتبر نیست.</value>
+  </data>
+  <data name="BuildingStaircaseElevator.NotFound" xml:space="preserve">
+    <value>ارتباط یا اطلاعات موردنظر یافت نشد.</value>
+  </data>
+  <data name="BuildingStaircaseElevator.RelationshipConflict" xml:space="preserve">
+    <value>ارتباط تکراری است یا اطلاعات ارتباط با یکدیگر سازگار نیستند.</value>
+  </data>
+  <data name="BuildingStaircaseElevator.UpdateSuccessfully" xml:space="preserve">
+    <value>ارتباط راه‌پله و آسانسور با موفقیت ویرایش شد.</value>
+  </data>
+  <data name="UnitStaircase.ActiveSuccessfully" xml:space="preserve">
+    <value>وضعیت ارتباط راه‌پله با واحد با موفقیت تغییر کرد.</value>
+  </data>
+  <data name="UnitStaircase.BulkSaveSuccessfully" xml:space="preserve">
+    <value>اطلاعات ارتباط راه‌پله‌ها با واحدها با موفقیت ذخیره شد.</value>
+  </data>
+  <data name="UnitStaircase.Conflict" xml:space="preserve">
+    <value>اطلاعات ارسالی با محدودیت‌های ارتباط واحد و راه‌پله مغایرت دارد.</value>
+  </data>
+  <data name="UnitStaircase.DeleteSuccessfully" xml:space="preserve">
+    <value>ارتباط راه‌پله با واحد با موفقیت حذف شد.</value>
+  </data>
+  <data name="UnitStaircase.EmptyItems" xml:space="preserve">
+    <value>هیچ رکوردی برای ذخیره ارسال نشده است.</value>
+  </data>
+  <data name="UnitStaircase.GetByIdSuccessfully" xml:space="preserve">
+    <value>اطلاعات ارتباط راه‌پله با واحد با موفقیت دریافت شد.</value>
+  </data>
+  <data name="UnitStaircase.GetSuccessfully" xml:space="preserve">
+    <value>اطلاعات ارتباط راه‌پله با واحد با موفقیت دریافت شد.</value>
+  </data>
+  <data name="UnitStaircase.InsertSuccessfully" xml:space="preserve">
+    <value>راه‌پله با موفقیت به واحد اختصاص داده شد.</value>
+  </data>
+  <data name="UnitStaircase.InvalidData" xml:space="preserve">
+    <value>اطلاعات ارسالی نامعتبر است.</value>
+  </data>
+  <data name="UnitStaircase.InvalidUserId" xml:space="preserve">
+    <value>شناسه کاربر معتبر نیست.</value>
+  </data>
+  <data name="UnitStaircase.NotFound" xml:space="preserve">
+    <value>ارتباط راه‌پله با واحد یافت نشد.</value>
+  </data>
+  <data name="UnitStaircase.UpdateSuccessfully" xml:space="preserve">
+    <value>اطلاعات ارتباط راه‌پله با واحد با موفقیت ویرایش شد.</value>
   </data>
 </root>

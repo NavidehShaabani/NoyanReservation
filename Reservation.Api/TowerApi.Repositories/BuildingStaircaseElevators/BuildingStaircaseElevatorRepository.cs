@@ -6,7 +6,7 @@ using TowerApi.Repositories.DataBase;
 namespace TowerApi.Repositories.BuildingStaircaseElevators
 {
     public class BuildingStaircaseElevatorRepository
-    : IBuildingStaircaseElevatorRepository
+        : IBuildingStaircaseElevatorRepository
     {
         private readonly IDbConnectionFactory _connectionFactory;
 
@@ -16,180 +16,115 @@ namespace TowerApi.Repositories.BuildingStaircaseElevators
             _connectionFactory = connectionFactory;
         }
 
-        public async Task<(
-            int ResultCode,
-            BuildingStaircaseElevatorViewModel? Data)> AddAsync(
-            BuildingStaircaseElevatorCreateRequest request,
-            int userId)
+        public async Task<(int ResultCode, object? Data)> GetAsync(
+            BuildingStaircaseElevatorGetRequest request)
         {
             using var connection = _connectionFactory.CreateConnection();
 
             var parameters = new DynamicParameters();
 
-            parameters.Add("@BuildingId", request.BuildingId);
-            parameters.Add("@BuildingStaircaseId", request.BuildingStaircaseId);
-            parameters.Add("@BuildingElevatorId", request.BuildingElevatorId);
-            parameters.Add("@IsActive", request.IsActive);
-            parameters.Add("@UserId", userId);
+            parameters.Add("@BuildingId", request.BuildingId, DbType.Int64);
+            parameters.Add("@BuildingStaircaseId", request.BuildingStaircaseId, DbType.Int64);
+            parameters.Add("@BuildingElevatorId", request.BuildingElevatorId, DbType.Int64);
+            parameters.Add("@IsActive", request.IsActive, DbType.Boolean);
+            parameters.Add("@PageNumber", request.PageNumber, DbType.Int32);
+            parameters.Add("@PageSize", request.PageSize, DbType.Int32);
 
-            parameters.Add(
-                "@ResultCode",
+            parameters.Add("@ResultCode",
                 dbType: DbType.Int32,
                 direction: ParameterDirection.Output);
 
-            var data =
-                await connection.QueryFirstOrDefaultAsync<BuildingStaircaseElevatorViewModel>(
-                    "dbo.BuildingStaircaseElevators_Insert",
-                    parameters,
-                    commandType: CommandType.StoredProcedure);
-
-            return (
-                parameters.Get<int>("@ResultCode"),
-                data);
-        }
-
-        public async Task<(
-            int ResultCode,
-            BuildingStaircaseElevatorViewModel? Data)> EditAsync(
-            long id,
-            long buildingId,
-            bool isActive,
-            int userId)
-        {
-            using var connection = _connectionFactory.CreateConnection();
-
-            var parameters = new DynamicParameters();
-
-            parameters.Add("@BuildingStaircaseElevatorId", id);
-            parameters.Add("@BuildingId", buildingId);
-            parameters.Add("@IsActive", isActive);
-            parameters.Add("@UserId", userId);
-
-            parameters.Add(
-                "@ResultCode",
-                dbType: DbType.Int32,
-                direction: ParameterDirection.Output);
-
-            var data =
-                await connection.QueryFirstOrDefaultAsync<BuildingStaircaseElevatorViewModel>(
-                    "dbo.BuildingStaircaseElevators_Update",
-                    parameters,
-                    commandType: CommandType.StoredProcedure);
-
-            return (
-                parameters.Get<int>("@ResultCode"),
-                data);
-        }
-
-        public async Task<int> DeleteAsync(
-            long id,
-            long buildingId,
-            int userId)
-        {
-            using var connection = _connectionFactory.CreateConnection();
-
-            var parameters = new DynamicParameters();
-
-            parameters.Add("@BuildingStaircaseElevatorId", id);
-            parameters.Add("@BuildingId", buildingId);
-            parameters.Add("@UserId", userId);
-
-            parameters.Add(
-                "@ResultCode",
-                dbType: DbType.Int32,
-                direction: ParameterDirection.Output);
-
-            await connection.ExecuteAsync(
-                "dbo.BuildingStaircaseElevators_Delete",
+            var data = await connection.QueryAsync(
+                "dbo.BuildingStaircaseElevators_Get",
                 parameters,
                 commandType: CommandType.StoredProcedure);
 
-            return parameters.Get<int>("@ResultCode");
+            return (
+                parameters.Get<int>("@ResultCode"),
+                data.ToList()
+            );
         }
 
-        public async Task<(
-            int ResultCode,
-            BuildingStaircaseElevatorViewModel? Data)> GetByIdAsync(
-            long id,
+        public async Task<(int ResultCode, object? Data)> GetByIdAsync(
+            long buildingStaircaseElevatorId,
             long buildingId)
         {
             using var connection = _connectionFactory.CreateConnection();
 
             var parameters = new DynamicParameters();
 
-            parameters.Add("@BuildingStaircaseElevatorId", id);
-            parameters.Add("@BuildingId", buildingId);
-
             parameters.Add(
-                "@ResultCode",
+                "@BuildingStaircaseElevatorId",
+                buildingStaircaseElevatorId,
+                DbType.Int64);
+
+            parameters.Add("@BuildingId", buildingId, DbType.Int64);
+
+            parameters.Add("@ResultCode",
                 dbType: DbType.Int32,
                 direction: ParameterDirection.Output);
 
-            var data =
-                await connection.QueryFirstOrDefaultAsync<BuildingStaircaseElevatorViewModel>(
-                    "dbo.BuildingStaircaseElevators_GetById",
-                    parameters,
-                    commandType: CommandType.StoredProcedure);
+            var data = await connection.QueryFirstOrDefaultAsync(
+                "dbo.BuildingStaircaseElevators_GetById",
+                parameters,
+                commandType: CommandType.StoredProcedure);
 
             return (
                 parameters.Get<int>("@ResultCode"),
-                data);
+                data
+            );
         }
 
-        public async Task<(
-            int ResultCode,
-            List<BuildingStaircaseElevatorViewModel> Data)> GetListAsync(
-            BuildingStaircaseElevatorQueryRequest request)
+        public async Task<int> InsertAsync(
+            BuildingStaircaseElevatorInsertRequest request,
+            int currentUserId)
         {
             using var connection = _connectionFactory.CreateConnection();
 
             var parameters = new DynamicParameters();
 
-            parameters.Add("@BuildingId", request.BuildingId);
-            parameters.Add("@BuildingStaircaseId", request.BuildingStaircaseId);
-            parameters.Add("@BuildingElevatorId", request.BuildingElevatorId);
-            parameters.Add("@IsActive", request.IsActive);
-            parameters.Add("@PageNumber", request.PageNumber);
-            parameters.Add("@PageSize", request.PageSize);
+            parameters.Add("@BuildingId", request.BuildingId, DbType.Int64);
+            parameters.Add("@BuildingStaircaseId", request.BuildingStaircaseId, DbType.Int64);
+            parameters.Add("@BuildingElevatorId", request.BuildingElevatorId, DbType.Int64);
+            parameters.Add("@IsActive", request.IsActive, DbType.Boolean);
+            parameters.Add("@CurrentUserId", currentUserId, DbType.Int32);
 
-            parameters.Add(
-                "@ResultCode",
-                dbType: DbType.Int32,
-                direction: ParameterDirection.Output);
-
-            var rows =
-                await connection.QueryAsync<BuildingStaircaseElevatorViewModel>(
-                    "dbo.BuildingStaircaseElevators_Get",
-                    parameters,
-                    commandType: CommandType.StoredProcedure);
-
-            return (
-                parameters.Get<int>("@ResultCode"),
-                rows.ToList());
-        }
-
-        public async Task<int> SetActiveAsync(
-            long id,
-            long buildingId,
-            bool isActive,
-            int userId)
-        {
-            using var connection = _connectionFactory.CreateConnection();
-
-            var parameters = new DynamicParameters();
-
-            parameters.Add("@BuildingStaircaseElevatorId", id);
-            parameters.Add("@BuildingId", buildingId);
-            parameters.Add("@IsActive", isActive);
-            parameters.Add("@UserId", userId);
-
-            parameters.Add(
-                "@ResultCode",
+            parameters.Add("@ResultCode",
                 dbType: DbType.Int32,
                 direction: ParameterDirection.Output);
 
             await connection.ExecuteAsync(
-                "dbo.BuildingStaircaseElevators_Active",
+                "dbo.BuildingStaircaseElevators_Insert",
+                parameters,
+                commandType: CommandType.StoredProcedure);
+
+            return parameters.Get<int>("@ResultCode");
+        }
+
+        public async Task<int> UpdateAsync(
+            long buildingStaircaseElevatorId,
+            BuildingStaircaseElevatorUpdateRequest request)
+        {
+            using var connection = _connectionFactory.CreateConnection();
+
+            var parameters = new DynamicParameters();
+
+            parameters.Add(
+                "@BuildingStaircaseElevatorId",
+                buildingStaircaseElevatorId,
+                DbType.Int64);
+
+            parameters.Add("@BuildingId", request.BuildingId, DbType.Int64);
+            parameters.Add("@BuildingStaircaseId", request.BuildingStaircaseId, DbType.Int64);
+            parameters.Add("@BuildingElevatorId", request.BuildingElevatorId, DbType.Int64);
+            parameters.Add("@IsActive", request.IsActive, DbType.Boolean);
+
+            parameters.Add("@ResultCode",
+                dbType: DbType.Int32,
+                direction: ParameterDirection.Output);
+
+            await connection.ExecuteAsync(
+                "dbo.BuildingStaircaseElevators_Update",
                 parameters,
                 commandType: CommandType.StoredProcedure);
 
@@ -197,24 +132,43 @@ namespace TowerApi.Repositories.BuildingStaircaseElevators
         }
 
         public async Task<int> BulkSaveAsync(
-            IEnumerable<BuildingStaircaseElevatorBulkItem> items,
-            int userId)
+            BuildingStaircaseElevatorBulkSaveRequest request,
+            int currentUserId)
         {
             using var connection = _connectionFactory.CreateConnection();
 
-            var table = CreateBulkTable(items);
+            var table = new DataTable();
+
+            // ستون‌ها و ترتیب آن‌ها باید با CREATE TYPE واقعی تطبیق داده شوند.
+            table.Columns.Add("BuildingStaircaseElevatorId", typeof(long));
+            table.Columns.Add("BuildingId", typeof(long));
+            table.Columns.Add("BuildingStaircaseId", typeof(long));
+            table.Columns.Add("BuildingElevatorId", typeof(long));
+            table.Columns.Add("IsActive", typeof(bool));
+
+            foreach (var item in request.Items)
+            {
+                table.Rows.Add(
+                    item.BuildingStaircaseElevatorId.HasValue
+                        ? (object)item.BuildingStaircaseElevatorId.Value
+                        : DBNull.Value,
+                    item.BuildingId,
+                    item.BuildingStaircaseId,
+                    item.BuildingElevatorId,
+                    item.IsActive
+                );
+            }
 
             var parameters = new DynamicParameters();
 
             parameters.Add(
                 "@Items",
                 table.AsTableValuedParameter(
-                    "dbo.BuildingStaircaseElevatorBulkType"));
+                    "dbo.BuildingStaircaseElevatorBulkSaveType"));
 
-            parameters.Add("@CurrentUserId", userId);
+            parameters.Add("@CurrentUserId", currentUserId, DbType.Int32);
 
-            parameters.Add(
-                "@ResultCode",
+            parameters.Add("@ResultCode",
                 dbType: DbType.Int32,
                 direction: ParameterDirection.Output);
 
@@ -226,30 +180,60 @@ namespace TowerApi.Repositories.BuildingStaircaseElevators
             return parameters.Get<int>("@ResultCode");
         }
 
-        private static DataTable CreateBulkTable(
-            IEnumerable<BuildingStaircaseElevatorBulkItem> items)
+        public async Task<int> SetActiveAsync(
+            long buildingStaircaseElevatorId,
+            long buildingId,
+            bool isActive)
         {
-            var table = new DataTable();
+            using var connection = _connectionFactory.CreateConnection();
 
-            table.Columns.Add("BuildingStaircaseElevatorId", typeof(long));
-            table.Columns.Add("BuildingId", typeof(long));
-            table.Columns.Add("BuildingStaircaseId", typeof(long));
-            table.Columns.Add("BuildingElevatorId", typeof(long));
-            table.Columns.Add("IsActive", typeof(bool));
+            var parameters = new DynamicParameters();
 
-            foreach (var item in items)
-            {
-                table.Rows.Add(
-                    item.BuildingStaircaseElevatorId.HasValue
-                        ? item.BuildingStaircaseElevatorId.Value
-                        : DBNull.Value,
-                    item.BuildingId,
-                    item.BuildingStaircaseId,
-                    item.BuildingElevatorId,
-                    item.IsActive);
-            }
+            parameters.Add(
+                "@BuildingStaircaseElevatorId",
+                buildingStaircaseElevatorId,
+                DbType.Int64);
 
-            return table;
+            parameters.Add("@BuildingId", buildingId, DbType.Int64);
+            parameters.Add("@IsActive", isActive, DbType.Boolean);
+
+            parameters.Add("@ResultCode",
+                dbType: DbType.Int32,
+                direction: ParameterDirection.Output);
+
+            await connection.ExecuteAsync(
+                "dbo.BuildingStaircaseElevators_Active",
+                parameters,
+                commandType: CommandType.StoredProcedure);
+
+            return parameters.Get<int>("@ResultCode");
+        }
+
+        public async Task<int> DeleteAsync(
+            long buildingStaircaseElevatorId,
+            long buildingId)
+        {
+            using var connection = _connectionFactory.CreateConnection();
+
+            var parameters = new DynamicParameters();
+
+            parameters.Add(
+                "@BuildingStaircaseElevatorId",
+                buildingStaircaseElevatorId,
+                DbType.Int64);
+
+            parameters.Add("@BuildingId", buildingId, DbType.Int64);
+
+            parameters.Add("@ResultCode",
+                dbType: DbType.Int32,
+                direction: ParameterDirection.Output);
+
+            await connection.ExecuteAsync(
+                "dbo.BuildingStaircaseElevators_Delete",
+                parameters,
+                commandType: CommandType.StoredProcedure);
+
+            return parameters.Get<int>("@ResultCode");
         }
     }
 }

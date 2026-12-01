@@ -4,6 +4,7 @@ using TowerApi.Models.BuildingStaircaseElevators;
 using TowerApi.Services;
 using TowerApi.Services.ApiResponses;
 using TowerApi.Services.BuildingStaircaseElevators;
+using TowerApi.Services.Helper;
 
 namespace TowerApi.Controllers
 {
@@ -26,31 +27,36 @@ namespace TowerApi.Controllers
             _responseFactory = responseFactory;
         }
 
-        [HttpPost]
-        public async Task<IActionResult> Add(
-            [FromBody] BuildingStaircaseElevatorCreateRequest request)
+        private IActionResult CreateResponse(
+            int resultCode,
+            string messageKey,
+            object? data = null)
         {
-            var result = await _service.AddAsync(
-                request,
-                _currentUser.UserId ?? 0);
+            var statusCode =
+                ApiResponseMessageMapper.GetHttpStatusCode(resultCode);
 
-            return CreateResponse(
-                result.ResultCode,
-                result.MessageKey,
-                result.Data);
+            if (statusCode >= 200 && statusCode < 300)
+            {
+                var response = _responseFactory.Success(
+                    resultCode,
+                    messageKey,
+                    data);
+
+                return StatusCode(statusCode, response);
+            }
+
+            var error = _responseFactory.Error(
+                resultCode,
+                messageKey);
+
+            return StatusCode(statusCode, error);
         }
 
-        [HttpPut("{id:long}")]
-        public async Task<IActionResult> Edit(
-            long id,
-            [FromQuery] long buildingId,
-            [FromBody] BuildingStaircaseElevatorUpdateRequest request)
+        [HttpGet]
+        public async Task<IActionResult> Get(
+            [FromQuery] BuildingStaircaseElevatorGetRequest request)
         {
-            var result = await _service.EditAsync(
-                id,
-                buildingId,
-                request,
-                _currentUser.UserId ?? 0);
+            var result = await _service.GetAsync(request);
 
             return CreateResponse(
                 result.ResultCode,
@@ -63,7 +69,9 @@ namespace TowerApi.Controllers
             long id,
             [FromQuery] long buildingId)
         {
-            var result = await _service.GetByIdAsync(id, buildingId);
+            var result = await _service.GetByIdAsync(
+                id,
+                buildingId);
 
             return CreateResponse(
                 result.ResultCode,
@@ -71,19 +79,32 @@ namespace TowerApi.Controllers
                 result.Data);
         }
 
-        [HttpGet]
-        public async Task<IActionResult> GetList(
-            [FromQuery] BuildingStaircaseElevatorQueryRequest request)
+        [HttpPost]
+        public async Task<IActionResult> Insert(
+            [FromBody] BuildingStaircaseElevatorInsertRequest request)
         {
-            var result = await _service.GetListAsync(request);
+            var result = await _service.InsertAsync(
+                request,
+                _currentUser.UserId ?? 0);
 
             return CreateResponse(
                 result.ResultCode,
-                result.MessageKey,
-                result.Data);
+                result.MessageKey);
         }
 
-        [HttpPost("bulk-save")]
+        [HttpPut("{id:long}")]
+        public async Task<IActionResult> Update(
+            long id,
+            [FromBody] BuildingStaircaseElevatorUpdateRequest request)
+        {
+            var result = await _service.UpdateAsync(id, request);
+
+            return CreateResponse(
+                result.ResultCode,
+                result.MessageKey);
+        }
+
+        [HttpPost("bulk")]
         public async Task<IActionResult> BulkSave(
             [FromBody] BuildingStaircaseElevatorBulkSaveRequest request)
         {
@@ -99,14 +120,12 @@ namespace TowerApi.Controllers
         [HttpPatch("{id:long}/active")]
         public async Task<IActionResult> SetActive(
             long id,
-            [FromQuery] long buildingId,
             [FromBody] BuildingStaircaseElevatorActiveRequest request)
         {
             var result = await _service.SetActiveAsync(
                 id,
-                buildingId,
-                request.IsActive,
-                _currentUser.UserId ?? 0);
+                request.BuildingId,
+                request.IsActive);
 
             return CreateResponse(
                 result.ResultCode,
@@ -120,48 +139,11 @@ namespace TowerApi.Controllers
         {
             var result = await _service.DeleteAsync(
                 id,
-                buildingId,
-                _currentUser.UserId ?? 0);
+                buildingId);
 
             return CreateResponse(
                 result.ResultCode,
                 result.MessageKey);
-        }
-
-        private IActionResult CreateResponse(
-            int resultCode,
-            string messageKey,
-            object? data = null)
-        {
-            if (resultCode >= 200 && resultCode < 300)
-            {
-                return StatusCode(
-                    resultCode,
-                    _responseFactory.Success(
-                        resultCode,
-                        messageKey,
-                        data));
-            }
-
-            return StatusCode(
-                GetHttpStatusCode(resultCode),
-                _responseFactory.Error(
-                    resultCode,
-                    messageKey));
-        }
-
-        private static int GetHttpStatusCode(int resultCode)
-        {
-            return resultCode switch
-            {
-                400 => StatusCodes.Status400BadRequest,
-                401 => StatusCodes.Status401Unauthorized,
-                403 => StatusCodes.Status403Forbidden,
-                404 => StatusCodes.Status404NotFound,
-                409 => StatusCodes.Status409Conflict,
-                422 => StatusCodes.Status422UnprocessableEntity,
-                _ => StatusCodes.Status500InternalServerError
-            };
         }
     }
 }

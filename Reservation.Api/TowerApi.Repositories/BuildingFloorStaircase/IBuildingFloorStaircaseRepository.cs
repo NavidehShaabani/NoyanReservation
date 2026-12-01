@@ -4,22 +4,29 @@ namespace TowerApi.Repositories.BuildingFloorStaircase
 {
     public interface IBuildingFloorStaircaseRepository
     {
-        Task<(int ResultCode, string ResultMessage, BuildingFloorStaircaseViewModel? Data)>
-            AddAsync(BuildingFloorStaircaseCreateRequest request, int? userCreater);
+        Task<(int ResultCode, object? Data)> GetAsync(
+            BuildingFloorStaircaseQueryRequest request);
 
-        Task<(int ResultCode, string ResultMessage, BuildingFloorStaircaseViewModel? Data)>
-            EditAsync(long id, BuildingFloorStaircaseUpdateRequest request, int? userUpdater);
+        Task<(int ResultCode, object? Data)> GetByIdAsync(
+            long buildingFloorStaircaseId);
 
-        Task<(int ResultCode, string ResultMessage)>
-            DeleteAsync(long id, int? userUpdater);
+        Task<int> InsertAsync(
+            BuildingFloorStaircaseInsertRequest request,
+            int userId);
 
-        Task<(int ResultCode, string ResultMessage, BuildingFloorStaircaseViewModel? Data)>
-            GetByIdAsync(long id);
+        Task<int> UpdateAsync(
+            long buildingFloorStaircaseId,
+            BuildingFloorStaircaseUpdateRequest request,
+            int userId);
 
-        Task<(int ResultCode, string ResultMessage, List<BuildingFloorStaircaseViewModel> Data)>
-            GetListAsync(BuildingFloorStaircaseQueryRequest request);
+        Task<int> BulkSaveAsync(
+            BuildingFloorStaircaseBulkSaveRequest request,
+            int userId);
 
-        Task<(int ResultCode, string? ResultMessage)>
-            BulkSaveAsync(IEnumerable<BuildingFloorStaircaseBulkItem> items, long currentUserId);
+        Task<int> SetActiveAsync(
+            long buildingFloorStaircaseId,
+            bool isActive);
+
+        Task<int> DeleteAsync(long buildingFloorStaircaseId);
     }
 }

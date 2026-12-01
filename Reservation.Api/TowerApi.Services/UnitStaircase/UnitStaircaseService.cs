@@ -1,5 +1,6 @@
 ﻿using TowerApi.Models.UnitStaircase;
 using TowerApi.Repositories.UnitStaircase;
+using TowerApi.Services.Helper;
 
 namespace TowerApi.Services.UnitStaircase
 {
@@ -13,248 +14,182 @@ namespace TowerApi.Services.UnitStaircase
             _repository = repository;
         }
 
-        public async Task<(
-            int ResultCode,
-            string MessageKey,
-            object? Data)>
-            GetListAsync(UnitStaircaseQueryRequest request)
+        private static int? ValidateUserId(long currentUserId)
         {
-            if (request == null ||
-                request.PageNumber < 1 ||
-                request.PageSize < 1 ||
-                request.PageSize > 500 ||
-                (request.UnitId.HasValue && request.UnitId <= 0) ||
-                (request.BuildingFloorId.HasValue &&
-                 request.BuildingFloorId <= 0) ||
-                (request.BuildingStaircaseId.HasValue &&
-                 request.BuildingStaircaseId <= 0))
-            {
-                return (400, "UnitStaircases.InvalidQueryRequest", null);
-            }
-
-            var result = await _repository.GetListAsync(request);
-
-            return (
-                result.ResultCode,
-                result.ResultMessage,
-                result.Data);
-        }
-
-        public async Task<(
-            int ResultCode,
-            string MessageKey,
-            object? Data)>
-            GetByIdAsync(long unitStaircaseId)
-        {
-            if (unitStaircaseId <= 0)
-                return (400, "UnitStaircases.InvalidId", null);
-
-            var result = await _repository.GetByIdAsync(unitStaircaseId);
-
-            return (
-                result.ResultCode,
-                result.ResultMessage,
-                result.Data);
-        }
-
-        public async Task<(
-            int ResultCode,
-            string MessageKey,
-            object? Data)>
-            AddAsync(UnitStaircaseCreateRequest request, int userId)
-        {
-            if (request == null)
-                return (400, "Common.InvalidRequest", null);
-
-            if (userId <= 0)
-                return (400, "Common.InvalidUserId", null);
-
-            var validation = ValidateRequest(request);
-
-            if (validation != null)
-                return (400, validation, null);
-
-            var result = await _repository.AddAsync(request, userId);
-
-            return (
-                result.ResultCode,
-                result.ResultMessage,
-                result.Data);
-        }
-
-        public async Task<(
-            int ResultCode,
-            string MessageKey,
-            object? Data)>
-            EditAsync(
-                long unitStaircaseId,
-                UnitStaircaseUpdateRequest request)
-        {
-            if (unitStaircaseId <= 0)
-                return (400, "UnitStaircases.InvalidId", null);
-
-            if (request == null)
-                return (400, "Common.InvalidRequest", null);
-
-            var validation = ValidateRequest(request);
-
-            if (validation != null)
-                return (400, validation, null);
-
-            var result = await _repository.EditAsync(
-                unitStaircaseId,
-                request);
-
-            return (
-                result.ResultCode,
-                result.ResultMessage,
-                result.Data);
-        }
-
-        public async Task<(int ResultCode, string MessageKey)>
-            DeleteAsync(long unitStaircaseId)
-        {
-            if (unitStaircaseId <= 0)
-                return (400, "UnitStaircases.InvalidId");
-
-            return await _repository.DeleteAsync(unitStaircaseId);
-        }
-
-        public async Task<UnitStaircaseBulkServiceResult>
-            BulkSaveAsync(
-                UnitStaircaseBulkSaveRequest request,
-                long currentUserId)
-        {
-            if (request?.Items == null || request.Items.Count == 0)
-            {
-                return new UnitStaircaseBulkServiceResult
-                {
-                    Code = 400,
-                    MessageKey = "UnitStaircases.InvalidBulkData"
-                };
-            }
-
             if (currentUserId <= 0 || currentUserId > int.MaxValue)
+                return null;
+
+            return (int)currentUserId;
+        }
+
+        private static string GetMessageKey(int resultCode, string successKey)
+        {
+            return resultCode switch
             {
-                return new UnitStaircaseBulkServiceResult
-                {
-                    Code = 400,
-                    MessageKey = "Common.InvalidUserId"
-                };
-            }
-
-            var duplicateIds = request.Items
-                .Where(x => x.UnitStaircaseId.HasValue &&
-                            x.UnitStaircaseId.Value > 0)
-                .GroupBy(x => x.UnitStaircaseId)
-                .Any(g => g.Count() > 1);
-
-            if (duplicateIds)
-            {
-                return new UnitStaircaseBulkServiceResult
-                {
-                    Code = 400,
-                    MessageKey = "UnitStaircases.DuplicateIds"
-                };
-            }
-
-            foreach (var item in request.Items)
-            {
-                var validation = ValidateBulkItem(item);
-
-                if (validation != null)
-                {
-                    return new UnitStaircaseBulkServiceResult
-                    {
-                        Code = 400,
-                        MessageKey = validation
-                    };
-                }
-            }
-
-            var duplicateActivePrimary = request.Items
-                .Where(x => (x.IsPrimary ?? false) &&
-                            (x.IsActive ?? true))
-                .GroupBy(x => x.UnitId)
-                .Any(g => g.Count() > 1);
-
-            if (duplicateActivePrimary)
-            {
-                return new UnitStaircaseBulkServiceResult
-                {
-                    Code = 409,
-                    MessageKey =
-                        "UnitStaircases.MultiplePrimaryForUnit"
-                };
-            }
-
-            var duplicateRelations = request.Items
-                .Where(x => x.IsActive ?? true)
-                .GroupBy(x => new
-                {
-                    x.UnitId,
-                    x.BuildingFloorId,
-                    x.BuildingStaircaseId
-                })
-                .Any(g => g.Count() > 1);
-
-            if (duplicateRelations)
-            {
-                return new UnitStaircaseBulkServiceResult
-                {
-                    Code = 409,
-                    MessageKey =
-                        "UnitStaircases.DuplicateRelation"
-                };
-            }
-
-            var result = await _repository.BulkSaveAsync(
-                request.Items,
-                currentUserId);
-
-            return new UnitStaircaseBulkServiceResult
-            {
-                Code = result.ResultCode,
-                MessageKey = result.ResultMessage
-                    ?? "Common.SystemError"
+                200 or 201 => successKey,
+                400 => "UnitStaircase.InvalidData",
+                404 => "UnitStaircase.NotFound",
+                409 => "UnitStaircase.Conflict",
+                _ => ApiResponseMessageMapper.GetMessageKey(resultCode)
             };
         }
 
-        private static string? ValidateRequest(
-            UnitStaircaseCreateRequest request)
+        public async Task<(int ResultCode, string MessageKey, object? Data)>
+            GetAsync(UnitStaircaseGetRequest request)
         {
-            if (request.UnitId <= 0)
-                return "UnitStaircases.InvalidUnitId";
+            var (resultCode, data) = await _repository.GetAsync(request);
 
-            if (request.BuildingFloorId <= 0)
-                return "UnitStaircases.InvalidBuildingFloorId";
-
-            if (request.BuildingStaircaseId <= 0)
-                return "UnitStaircases.InvalidBuildingStaircaseId";
-
-            return null;
+            return (
+                resultCode,
+                GetMessageKey(resultCode, "UnitStaircase.GetSuccessfully"),
+                data
+            );
         }
 
-        private static string? ValidateBulkItem(
-            UnitStaircaseBulkItem item)
+        public async Task<(int ResultCode, string MessageKey, object? Data)>
+            GetByIdAsync(long unitStaircaseId)
         {
-            if (item == null)
-                return "UnitStaircases.InvalidBulkData";
+            if (unitStaircaseId <= 0)
+            {
+                return (400, "UnitStaircase.InvalidData", null);
+            }
 
-            if (item.UnitStaircaseId.HasValue &&
-                item.UnitStaircaseId.Value < 0)
-                return "UnitStaircases.InvalidId";
+            var (resultCode, data) =
+                await _repository.GetByIdAsync(unitStaircaseId);
 
-            if (item.UnitId <= 0)
-                return "UnitStaircases.InvalidUnitId";
+            return (
+                resultCode,
+                GetMessageKey(resultCode, "UnitStaircase.GetByIdSuccessfully"),
+                data
+            );
+        }
 
-            if (item.BuildingFloorId <= 0)
-                return "UnitStaircases.InvalidBuildingFloorId";
+        public async Task<(int ResultCode, string MessageKey)> InsertAsync(
+            UnitStaircaseInsertRequest request,
+            long currentUserId)
+        {
+            if (request.UnitId <= 0 ||
+                request.BuildingStaircaseId <= 0)
+            {
+                return (400, "UnitStaircase.InvalidData");
+            }
 
-            if (item.BuildingStaircaseId <= 0)
-                return "UnitStaircases.InvalidBuildingStaircaseId";
+            var userId = ValidateUserId(currentUserId);
 
-            return null;
+            if (userId == null)
+            {
+                return (400, "UnitStaircase.InvalidUserId");
+            }
+
+            var resultCode = await _repository.InsertAsync(
+                request.UnitId,
+                request.BuildingStaircaseId,
+                request.IsPrimary,
+                userId);
+
+            return (
+                resultCode,
+                GetMessageKey(resultCode, "UnitStaircase.InsertSuccessfully")
+            );
+        }
+
+        public async Task<(int ResultCode, string MessageKey)> UpdateAsync(
+            long unitStaircaseId,
+            UnitStaircaseUpdateRequest request,
+            long currentUserId)
+        {
+            if (unitStaircaseId <= 0)
+            {
+                return (400, "UnitStaircase.InvalidData");
+            }
+
+            var userId = ValidateUserId(currentUserId);
+
+            if (userId == null)
+            {
+                return (400, "UnitStaircase.InvalidUserId");
+            }
+
+            var resultCode = await _repository.UpdateAsync(
+                unitStaircaseId,
+                request.IsPrimary,
+                request.IsActive,
+                userId);
+
+            return (
+                resultCode,
+                GetMessageKey(resultCode, "UnitStaircase.UpdateSuccessfully")
+            );
+        }
+
+        public async Task<(int ResultCode, string MessageKey)> BulkSaveAsync(
+            UnitStaircaseBulkSaveRequest request,
+            long currentUserId)
+        {
+            if (request.Items == null || request.Items.Count == 0)
+            {
+                return (400, "UnitStaircase.EmptyItems");
+            }
+
+            if (request.Items.Any(x =>
+                x.UnitId <= 0 ||
+                x.BuildingFloorId <= 0 ||
+                x.BuildingStaircaseId <= 0 ||
+                x.UnitStaircaseId < 0))
+            {
+                return (400, "UnitStaircase.InvalidData");
+            }
+
+            var userId = ValidateUserId(currentUserId);
+
+            if (userId == null)
+            {
+                return (400, "UnitStaircase.InvalidUserId");
+            }
+
+            var resultCode = await _repository.BulkSaveAsync(
+                request,
+                userId);
+
+            return (
+                resultCode,
+                GetMessageKey(resultCode, "UnitStaircase.BulkSaveSuccessfully")
+            );
+        }
+
+        public async Task<(int ResultCode, string MessageKey)> SetActiveAsync(
+            long unitStaircaseId,
+            UnitStaircaseSetActiveRequest request)
+        {
+            if (unitStaircaseId <= 0)
+            {
+                return (400, "UnitStaircase.InvalidData");
+            }
+
+            var resultCode = await _repository.SetActiveAsync(
+                unitStaircaseId,
+                request.IsActive);
+
+            return (
+                resultCode,
+                GetMessageKey(resultCode, "UnitStaircase.ActiveSuccessfully")
+            );
+        }
+
+        public async Task<(int ResultCode, string MessageKey)> DeleteAsync(
+            long unitStaircaseId)
+        {
+            if (unitStaircaseId <= 0)
+            {
+                return (400, "UnitStaircase.InvalidData");
+            }
+
+            var resultCode = await _repository.DeleteAsync(unitStaircaseId);
+
+            return (
+                resultCode,
+                GetMessageKey(resultCode, "UnitStaircase.DeleteSuccessfully")
+            );
         }
     }
 }

@@ -4,273 +4,15 @@ using TowerApi.Services.Helper;
 
 namespace TowerApi.Services.BuildingStaircaseElevators
 {
-
     public class BuildingStaircaseElevatorService
-        : IBuildingStaircaseElevatorService
+            : IBuildingStaircaseElevatorService
     {
-        private const int InvalidInputCode = 400;
-
         private readonly IBuildingStaircaseElevatorRepository _repository;
 
         public BuildingStaircaseElevatorService(
             IBuildingStaircaseElevatorRepository repository)
         {
             _repository = repository;
-        }
-
-        public async Task<(
-            int ResultCode,
-            string MessageKey,
-            object? Data)> AddAsync(
-            BuildingStaircaseElevatorCreateRequest request,
-            long currentUserId)
-        {
-            var userId = ValidateUserId(currentUserId);
-
-            if (userId is null)
-                return (InvalidInputCode, "Common.InvalidUserId", null);
-
-            var validation = ValidateRequest(request);
-
-            if (validation is not null)
-                return (InvalidInputCode, validation, null);
-
-            var result = await _repository.AddAsync(request, userId.Value);
-
-            return (
-                result.ResultCode,
-                ApiResponseMessageMapper.GetMessageKey(result.ResultCode),
-                result.Data);
-        }
-
-        public async Task<(
-            int ResultCode,
-            string MessageKey,
-            object? Data)> EditAsync(
-            long id,
-            long buildingId,
-            BuildingStaircaseElevatorUpdateRequest request,
-            long currentUserId)
-        {
-            var userId = ValidateUserId(currentUserId);
-
-            if (userId is null)
-                return (InvalidInputCode, "Common.InvalidUserId", null);
-
-            if (id <= 0)
-                return (
-                    InvalidInputCode,
-                    "BuildingStaircaseElevator.InvalidId",
-                    null);
-
-            if (buildingId <= 0)
-                return (InvalidInputCode, "Building.InvalidId", null);
-
-            if (request is null)
-                return (InvalidInputCode, "Common.InvalidInput", null);
-
-            var result = await _repository.EditAsync(
-                id,
-                buildingId,
-                request.IsActive,
-                userId.Value);
-
-            return (
-                result.ResultCode,
-                ApiResponseMessageMapper.GetMessageKey(result.ResultCode),
-                result.Data);
-        }
-
-        public async Task<(
-            int ResultCode,
-            string MessageKey,
-            object? Data)> GetByIdAsync(
-            long id,
-            long buildingId)
-        {
-            if (id <= 0)
-                return (
-                    InvalidInputCode,
-                    "BuildingStaircaseElevator.InvalidId",
-                    null);
-
-            if (buildingId <= 0)
-                return (InvalidInputCode, "Building.InvalidId", null);
-
-            var result = await _repository.GetByIdAsync(id, buildingId);
-
-            return (
-                result.ResultCode,
-                ApiResponseMessageMapper.GetMessageKey(result.ResultCode),
-                result.Data);
-        }
-
-        public async Task<(
-            int ResultCode,
-            string MessageKey,
-            object? Data)> GetListAsync(
-            BuildingStaircaseElevatorQueryRequest request)
-        {
-            if (request is null || request.BuildingId <= 0)
-                return (InvalidInputCode, "Building.InvalidId", null);
-
-            if (request.BuildingStaircaseId.HasValue &&
-                request.BuildingStaircaseId.Value <= 0)
-            {
-                return (
-                    InvalidInputCode,
-                    "BuildingStaircaseElevator.InvalidStaircaseId",
-                    null);
-            }
-
-            if (request.BuildingElevatorId.HasValue &&
-                request.BuildingElevatorId.Value <= 0)
-            {
-                return (
-                    InvalidInputCode,
-                    "BuildingStaircaseElevator.InvalidElevatorId",
-                    null);
-            }
-
-            if (request.PageNumber <= 0 ||
-                request.PageSize <= 0 ||
-                request.PageSize > 500)
-            {
-                return (InvalidInputCode, "Common.InvalidInput", null);
-            }
-
-            var result = await _repository.GetListAsync(request);
-
-            return (
-                result.ResultCode,
-                ApiResponseMessageMapper.GetMessageKey(result.ResultCode),
-                result.Data);
-        }
-
-        public async Task<(int ResultCode, string MessageKey)> BulkSaveAsync(
-            BuildingStaircaseElevatorBulkSaveRequest request,
-            long currentUserId)
-        {
-            var userId = ValidateUserId(currentUserId);
-
-            if (userId is null)
-                return (InvalidInputCode, "Common.InvalidUserId");
-
-            if (request?.Items is null || request.Items.Count == 0)
-            {
-                return (
-                    InvalidInputCode,
-                    "BuildingStaircaseElevator.EmptyBulkItems");
-            }
-
-            if (request.Items.Any(x => x is null))
-                return (InvalidInputCode, "Common.InvalidInput");
-
-            if (request.Items.Any(x =>
-                    x.BuildingId <= 0 ||
-                    x.BuildingStaircaseId <= 0 ||
-                    x.BuildingElevatorId <= 0 ||
-                    (x.BuildingStaircaseElevatorId.HasValue &&
-                     x.BuildingStaircaseElevatorId.Value <= 0)))
-            {
-                return (
-                    InvalidInputCode,
-                    "BuildingStaircaseElevator.InvalidRelation");
-            }
-
-            var duplicateRelations = request.Items
-                .GroupBy(x => new
-                {
-                    x.BuildingId,
-                    x.BuildingStaircaseId,
-                    x.BuildingElevatorId
-                })
-                .Any(g => g.Count() > 1);
-
-            if (duplicateRelations)
-            {
-                return (
-                    InvalidInputCode,
-                    "BuildingStaircaseElevator.DuplicateRelation");
-            }
-
-            var duplicateIds = request.Items
-                .Where(x => x.BuildingStaircaseElevatorId.HasValue)
-                .GroupBy(x => x.BuildingStaircaseElevatorId)
-                .Any(g => g.Count() > 1);
-
-            if (duplicateIds)
-            {
-                return (
-                    InvalidInputCode,
-                    "BuildingStaircaseElevator.DuplicateId");
-            }
-
-            var resultCode = await _repository.BulkSaveAsync(
-                request.Items,
-                userId.Value);
-
-            return (
-                resultCode,
-                ApiResponseMessageMapper.GetMessageKey(resultCode));
-        }
-
-        public async Task<(int ResultCode, string MessageKey)> SetActiveAsync(
-            long id,
-            long buildingId,
-            bool isActive,
-            long currentUserId)
-        {
-            var userId = ValidateUserId(currentUserId);
-
-            if (userId is null)
-                return (InvalidInputCode, "Common.InvalidUserId");
-
-            if (id <= 0)
-                return (
-                    InvalidInputCode,
-                    "BuildingStaircaseElevator.InvalidId");
-
-            if (buildingId <= 0)
-                return (InvalidInputCode, "Building.InvalidId");
-
-            var resultCode = await _repository.SetActiveAsync(
-                id,
-                buildingId,
-                isActive,
-                userId.Value);
-
-            return (
-                resultCode,
-                ApiResponseMessageMapper.GetMessageKey(resultCode));
-        }
-
-        public async Task<(int ResultCode, string MessageKey)> DeleteAsync(
-            long id,
-            long buildingId,
-            long currentUserId)
-        {
-            var userId = ValidateUserId(currentUserId);
-
-            if (userId is null)
-                return (InvalidInputCode, "Common.InvalidUserId");
-
-            if (id <= 0)
-                return (
-                    InvalidInputCode,
-                    "BuildingStaircaseElevator.InvalidId");
-
-            if (buildingId <= 0)
-                return (InvalidInputCode, "Building.InvalidId");
-
-            var resultCode = await _repository.DeleteAsync(
-                id,
-                buildingId,
-                userId.Value);
-
-            return (
-                resultCode,
-                ApiResponseMessageMapper.GetMessageKey(resultCode));
         }
 
         private static int? ValidateUserId(long currentUserId)
@@ -281,22 +23,195 @@ namespace TowerApi.Services.BuildingStaircaseElevators
             return (int)currentUserId;
         }
 
-        private static string? ValidateRequest(
-            BuildingStaircaseElevatorCreateRequest? request)
+        private static string GetMessageKey(int resultCode, string operation)
         {
-            if (request is null)
-                return "Common.InvalidInput";
+            return resultCode switch
+            {
+                200 => $"BuildingStaircaseElevator.{operation}Successfully",
 
-            if (request.BuildingId <= 0)
-                return "Building.InvalidId";
+                400 => "BuildingStaircaseElevator.InvalidData",
 
-            if (request.BuildingStaircaseId <= 0)
-                return "BuildingStaircaseElevator.InvalidStaircaseId";
+                404 => "BuildingStaircaseElevator.NotFound",
 
-            if (request.BuildingElevatorId <= 0)
-                return "BuildingStaircaseElevator.InvalidElevatorId";
+                409 => operation switch
+                {
+                    "Active" =>
+                        "BuildingStaircaseElevator.CannotActivate",
 
-            return null;
+                    _ =>
+                        "BuildingStaircaseElevator.RelationshipConflict"
+                },
+
+                _ => ApiResponseMessageMapper.GetMessageKey(resultCode)
+            };
+        }
+
+        public async Task<(int ResultCode, string MessageKey, object? Data)> GetAsync(
+            BuildingStaircaseElevatorGetRequest request)
+        {
+            if (request.BuildingId <= 0 ||
+                request.PageNumber < 1 ||
+                request.PageSize < 1 ||
+                request.PageSize > 500 ||
+                (request.BuildingStaircaseId.HasValue &&
+                 request.BuildingStaircaseId.Value <= 0) ||
+                (request.BuildingElevatorId.HasValue &&
+                 request.BuildingElevatorId.Value <= 0))
+            {
+                return (
+                    400,
+                    "BuildingStaircaseElevator.InvalidData",
+                    null
+                );
+            }
+
+            var result = await _repository.GetAsync(request);
+
+            return (
+                result.ResultCode,
+                GetMessageKey(result.ResultCode, "Get"),
+                result.Data
+            );
+        }
+
+        public async Task<(int ResultCode, string MessageKey, object? Data)> GetByIdAsync(
+            long buildingStaircaseElevatorId,
+            long buildingId)
+        {
+            if (buildingStaircaseElevatorId <= 0 || buildingId <= 0)
+            {
+                return (
+                    400,
+                    "BuildingStaircaseElevator.InvalidData",
+                    null
+                );
+            }
+
+            var result = await _repository.GetByIdAsync(
+                buildingStaircaseElevatorId,
+                buildingId);
+
+            return (
+                result.ResultCode,
+                GetMessageKey(result.ResultCode, "GetById"),
+                result.Data
+            );
+        }
+
+        public async Task<(int ResultCode, string MessageKey)> InsertAsync(
+            BuildingStaircaseElevatorInsertRequest request,
+            long currentUserId)
+        {
+            var userId = ValidateUserId(currentUserId);
+
+            if (!userId.HasValue)
+                return (400, "BuildingStaircaseElevator.InvalidUserId");
+
+            if (request.BuildingId <= 0 ||
+                request.BuildingStaircaseId <= 0 ||
+                request.BuildingElevatorId <= 0)
+            {
+                return (400, "BuildingStaircaseElevator.InvalidData");
+            }
+
+            var resultCode = await _repository.InsertAsync(
+                request,
+                userId.Value);
+
+            return (
+                resultCode,
+                GetMessageKey(resultCode, "Insert")
+            );
+        }
+
+        public async Task<(int ResultCode, string MessageKey)> UpdateAsync(
+            long buildingStaircaseElevatorId,
+            BuildingStaircaseElevatorUpdateRequest request)
+        {
+            if (buildingStaircaseElevatorId <= 0 ||
+                request.BuildingId <= 0 ||
+                request.BuildingStaircaseId <= 0 ||
+                request.BuildingElevatorId <= 0)
+            {
+                return (400, "BuildingStaircaseElevator.InvalidData");
+            }
+
+            var resultCode = await _repository.UpdateAsync(
+                buildingStaircaseElevatorId,
+                request);
+
+            return (
+                resultCode,
+                GetMessageKey(resultCode, "Update")
+            );
+        }
+
+        public async Task<(int ResultCode, string MessageKey)> BulkSaveAsync(
+            BuildingStaircaseElevatorBulkSaveRequest request,
+            long currentUserId)
+        {
+            var userId = ValidateUserId(currentUserId);
+
+            if (!userId.HasValue)
+                return (400, "BuildingStaircaseElevator.InvalidUserId");
+
+            if (request.Items == null || request.Items.Count == 0)
+                return (400, "BuildingStaircaseElevator.EmptyItems");
+
+            if (request.Items.Any(x =>
+                x.BuildingId <= 0 ||
+                x.BuildingStaircaseId <= 0 ||
+                x.BuildingElevatorId <= 0 ||
+                (x.BuildingStaircaseElevatorId.HasValue &&
+                 x.BuildingStaircaseElevatorId.Value < 0)))
+            {
+                return (400, "BuildingStaircaseElevator.InvalidData");
+            }
+
+            var resultCode = await _repository.BulkSaveAsync(
+                request,
+                userId.Value);
+
+            return (
+                resultCode,
+                GetMessageKey(resultCode, "BulkSave")
+            );
+        }
+
+        public async Task<(int ResultCode, string MessageKey)> SetActiveAsync(
+            long buildingStaircaseElevatorId,
+            long buildingId,
+            bool isActive)
+        {
+            if (buildingStaircaseElevatorId <= 0 || buildingId <= 0)
+                return (400, "BuildingStaircaseElevator.InvalidData");
+
+            var resultCode = await _repository.SetActiveAsync(
+                buildingStaircaseElevatorId,
+                buildingId,
+                isActive);
+
+            return (
+                resultCode,
+                GetMessageKey(resultCode, "Active")
+            );
+        }
+
+        public async Task<(int ResultCode, string MessageKey)> DeleteAsync(
+            long buildingStaircaseElevatorId,
+            long buildingId)
+        {
+            if (buildingStaircaseElevatorId <= 0 || buildingId <= 0)
+                return (400, "BuildingStaircaseElevator.InvalidData");
+
+            var resultCode = await _repository.DeleteAsync(
+                buildingStaircaseElevatorId,
+                buildingId);
+
+            return (
+                resultCode,
+                GetMessageKey(resultCode, "Delete")
+            );
         }
     }
 }
