@@ -322,6 +322,22 @@ EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA'
 GO
 EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingStaircases', @level2type=N'COLUMN',@level2name=N'BuildingStaircaseId'
 GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingStaircaseElevators'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingStaircaseElevators', @level2type=N'COLUMN',@level2name=N'CreatedAt'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingStaircaseElevators', @level2type=N'COLUMN',@level2name=N'IsActive'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingStaircaseElevators', @level2type=N'COLUMN',@level2name=N'UserCreater'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingStaircaseElevators', @level2type=N'COLUMN',@level2name=N'BuildingElevatorId'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingStaircaseElevators', @level2type=N'COLUMN',@level2name=N'BuildingStaircaseId'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingStaircaseElevators', @level2type=N'COLUMN',@level2name=N'BuildingId'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingStaircaseElevators', @level2type=N'COLUMN',@level2name=N'BuildingStaircaseElevatorId'
+GO
 EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'Buildings', @level2type=N'COLUMN',@level2name=N'OrgId'
 GO
 EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'Buildings', @level2type=N'COLUMN',@level2name=N'UserUpdater'
@@ -382,9 +398,65 @@ EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA'
 GO
 EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloors', @level2type=N'COLUMN',@level2name=N'FloorNumber'
 GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloors', @level2type=N'COLUMN',@level2name=N'FloorType'
+GO
 EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloors', @level2type=N'COLUMN',@level2name=N'BuildingId'
 GO
 EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloors', @level2type=N'COLUMN',@level2name=N'BuildingFloorId'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloorElevators'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloorElevators', @level2type=N'COLUMN',@level2name=N'CreatedAt'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloorElevators', @level2type=N'COLUMN',@level2name=N'IsActive'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloorElevators', @level2type=N'COLUMN',@level2name=N'UserCreater'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloorElevators', @level2type=N'COLUMN',@level2name=N'BuildingElevatorId'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloorElevators', @level2type=N'COLUMN',@level2name=N'BuildingFloorId'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloorElevators', @level2type=N'COLUMN',@level2name=N'BuildingId'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloorElevators', @level2type=N'COLUMN',@level2name=N'BuildingFloorElevatorId'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'UserUpdater'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'UpdatedAt'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'UserCreater'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'CreatedAt'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'IsDeleted'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'IsActive'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'DisplayOrder'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'Description'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'IsEmergency'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'IsService'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'MaxWeight'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'Capacity'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'ElevatorType'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'ElevatorNameEn'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'ElevatorName'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'ElevatorCode'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'BuildingId'
+GO
+EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'BuildingElevatorId'
 GO
 EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingConfigurations'
 GO
@@ -784,586 +856,637 @@ EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA'
 GO
 EXEC sys.sp_dropextendedproperty @name=N'MS_Description' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'App_Menus', @level2type=N'COLUMN',@level2name=N'MenuId'
 GO
-/****** Object:  StoredProcedure [dbo].[UnitStaircases_Update]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[UnitStaircases_Update]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[UnitStaircases_Update]
 GO
-/****** Object:  StoredProcedure [dbo].[UnitStaircases_SetActive]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[UnitStaircases_SetActive]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[UnitStaircases_SetActive]
 GO
-/****** Object:  StoredProcedure [dbo].[UnitStaircases_Insert]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[UnitStaircases_Insert]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[UnitStaircases_Insert]
 GO
-/****** Object:  StoredProcedure [dbo].[UnitStaircases_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[UnitStaircases_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[UnitStaircases_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[UnitStaircases_Get]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[UnitStaircases_Get]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[UnitStaircases_Get]
 GO
-/****** Object:  StoredProcedure [dbo].[UnitStaircases_Delete]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[UnitStaircases_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[UnitStaircases_Delete]
 GO
-/****** Object:  StoredProcedure [dbo].[UnitStaircases_BulkSave]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[UnitStaircases_BulkSave]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[UnitStaircases_BulkSave]
 GO
-/****** Object:  StoredProcedure [dbo].[UnitsGet]    Script Date: 11/3/2026 8:51:38 PM ******/
-DROP PROCEDURE [dbo].[UnitsGet]
-GO
-/****** Object:  StoredProcedure [dbo].[UnitsEdit]    Script Date: 11/3/2026 8:51:38 PM ******/
-DROP PROCEDURE [dbo].[UnitsEdit]
-GO
-/****** Object:  StoredProcedure [dbo].[UnitsDel]    Script Date: 11/3/2026 8:51:38 PM ******/
-DROP PROCEDURE [dbo].[UnitsDel]
-GO
-/****** Object:  StoredProcedure [dbo].[UnitsAdd]    Script Date: 11/3/2026 8:51:38 PM ******/
-DROP PROCEDURE [dbo].[UnitsAdd]
-GO
-/****** Object:  StoredProcedure [dbo].[Units_Update]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Units_Update]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Units_Update]
 GO
-/****** Object:  StoredProcedure [dbo].[Units_SetActive]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Units_SetActive]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Units_SetActive]
 GO
-/****** Object:  StoredProcedure [dbo].[Units_Insert]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Units_Insert]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Units_Insert]
 GO
-/****** Object:  StoredProcedure [dbo].[Units_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Units_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Units_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[Units_Get]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Units_Get]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Units_Get]
 GO
-/****** Object:  StoredProcedure [dbo].[Units_Delete]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Units_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Units_Delete]
 GO
-/****** Object:  StoredProcedure [dbo].[Units_BulkSave]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Units_BulkSave]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Units_BulkSave]
 GO
-/****** Object:  StoredProcedure [dbo].[Spaces_Update]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Spaces_Update]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Spaces_Update]
 GO
-/****** Object:  StoredProcedure [dbo].[Spaces_SetActive]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Spaces_SetActive]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Spaces_SetActive]
 GO
-/****** Object:  StoredProcedure [dbo].[Spaces_Insert]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Spaces_Insert]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Spaces_Insert]
 GO
-/****** Object:  StoredProcedure [dbo].[Spaces_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Spaces_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Spaces_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[Spaces_Get]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Spaces_Get]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Spaces_Get]
 GO
-/****** Object:  StoredProcedure [dbo].[Spaces_Delete]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Spaces_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Spaces_Delete]
 GO
-/****** Object:  StoredProcedure [dbo].[Spaces_BulkSave]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Spaces_BulkSave]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Spaces_BulkSave]
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_Settlements_SetStatus]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_Settlements_SetStatus]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Pricing_Settlements_SetStatus]
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_Settlements_Save]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_Settlements_Save]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Pricing_Settlements_Save]
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_Settlements_GetList]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_Settlements_GetList]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Pricing_Settlements_GetList]
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_Settlements_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_Settlements_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Pricing_Settlements_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_Rules_Save]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_Rules_Save]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Pricing_Rules_Save]
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_Rules_GetList]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_Rules_GetList]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Pricing_Rules_GetList]
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_Rules_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_Rules_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Pricing_Rules_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_Rules_Delete]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_Rules_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Pricing_Rules_Delete]
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_Rules_CalculateAmount]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_Rules_CalculateAmount]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Pricing_Rules_CalculateAmount]
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_FinancialTransactions_SetStatus]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_FinancialTransactions_SetStatus]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Pricing_FinancialTransactions_SetStatus]
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_FinancialTransactions_Save]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_FinancialTransactions_Save]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Pricing_FinancialTransactions_Save]
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_FinancialTransactions_GetList]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_FinancialTransactions_GetList]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Pricing_FinancialTransactions_GetList]
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_FinancialTransactions_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_FinancialTransactions_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Pricing_FinancialTransactions_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_CommissionTiers_Save]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_CommissionTiers_Save]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Pricing_CommissionTiers_Save]
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_CommissionTiers_GetList]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_CommissionTiers_GetList]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Pricing_CommissionTiers_GetList]
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_CommissionTiers_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_CommissionTiers_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Pricing_CommissionTiers_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_CommissionTiers_Delete]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_CommissionTiers_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Pricing_CommissionTiers_Delete]
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_CommissionPlans_Save]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_CommissionPlans_Save]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Pricing_CommissionPlans_Save]
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_CommissionPlans_GetList]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_CommissionPlans_GetList]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Pricing_CommissionPlans_GetList]
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_CommissionPlans_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_CommissionPlans_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Pricing_CommissionPlans_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_CommissionPlans_Delete]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_CommissionPlans_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Pricing_CommissionPlans_Delete]
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_CommissionPlans_Calculate]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_CommissionPlans_Calculate]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Pricing_CommissionPlans_Calculate]
 GO
-/****** Object:  StoredProcedure [dbo].[OrganizationsGet]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[OrganizationsGet]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[OrganizationsGet]
 GO
-/****** Object:  StoredProcedure [dbo].[OrganizationsEdit]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[OrganizationsEdit]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[OrganizationsEdit]
 GO
-/****** Object:  StoredProcedure [dbo].[OrganizationsDel]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[OrganizationsDel]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[OrganizationsDel]
 GO
-/****** Object:  StoredProcedure [dbo].[OrganizationsAdd]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[OrganizationsAdd]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[OrganizationsAdd]
 GO
-/****** Object:  StoredProcedure [dbo].[Enrollment_Waitlist_UpdateStatus]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Enrollment_Waitlist_UpdateStatus]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Enrollment_Waitlist_UpdateStatus]
 GO
-/****** Object:  StoredProcedure [dbo].[Enrollment_Waitlist_Join]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Enrollment_Waitlist_Join]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Enrollment_Waitlist_Join]
 GO
-/****** Object:  StoredProcedure [dbo].[Enrollment_Waitlist_GetList]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Enrollment_Waitlist_GetList]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Enrollment_Waitlist_GetList]
 GO
-/****** Object:  StoredProcedure [dbo].[Enrollment_Waitlist_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Enrollment_Waitlist_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Enrollment_Waitlist_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[Enrollment_Class_SetPaymentStatus]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Enrollment_Class_SetPaymentStatus]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Enrollment_Class_SetPaymentStatus]
 GO
-/****** Object:  StoredProcedure [dbo].[Enrollment_Class_Register]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Enrollment_Class_Register]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Enrollment_Class_Register]
 GO
-/****** Object:  StoredProcedure [dbo].[Enrollment_Class_GetList]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Enrollment_Class_GetList]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Enrollment_Class_GetList]
 GO
-/****** Object:  StoredProcedure [dbo].[Enrollment_Class_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Enrollment_Class_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Enrollment_Class_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[Enrollment_Class_CheckCapacity]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Enrollment_Class_CheckCapacity]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Enrollment_Class_CheckCapacity]
 GO
-/****** Object:  StoredProcedure [dbo].[Enrollment_Class_Cancel]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Enrollment_Class_Cancel]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Enrollment_Class_Cancel]
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeTypesGetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeTypesGetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[EmployeeTypesGetById]
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeTypesGet]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeTypesGet]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[EmployeeTypesGet]
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeTypesEdit]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeTypesEdit]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[EmployeeTypesEdit]
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeTypesDel]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeTypesDel]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[EmployeeTypesDel]
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeTypesAdd]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeTypesAdd]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[EmployeeTypesAdd]
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeTypesActive]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeTypesActive]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[EmployeeTypesActive]
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeTypeRolesGet]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeTypeRolesGet]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[EmployeeTypeRolesGet]
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeTypeRolesAdd]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeTypeRolesAdd]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[EmployeeTypeRolesAdd]
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeesGetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeesGetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[EmployeesGetById]
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeesGet]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeesGet]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[EmployeesGet]
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeesEdit]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeesEdit]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[EmployeesEdit]
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeesDel]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeesDel]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[EmployeesDel]
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeesAdd]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeesAdd]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[EmployeesAdd]
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeesActive]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeesActive]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[EmployeesActive]
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsGetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsGetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[EmployeeAssignmentsGetById]
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsGet]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsGet]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[EmployeeAssignmentsGet]
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsEdit]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsEdit]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[EmployeeAssignmentsEdit]
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsDel]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsDel]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[EmployeeAssignmentsDel]
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsAdd]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsAdd]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[EmployeeAssignmentsAdd]
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsActive]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsActive]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[EmployeeAssignmentsActive]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingStaircases_Update]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingStaircases_Update]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingStaircases_Update]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingStaircases_SetActive]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingStaircases_SetActive]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingStaircases_SetActive]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingStaircases_Insert]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingStaircases_Insert]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingStaircases_Insert]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingStaircases_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingStaircases_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingStaircases_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingStaircases_Get]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingStaircases_Get]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingStaircases_Get]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingStaircases_Delete]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingStaircases_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingStaircases_Delete]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingStaircases_BulkSave]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingStaircases_BulkSave]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingStaircases_BulkSave]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingsGet]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingStaircaseElevators_Update]    Script Date: 12/1/2026 3:48:42 PM ******/
+DROP PROCEDURE [dbo].[BuildingStaircaseElevators_Update]
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingStaircaseElevators_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
+DROP PROCEDURE [dbo].[BuildingStaircaseElevators_GetById]
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingStaircaseElevators_Get]    Script Date: 12/1/2026 3:48:42 PM ******/
+DROP PROCEDURE [dbo].[BuildingStaircaseElevators_Get]
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingStaircaseElevators_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
+DROP PROCEDURE [dbo].[BuildingStaircaseElevators_Delete]
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingStaircaseElevators_BulkSave]    Script Date: 12/1/2026 3:48:42 PM ******/
+DROP PROCEDURE [dbo].[BuildingStaircaseElevators_BulkSave]
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingStaircaseElevators_Active]    Script Date: 12/1/2026 3:48:42 PM ******/
+DROP PROCEDURE [dbo].[BuildingStaircaseElevators_Active]
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingsGet]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingsGet]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingsEdit]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingsEdit]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingsEdit]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingsDel]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingsDel]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingsDel]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingsAdd]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingsAdd]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingsAdd]
 GO
-/****** Object:  StoredProcedure [dbo].[Buildings_GetByOrgId]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Buildings_GetByOrgId]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Buildings_GetByOrgId]
 GO
-/****** Object:  StoredProcedure [dbo].[Buildings_BulkSave]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Buildings_BulkSave]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Buildings_BulkSave]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_Update]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_Update]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingFloorStaircases_Update]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_SetActive]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_SetActive]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingFloorStaircases_SetActive]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_Insert]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_Insert]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingFloorStaircases_Insert]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingFloorStaircases_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_Get]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_Get]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingFloorStaircases_Get]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_Delete]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingFloorStaircases_Delete]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_BulkSave]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_BulkSave]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingFloorStaircases_BulkSave]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloors_Update]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloors_Update]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingFloors_Update]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloors_SetActive]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloors_SetActive]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingFloors_SetActive]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloors_Insert]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloors_Insert]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingFloors_Insert]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloors_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloors_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingFloors_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloors_Get]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloors_Get]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingFloors_Get]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloors_Delete]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloors_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingFloors_Delete]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloors_BulkSave]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloors_BulkSave]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingFloors_BulkSave]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_Update]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloorElevators_Update]    Script Date: 12/1/2026 3:48:42 PM ******/
+DROP PROCEDURE [dbo].[BuildingFloorElevators_Update]
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingFloorElevators_Insert]    Script Date: 12/1/2026 3:48:42 PM ******/
+DROP PROCEDURE [dbo].[BuildingFloorElevators_Insert]
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingFloorElevators_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
+DROP PROCEDURE [dbo].[BuildingFloorElevators_GetById]
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingFloorElevators_Get]    Script Date: 12/1/2026 3:48:42 PM ******/
+DROP PROCEDURE [dbo].[BuildingFloorElevators_Get]
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingFloorElevators_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
+DROP PROCEDURE [dbo].[BuildingFloorElevators_Delete]
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingFloorElevators_BulkSave]    Script Date: 12/1/2026 3:48:42 PM ******/
+DROP PROCEDURE [dbo].[BuildingFloorElevators_BulkSave]
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingFloorElevators_Active]    Script Date: 12/1/2026 3:48:42 PM ******/
+DROP PROCEDURE [dbo].[BuildingFloorElevators_Active]
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingElevators_Update]    Script Date: 12/1/2026 3:48:42 PM ******/
+DROP PROCEDURE [dbo].[BuildingElevators_Update]
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingElevators_Insert]    Script Date: 12/1/2026 3:48:42 PM ******/
+DROP PROCEDURE [dbo].[BuildingElevators_Insert]
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingElevators_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
+DROP PROCEDURE [dbo].[BuildingElevators_GetById]
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingElevators_Get]    Script Date: 12/1/2026 3:48:42 PM ******/
+DROP PROCEDURE [dbo].[BuildingElevators_Get]
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingElevators_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
+DROP PROCEDURE [dbo].[BuildingElevators_Delete]
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingElevators_BulkSave]    Script Date: 12/1/2026 3:48:42 PM ******/
+DROP PROCEDURE [dbo].[BuildingElevators_BulkSave]
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingElevators_Active]    Script Date: 12/1/2026 3:48:42 PM ******/
+DROP PROCEDURE [dbo].[BuildingElevators_Active]
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_Update]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingConfigurations_Update]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_Insert]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_Insert]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingConfigurations_Insert]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingConfigurations_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_Get]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_Get]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingConfigurations_Get]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_Delete]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingConfigurations_Delete]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_BulkSave]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_BulkSave]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[BuildingConfigurations_BulkSave]
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_BulkInsert]    Script Date: 11/3/2026 8:51:38 PM ******/
-DROP PROCEDURE [dbo].[BuildingConfigurations_BulkInsert]
-GO
-/****** Object:  StoredProcedure [dbo].[Booking_SpaceAmenities_Save]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_SpaceAmenities_Save]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_SpaceAmenities_Save]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_SpaceAmenities_GetList]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_SpaceAmenities_GetList]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_SpaceAmenities_GetList]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_SpaceAmenities_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_SpaceAmenities_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_SpaceAmenities_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_SpaceAmenities_Delete]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_SpaceAmenities_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_SpaceAmenities_Delete]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Space_Save]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Space_Save]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_Space_Save]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Space_GetList]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Space_GetList]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_Space_GetList]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Space_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Space_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_Space_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Space_Delete]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Space_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_Space_Delete]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Space_CheckConflict]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Space_CheckConflict]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_Space_CheckConflict]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Space_Cancel]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Space_Cancel]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_Space_Cancel]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Space_Approve]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Space_Approve]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_Space_Approve]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ReservationEquipment_Save]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ReservationEquipment_Save]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_ReservationEquipment_Save]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ReservationEquipment_GetList]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ReservationEquipment_GetList]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_ReservationEquipment_GetList]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ReservationEquipment_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ReservationEquipment_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_ReservationEquipment_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ReservationEquipment_Delete]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ReservationEquipment_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_ReservationEquipment_Delete]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_RentalParticipants_Save]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_RentalParticipants_Save]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_RentalParticipants_Save]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_RentalParticipants_GetList]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_RentalParticipants_GetList]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_RentalParticipants_GetList]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_RentalParticipants_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_RentalParticipants_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_RentalParticipants_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_RentalParticipants_Delete]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_RentalParticipants_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_RentalParticipants_Delete]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Participants_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Participants_Save]    Script Date: 12/1/2026 3:48:42 PM ******/
+DROP PROCEDURE [dbo].[Booking_Participants_Save]
+GO
+/****** Object:  StoredProcedure [dbo].[Booking_Participants_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_Participants_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Participants_Delete]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Participants_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_Participants_Delete]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Participant_Save]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Participant_Save]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_Participant_Save]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Participant_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Participant_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_Participant_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Participant_GetActiveList]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Participant_GetActiveList]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_Participant_GetActiveList]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Participant_Delete]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Participant_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_Participant_Delete]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_HallRentalDetails_Save]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_HallRentalDetails_Save]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_HallRentalDetails_Save]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_HallRentalDetails_GetList]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_HallRentalDetails_GetList]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_HallRentalDetails_GetList]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_HallRentalDetails_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_HallRentalDetails_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_HallRentalDetails_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_HallRentalDetails_Delete]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_HallRentalDetails_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_HallRentalDetails_Delete]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Equipment_Save]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Equipment_Save]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_Equipment_Save]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Equipment_GetList]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Equipment_GetList]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_Equipment_GetList]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Equipment_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Equipment_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_Equipment_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Equipment_Delete]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Equipment_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_Equipment_Delete]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ClassSessions_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ClassSessions_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_ClassSessions_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ClassSessions_Delete]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ClassSessions_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_ClassSessions_Delete]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ClassSession_Save]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ClassSession_Save]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_ClassSession_Save]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ClassSession_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ClassSession_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_ClassSession_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ClassSession_GetActiveList]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ClassSession_GetActiveList]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_ClassSession_GetActiveList]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ClassSession_Delete]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ClassSession_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_ClassSession_Delete]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ClassSeries_Save]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ClassSeries_Save]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_ClassSeries_Save]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ClassSeries_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ClassSeries_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_ClassSeries_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ClassSeries_GetActiveList]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ClassSeries_GetActiveList]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_ClassSeries_GetActiveList]
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ClassSeries_Delete]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ClassSeries_Delete]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Booking_ClassSeries_Delete]
 GO
-/****** Object:  StoredProcedure [dbo].[Base_LookupValues_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Base_LookupValues_GetByLookupId]    Script Date: 12/1/2026 3:48:42 PM ******/
+DROP PROCEDURE [dbo].[Base_LookupValues_GetByLookupId]
+GO
+/****** Object:  StoredProcedure [dbo].[Base_LookupValues_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Base_LookupValues_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[Base_LookupValues_Get]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Base_LookupValues_Get]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Base_LookupValues_Get]
 GO
-/****** Object:  StoredProcedure [dbo].[Base_GeoGetChildren]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Base_GeoGetChildren]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Base_GeoGetChildren]
 GO
-/****** Object:  StoredProcedure [dbo].[Base_Geo_GetById]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[Base_Geo_GetById]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[Base_Geo_GetById]
 GO
-/****** Object:  StoredProcedure [dbo].[App_UsersSignupWithPassword]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UsersSignupWithPassword]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_UsersSignupWithPassword]
 GO
-/****** Object:  StoredProcedure [dbo].[App_UsersSignupVerifyOtp]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UsersSignupVerifyOtp]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_UsersSignupVerifyOtp]
 GO
-/****** Object:  StoredProcedure [dbo].[App_UsersSignupStartOtp]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UsersSignupStartOtp]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_UsersSignupStartOtp]
 GO
-/****** Object:  StoredProcedure [dbo].[App_UsersSignup]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UsersSignup]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_UsersSignup]
 GO
-/****** Object:  StoredProcedure [dbo].[App_UsersOtpVerify]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UsersOtpVerify]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_UsersOtpVerify]
 GO
-/****** Object:  StoredProcedure [dbo].[App_UsersLoginGet]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UsersLoginGet]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_UsersLoginGet]
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserSessionUpdateLastSeen]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserSessionUpdateLastSeen]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_UserSessionUpdateLastSeen]
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserSessionSetActiveRole]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserSessionSetActiveRole]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_UserSessionSetActiveRole]
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserSessionRevokeAll]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserSessionRevokeAll]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_UserSessionRevokeAll]
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserSessionRevoke]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserSessionRevoke]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_UserSessionRevoke]
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserSessionGetActive]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserSessionGetActive]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_UserSessionGetActive]
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserSessionGet]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserSessionGet]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_UserSessionGet]
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserSessionCreate]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserSessionCreate]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_UserSessionCreate]
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserSessionClearActiveRole]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserSessionClearActiveRole]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_UserSessionClearActiveRole]
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserSessionAuthorizationGet]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserSessionAuthorizationGet]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_UserSessionAuthorizationGet]
 GO
-/****** Object:  StoredProcedure [dbo].[App_UsersCompleteProfile]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UsersCompleteProfile]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_UsersCompleteProfile]
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserProfilesGet]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserProfilesGet]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_UserProfilesGet]
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserLogin]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserLogin]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_UserLogin]
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserGetForSession]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserGetForSession]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_UserGetForSession]
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserGetForRefresh]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserGetForRefresh]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_UserGetForRefresh]
 GO
-/****** Object:  StoredProcedure [dbo].[App_SuperAdminRegister]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_SuperAdminRegister]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_SuperAdminRegister]
 GO
-/****** Object:  StoredProcedure [dbo].[App_RefreshTokenSave]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_RefreshTokenSave]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_RefreshTokenSave]
 GO
-/****** Object:  StoredProcedure [dbo].[App_RefreshTokenRotate]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_RefreshTokenRotate]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_RefreshTokenRotate]
 GO
-/****** Object:  StoredProcedure [dbo].[App_RefreshTokenRevokeSession]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_RefreshTokenRevokeSession]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_RefreshTokenRevokeSession]
 GO
-/****** Object:  StoredProcedure [dbo].[App_RefreshTokenRevokeAll]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_RefreshTokenRevokeAll]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_RefreshTokenRevokeAll]
 GO
-/****** Object:  StoredProcedure [dbo].[App_RefreshTokenRevoke]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_RefreshTokenRevoke]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_RefreshTokenRevoke]
 GO
-/****** Object:  StoredProcedure [dbo].[App_RefreshTokenGetActiveSessions]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_RefreshTokenGetActiveSessions]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_RefreshTokenGetActiveSessions]
 GO
-/****** Object:  StoredProcedure [dbo].[App_RefreshTokenGetActive]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_RefreshTokenGetActive]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_RefreshTokenGetActive]
 GO
-/****** Object:  StoredProcedure [dbo].[App_RefreshTokenCleanupExpired]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_RefreshTokenCleanupExpired]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_RefreshTokenCleanupExpired]
 GO
-/****** Object:  StoredProcedure [dbo].[App_LoginAttemptReset]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_LoginAttemptReset]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_LoginAttemptReset]
 GO
-/****** Object:  StoredProcedure [dbo].[App_LoginAttemptFail]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_LoginAttemptFail]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_LoginAttemptFail]
 GO
-/****** Object:  StoredProcedure [dbo].[App_LoginAttemptCheck]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_LoginAttemptCheck]    Script Date: 12/1/2026 3:48:42 PM ******/
 DROP PROCEDURE [dbo].[App_LoginAttemptCheck]
 GO
 ALTER TABLE [dbo].[Pricing_Settlements] DROP CONSTRAINT [CK_Pricing_Settlements_Status]
@@ -1430,29 +1553,13 @@ ALTER TABLE [dbo].[Enrollment_Class] DROP CONSTRAINT [CK_Enrollment_Class_Attend
 GO
 ALTER TABLE [dbo].[Enrollment_Class] DROP CONSTRAINT [CK_Enrollment_Class_Amounts]
 GO
-ALTER TABLE [dbo].[BuildingStaircases] DROP CONSTRAINT [CK_BuildingStaircases_Type]
-GO
-ALTER TABLE [dbo].[BuildingStaircases] DROP CONSTRAINT [CK_BuildingStaircases_DisplayOrder]
-GO
 ALTER TABLE [dbo].[BuildingFloors] DROP CONSTRAINT [CK_BuildingFloors_MaxUnits]
-GO
-ALTER TABLE [dbo].[BuildingConfigurations] DROP CONSTRAINT [CK_BuildingConfigurations_Units]
-GO
-ALTER TABLE [dbo].[BuildingConfigurations] DROP CONSTRAINT [CK_BuildingConfigurations_UnitNaming]
-GO
-ALTER TABLE [dbo].[BuildingConfigurations] DROP CONSTRAINT [CK_BuildingConfigurations_Staircases]
-GO
-ALTER TABLE [dbo].[BuildingConfigurations] DROP CONSTRAINT [CK_BuildingConfigurations_Floors]
-GO
-ALTER TABLE [dbo].[BuildingConfigurations] DROP CONSTRAINT [CK_BuildingConfigurations_FloorNaming]
-GO
-ALTER TABLE [dbo].[BuildingConfigurations] DROP CONSTRAINT [CK_BuildingConfigurations_Elevators]
-GO
-ALTER TABLE [dbo].[Booking_Space] DROP CONSTRAINT [CK_Booking_Space_Type]
 GO
 ALTER TABLE [dbo].[Booking_Space] DROP CONSTRAINT [CK_Booking_Space_Time]
 GO
 ALTER TABLE [dbo].[Booking_Space] DROP CONSTRAINT [CK_Booking_Space_Status]
+GO
+ALTER TABLE [dbo].[Booking_Space] DROP CONSTRAINT [CK_Booking_Space_BookingType]
 GO
 ALTER TABLE [dbo].[Booking_ReservationEquipment] DROP CONSTRAINT [CK_Booking_ReservationEquipment_Quantity]
 GO
@@ -1570,6 +1677,10 @@ ALTER TABLE [dbo].[BuildingStaircases] DROP CONSTRAINT [FK_BuildingStaircases_Bu
 GO
 ALTER TABLE [dbo].[BuildingStaircases] DROP CONSTRAINT [FK_BuildingStaircases_Base_LookupValues]
 GO
+ALTER TABLE [dbo].[BuildingStaircaseElevators] DROP CONSTRAINT [FK_BuildingStaircaseElevators_Staircases]
+GO
+ALTER TABLE [dbo].[BuildingStaircaseElevators] DROP CONSTRAINT [FK_BuildingStaircaseElevators_Elevators]
+GO
 ALTER TABLE [dbo].[Buildings] DROP CONSTRAINT [FK_Buildings_Orgs]
 GO
 ALTER TABLE [dbo].[BuildingFloorStaircases] DROP CONSTRAINT [FK_BuildingFloorStaircases_Staircases]
@@ -1578,7 +1689,19 @@ ALTER TABLE [dbo].[BuildingFloorStaircases] DROP CONSTRAINT [FK_BuildingFloorSta
 GO
 ALTER TABLE [dbo].[BuildingFloors] DROP CONSTRAINT [FK_BuildingFloors_Buildings]
 GO
+ALTER TABLE [dbo].[BuildingFloors] DROP CONSTRAINT [FK_BuildingFloors_Base_LookupValues]
+GO
+ALTER TABLE [dbo].[BuildingFloorElevators] DROP CONSTRAINT [FK_BuildingFloorElevators_Floors]
+GO
+ALTER TABLE [dbo].[BuildingFloorElevators] DROP CONSTRAINT [FK_BuildingFloorElevators_Elevators]
+GO
+ALTER TABLE [dbo].[BuildingElevators] DROP CONSTRAINT [FK_BuildingElevators_Buildings]
+GO
+ALTER TABLE [dbo].[BuildingElevators] DROP CONSTRAINT [FK_BuildingElevators_Base_LookupValues]
+GO
 ALTER TABLE [dbo].[BuildingConfigurations] DROP CONSTRAINT [FK_BuildingConfigurations_Buildings]
+GO
+ALTER TABLE [dbo].[BuildingConfigurations] DROP CONSTRAINT [FK_BuildingConfigurations_Base_LookupValues2]
 GO
 ALTER TABLE [dbo].[BuildingConfigurations] DROP CONSTRAINT [FK_BuildingConfigurations_Base_LookupValues1]
 GO
@@ -1776,6 +1899,10 @@ ALTER TABLE [dbo].[BuildingStaircases] DROP CONSTRAINT [DF_BuildingStaircases_Em
 GO
 ALTER TABLE [dbo].[BuildingStaircases] DROP CONSTRAINT [DF_BuildingStaircases_Type]
 GO
+ALTER TABLE [dbo].[BuildingStaircaseElevators] DROP CONSTRAINT [DF_BuildingStaircaseElevators_CreatedAt_1]
+GO
+ALTER TABLE [dbo].[BuildingStaircaseElevators] DROP CONSTRAINT [DF_BuildingStaircaseElevators_IsActive_1]
+GO
 ALTER TABLE [dbo].[Buildings] DROP CONSTRAINT [DF_Buildings_CreatedAt]
 GO
 ALTER TABLE [dbo].[Buildings] DROP CONSTRAINT [DF_Buildings_IsActive]
@@ -1789,6 +1916,24 @@ GO
 ALTER TABLE [dbo].[BuildingFloors] DROP CONSTRAINT [DF_BuildingFloors_IsActive]
 GO
 ALTER TABLE [dbo].[BuildingFloors] DROP CONSTRAINT [DF_BuildingFloors_MaxUnits]
+GO
+ALTER TABLE [dbo].[BuildingFloorElevators] DROP CONSTRAINT [DF_BuildingFloorElevators_CreatedAt_1]
+GO
+ALTER TABLE [dbo].[BuildingFloorElevators] DROP CONSTRAINT [DF_BuildingFloorElevators_IsActive_1]
+GO
+ALTER TABLE [dbo].[BuildingElevators] DROP CONSTRAINT [DF_BuildingElevators_CreatedAt_1]
+GO
+ALTER TABLE [dbo].[BuildingElevators] DROP CONSTRAINT [DF_BuildingElevators_IsDeleted_1]
+GO
+ALTER TABLE [dbo].[BuildingElevators] DROP CONSTRAINT [DF_BuildingElevators_IsActive_1]
+GO
+ALTER TABLE [dbo].[BuildingElevators] DROP CONSTRAINT [DF_BuildingElevators_DisplayOrder]
+GO
+ALTER TABLE [dbo].[BuildingElevators] DROP CONSTRAINT [DF_BuildingElevators_IsEmergency]
+GO
+ALTER TABLE [dbo].[BuildingElevators] DROP CONSTRAINT [DF_BuildingElevators_IsService]
+GO
+ALTER TABLE [dbo].[BuildingElevators] DROP CONSTRAINT [DF_BuildingElevators_ElevatorType]
 GO
 ALTER TABLE [dbo].[BuildingConfigurations] DROP CONSTRAINT [DF_BuildingConfigurations_CreatedAt_1]
 GO
@@ -1930,416 +2075,327 @@ ALTER TABLE [dbo].[App_LoginAttempts] DROP CONSTRAINT [DF_LoginAttempts_LastAtte
 GO
 ALTER TABLE [dbo].[App_LoginAttempts] DROP CONSTRAINT [DF_LoginAttempts_FailedCount]
 GO
-/****** Object:  Index [UX_UnitStaircases_Primary]    Script Date: 11/3/2026 8:51:38 PM ******/
-DROP INDEX [UX_UnitStaircases_Primary] ON [dbo].[UnitStaircases]
-GO
-/****** Object:  Index [UQ_UnitStaircases_Unit_Staircase]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_UnitStaircases_Unit_Staircase]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[UnitStaircases] DROP CONSTRAINT [UQ_UnitStaircases_Unit_Staircase]
 GO
-/****** Object:  Index [UQ_Units_UnitId_BuildingFloor]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_Units_UnitId_BuildingFloor]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[Units] DROP CONSTRAINT [UQ_Units_UnitId_BuildingFloor]
 GO
-/****** Object:  Index [IX_Pricing_Rules_Lookup]    Script Date: 11/3/2026 8:51:38 PM ******/
-DROP INDEX [IX_Pricing_Rules_Lookup] ON [dbo].[Pricing_Rules]
-GO
-/****** Object:  Index [IX_Pricing_FinancialTransactions_Enrollment]    Script Date: 11/3/2026 8:51:38 PM ******/
-DROP INDEX [IX_Pricing_FinancialTransactions_Enrollment] ON [dbo].[Pricing_FinancialTransactions]
-GO
-/****** Object:  Index [IX_Pricing_FinancialTransactions_Booking]    Script Date: 11/3/2026 8:51:38 PM ******/
-DROP INDEX [IX_Pricing_FinancialTransactions_Booking] ON [dbo].[Pricing_FinancialTransactions]
-GO
-/****** Object:  Index [UQ_Pricing_CommissionTiers_Order]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_Pricing_CommissionTiers_Order]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[Pricing_CommissionTiers] DROP CONSTRAINT [UQ_Pricing_CommissionTiers_Order]
 GO
-/****** Object:  Index [UQ_Enrollment_Waitlist_Queue]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_Enrollment_Waitlist_Queue]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[Enrollment_Waitlist] DROP CONSTRAINT [UQ_Enrollment_Waitlist_Queue]
 GO
-/****** Object:  Index [UQ_Enrollment_Waitlist_Participant]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_Enrollment_Waitlist_Participant]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[Enrollment_Waitlist] DROP CONSTRAINT [UQ_Enrollment_Waitlist_Participant]
 GO
-/****** Object:  Index [IX_Enrollment_Class_Session_Status]    Script Date: 11/3/2026 8:51:38 PM ******/
-DROP INDEX [IX_Enrollment_Class_Session_Status] ON [dbo].[Enrollment_Class]
-GO
-/****** Object:  Index [UQ_Enrollment_Class_SessionParticipant]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_Enrollment_Class_SessionParticipant]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[Enrollment_Class] DROP CONSTRAINT [UQ_Enrollment_Class_SessionParticipant]
 GO
-/****** Object:  Index [UQ_EmployeeTypeRoles]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_EmployeeTypeRoles]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[EmployeeTypeRoles] DROP CONSTRAINT [UQ_EmployeeTypeRoles]
 GO
-/****** Object:  Index [UQ_BuildingStaircases_Id_Building]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_BuildingStaircases_Id_Building]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[BuildingStaircases] DROP CONSTRAINT [UQ_BuildingStaircases_Id_Building]
 GO
-/****** Object:  Index [UQ_BuildingStaircases_Code]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_BuildingStaircases_Code]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[BuildingStaircases] DROP CONSTRAINT [UQ_BuildingStaircases_Code]
 GO
-/****** Object:  Index [UQ_BuildingFloorStaircases_Floor_Staircase]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_BuildingStaircaseElevators_Relation]    Script Date: 12/1/2026 3:48:43 PM ******/
+ALTER TABLE [dbo].[BuildingStaircaseElevators] DROP CONSTRAINT [UQ_BuildingStaircaseElevators_Relation]
+GO
+/****** Object:  Index [UQ_BuildingFloorStaircases_Floor_Staircase]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[BuildingFloorStaircases] DROP CONSTRAINT [UQ_BuildingFloorStaircases_Floor_Staircase]
 GO
-/****** Object:  Index [UQ_BuildingFloors_Id_Building]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_BuildingFloors_Id_Building]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[BuildingFloors] DROP CONSTRAINT [UQ_BuildingFloors_Id_Building]
 GO
-/****** Object:  Index [UQ_BuildingFloors_Building_FloorNumber]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_BuildingFloors_Building_FloorNumber]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[BuildingFloors] DROP CONSTRAINT [UQ_BuildingFloors_Building_FloorNumber]
 GO
-/****** Object:  Index [UQ_BuildingFloors_Building_FloorCode]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_BuildingFloors_Building_FloorCode]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[BuildingFloors] DROP CONSTRAINT [UQ_BuildingFloors_Building_FloorCode]
 GO
-/****** Object:  Index [UQ_BuildingConfigurations_Building]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_BuildingFloorElevators_Floor_Elevator]    Script Date: 12/1/2026 3:48:43 PM ******/
+ALTER TABLE [dbo].[BuildingFloorElevators] DROP CONSTRAINT [UQ_BuildingFloorElevators_Floor_Elevator]
+GO
+/****** Object:  Index [UQ_BuildingElevators_Id_Building]    Script Date: 12/1/2026 3:48:43 PM ******/
+ALTER TABLE [dbo].[BuildingElevators] DROP CONSTRAINT [UQ_BuildingElevators_Id_Building]
+GO
+/****** Object:  Index [UQ_BuildingConfigurations_Building]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[BuildingConfigurations] DROP CONSTRAINT [UQ_BuildingConfigurations_Building]
 GO
-/****** Object:  Index [IX_Booking_Space_Space_Time]    Script Date: 11/3/2026 8:51:38 PM ******/
-DROP INDEX [IX_Booking_Space_Space_Time] ON [dbo].[Booking_Space]
-GO
-/****** Object:  Index [UQ_Booking_ReservationEquipment]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_Booking_ReservationEquipment]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[Booking_ReservationEquipment] DROP CONSTRAINT [UQ_Booking_ReservationEquipment]
 GO
-/****** Object:  Index [UQ_Booking_RentalParticipants]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_Booking_RentalParticipants]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[Booking_RentalParticipants] DROP CONSTRAINT [UQ_Booking_RentalParticipants]
 GO
-/****** Object:  Index [UX_Booking_Participants_UserId]    Script Date: 11/3/2026 8:51:38 PM ******/
-DROP INDEX [UX_Booking_Participants_UserId] ON [dbo].[Booking_Participants]
-GO
-/****** Object:  Index [IX_Booking_ClassSessions_Series]    Script Date: 11/3/2026 8:51:38 PM ******/
-DROP INDEX [IX_Booking_ClassSessions_Series] ON [dbo].[Booking_ClassSessions]
-GO
-/****** Object:  Index [UQ_Booking_ClassSessions_Booking]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_Booking_ClassSessions_Booking]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[Booking_ClassSessions] DROP CONSTRAINT [UQ_Booking_ClassSessions_Booking]
 GO
-/****** Object:  Index [UQ_App_UserSignupRateLimits_RateKey]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_App_UserSignupRateLimits_RateKey]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[App_UserSignupRateLimits] DROP CONSTRAINT [UQ_App_UserSignupRateLimits_RateKey]
 GO
-/****** Object:  Index [UQ_Users_Username]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_Users_Username]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[App_Users] DROP CONSTRAINT [UQ_Users_Username]
 GO
-/****** Object:  Index [UQ_Users_NationalId]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_Users_NationalId]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[App_Users] DROP CONSTRAINT [UQ_Users_NationalId]
 GO
-/****** Object:  Index [UQ_Users_Email]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_Users_Email]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[App_Users] DROP CONSTRAINT [UQ_Users_Email]
 GO
-/****** Object:  Index [UQ_UserRoles_User_Role]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_UserRoles_User_Role]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[App_UserRoles] DROP CONSTRAINT [UQ_UserRoles_User_Role]
 GO
-/****** Object:  Index [UQ_UserProfiles_UserId]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_UserProfiles_UserId]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[App_UserProfiles] DROP CONSTRAINT [UQ_UserProfiles_UserId]
 GO
-/****** Object:  Index [UQ_UserOtpRateLimits_Mobile]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_UserOtpRateLimits_Mobile]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[App_UserOtpRateLimits] DROP CONSTRAINT [UQ_UserOtpRateLimits_Mobile]
 GO
-/****** Object:  Index [UQ_RoleMenus_Role_Menu]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_RoleMenus_Role_Menu]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[App_RoleMenus] DROP CONSTRAINT [UQ_RoleMenus_Role_Menu]
 GO
-/****** Object:  Index [UQ_RefreshTokens_TokenHash]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Index [UQ_RefreshTokens_TokenHash]    Script Date: 12/1/2026 3:48:43 PM ******/
 ALTER TABLE [dbo].[App_RefreshTokens] DROP CONSTRAINT [UQ_RefreshTokens_TokenHash]
 GO
-/****** Object:  Table [dbo].[UserResidencies]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[UserResidencies]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[UserResidencies]') AND type in (N'U'))
 DROP TABLE [dbo].[UserResidencies]
 GO
-/****** Object:  Table [dbo].[UnitStaircases]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[UnitStaircases]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[UnitStaircases]') AND type in (N'U'))
 DROP TABLE [dbo].[UnitStaircases]
 GO
-/****** Object:  Table [dbo].[Units]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Units]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Units]') AND type in (N'U'))
 DROP TABLE [dbo].[Units]
 GO
-/****** Object:  Table [dbo].[Spaces]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Spaces]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Spaces]') AND type in (N'U'))
 DROP TABLE [dbo].[Spaces]
 GO
-/****** Object:  Table [dbo].[Pricing_Settlements]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Pricing_Settlements]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Pricing_Settlements]') AND type in (N'U'))
 DROP TABLE [dbo].[Pricing_Settlements]
 GO
-/****** Object:  Table [dbo].[Pricing_Rules]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Pricing_Rules]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Pricing_Rules]') AND type in (N'U'))
 DROP TABLE [dbo].[Pricing_Rules]
 GO
-/****** Object:  Table [dbo].[Pricing_FinancialTransactions]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Pricing_FinancialTransactions]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Pricing_FinancialTransactions]') AND type in (N'U'))
 DROP TABLE [dbo].[Pricing_FinancialTransactions]
 GO
-/****** Object:  Table [dbo].[Pricing_CommissionTiers]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Pricing_CommissionTiers]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Pricing_CommissionTiers]') AND type in (N'U'))
 DROP TABLE [dbo].[Pricing_CommissionTiers]
 GO
-/****** Object:  Table [dbo].[Pricing_CommissionPlans]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Pricing_CommissionPlans]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Pricing_CommissionPlans]') AND type in (N'U'))
 DROP TABLE [dbo].[Pricing_CommissionPlans]
 GO
-/****** Object:  Table [dbo].[Policy_Reservation]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Policy_Reservation]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Policy_Reservation]') AND type in (N'U'))
 DROP TABLE [dbo].[Policy_Reservation]
 GO
-/****** Object:  Table [dbo].[Organizations]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Organizations]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Organizations]') AND type in (N'U'))
 DROP TABLE [dbo].[Organizations]
 GO
-/****** Object:  Table [dbo].[Enrollment_Waitlist]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Enrollment_Waitlist]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Enrollment_Waitlist]') AND type in (N'U'))
 DROP TABLE [dbo].[Enrollment_Waitlist]
 GO
-/****** Object:  Table [dbo].[Enrollment_Class]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Enrollment_Class]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Enrollment_Class]') AND type in (N'U'))
 DROP TABLE [dbo].[Enrollment_Class]
 GO
-/****** Object:  Table [dbo].[EmployeeTypes]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[EmployeeTypes]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[EmployeeTypes]') AND type in (N'U'))
 DROP TABLE [dbo].[EmployeeTypes]
 GO
-/****** Object:  Table [dbo].[EmployeeTypeRoles]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[EmployeeTypeRoles]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[EmployeeTypeRoles]') AND type in (N'U'))
 DROP TABLE [dbo].[EmployeeTypeRoles]
 GO
-/****** Object:  Table [dbo].[Employees]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Employees]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Employees]') AND type in (N'U'))
 DROP TABLE [dbo].[Employees]
 GO
-/****** Object:  Table [dbo].[EmployeeAssignments]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[EmployeeAssignments]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[EmployeeAssignments]') AND type in (N'U'))
 DROP TABLE [dbo].[EmployeeAssignments]
 GO
-/****** Object:  Table [dbo].[BuildingStaircases]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[BuildingStaircases]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[BuildingStaircases]') AND type in (N'U'))
 DROP TABLE [dbo].[BuildingStaircases]
 GO
-/****** Object:  Table [dbo].[Buildings]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[BuildingStaircaseElevators]    Script Date: 12/1/2026 3:48:43 PM ******/
+IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[BuildingStaircaseElevators]') AND type in (N'U'))
+DROP TABLE [dbo].[BuildingStaircaseElevators]
+GO
+/****** Object:  Table [dbo].[Buildings]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Buildings]') AND type in (N'U'))
 DROP TABLE [dbo].[Buildings]
 GO
-/****** Object:  Table [dbo].[BuildingFloorStaircases]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[BuildingFloorStaircases]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[BuildingFloorStaircases]') AND type in (N'U'))
 DROP TABLE [dbo].[BuildingFloorStaircases]
 GO
-/****** Object:  Table [dbo].[BuildingFloors]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[BuildingFloors]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[BuildingFloors]') AND type in (N'U'))
 DROP TABLE [dbo].[BuildingFloors]
 GO
-/****** Object:  Table [dbo].[BuildingConfigurations]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[BuildingFloorElevators]    Script Date: 12/1/2026 3:48:43 PM ******/
+IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[BuildingFloorElevators]') AND type in (N'U'))
+DROP TABLE [dbo].[BuildingFloorElevators]
+GO
+/****** Object:  Table [dbo].[BuildingElevators]    Script Date: 12/1/2026 3:48:43 PM ******/
+IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[BuildingElevators]') AND type in (N'U'))
+DROP TABLE [dbo].[BuildingElevators]
+GO
+/****** Object:  Table [dbo].[BuildingConfigurations]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[BuildingConfigurations]') AND type in (N'U'))
 DROP TABLE [dbo].[BuildingConfigurations]
 GO
-/****** Object:  Table [dbo].[Booking_SpaceAmenities]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Booking_SpaceAmenities]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Booking_SpaceAmenities]') AND type in (N'U'))
 DROP TABLE [dbo].[Booking_SpaceAmenities]
 GO
-/****** Object:  Table [dbo].[Booking_Space]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Booking_Space]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Booking_Space]') AND type in (N'U'))
 DROP TABLE [dbo].[Booking_Space]
 GO
-/****** Object:  Table [dbo].[Booking_ReservationEquipment]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Booking_ReservationEquipment]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Booking_ReservationEquipment]') AND type in (N'U'))
 DROP TABLE [dbo].[Booking_ReservationEquipment]
 GO
-/****** Object:  Table [dbo].[Booking_RentalParticipants]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Booking_RentalParticipants]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Booking_RentalParticipants]') AND type in (N'U'))
 DROP TABLE [dbo].[Booking_RentalParticipants]
 GO
-/****** Object:  Table [dbo].[Booking_Participants]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Booking_Participants]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Booking_Participants]') AND type in (N'U'))
 DROP TABLE [dbo].[Booking_Participants]
 GO
-/****** Object:  Table [dbo].[Booking_HallRentalDetails]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Booking_HallRentalDetails]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Booking_HallRentalDetails]') AND type in (N'U'))
 DROP TABLE [dbo].[Booking_HallRentalDetails]
 GO
-/****** Object:  Table [dbo].[Booking_Equipment]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Booking_Equipment]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Booking_Equipment]') AND type in (N'U'))
 DROP TABLE [dbo].[Booking_Equipment]
 GO
-/****** Object:  Table [dbo].[Booking_ClassSessions]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Booking_ClassSessions]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Booking_ClassSessions]') AND type in (N'U'))
 DROP TABLE [dbo].[Booking_ClassSessions]
 GO
-/****** Object:  Table [dbo].[Booking_ClassSeries]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Booking_ClassSeries]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Booking_ClassSeries]') AND type in (N'U'))
 DROP TABLE [dbo].[Booking_ClassSeries]
 GO
-/****** Object:  Table [dbo].[Base_LookupValues]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Base_LookupValues]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Base_LookupValues]') AND type in (N'U'))
 DROP TABLE [dbo].[Base_LookupValues]
 GO
-/****** Object:  Table [dbo].[Base_Lookup]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Base_Lookup]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Base_Lookup]') AND type in (N'U'))
 DROP TABLE [dbo].[Base_Lookup]
 GO
-/****** Object:  Table [dbo].[Base_Geo]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[Base_Geo]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[Base_Geo]') AND type in (N'U'))
 DROP TABLE [dbo].[Base_Geo]
 GO
-/****** Object:  Table [dbo].[App_UserSignupRateLimits]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[App_UserSignupRateLimits]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[App_UserSignupRateLimits]') AND type in (N'U'))
 DROP TABLE [dbo].[App_UserSignupRateLimits]
 GO
-/****** Object:  Table [dbo].[App_UserSignupPending]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[App_UserSignupPending]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[App_UserSignupPending]') AND type in (N'U'))
 DROP TABLE [dbo].[App_UserSignupPending]
 GO
-/****** Object:  Table [dbo].[App_UserSessions]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[App_UserSessions]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[App_UserSessions]') AND type in (N'U'))
 DROP TABLE [dbo].[App_UserSessions]
 GO
-/****** Object:  Table [dbo].[App_Users]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[App_Users]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[App_Users]') AND type in (N'U'))
 DROP TABLE [dbo].[App_Users]
 GO
-/****** Object:  Table [dbo].[App_UserRoles]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[App_UserRoles]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[App_UserRoles]') AND type in (N'U'))
 DROP TABLE [dbo].[App_UserRoles]
 GO
-/****** Object:  Table [dbo].[App_UserProfiles]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[App_UserProfiles]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[App_UserProfiles]') AND type in (N'U'))
 DROP TABLE [dbo].[App_UserProfiles]
 GO
-/****** Object:  Table [dbo].[App_UserOtpRequests]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[App_UserOtpRequests]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[App_UserOtpRequests]') AND type in (N'U'))
 DROP TABLE [dbo].[App_UserOtpRequests]
 GO
-/****** Object:  Table [dbo].[App_UserOtpRateLimits]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[App_UserOtpRateLimits]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[App_UserOtpRateLimits]') AND type in (N'U'))
 DROP TABLE [dbo].[App_UserOtpRateLimits]
 GO
-/****** Object:  Table [dbo].[App_Roles]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[App_Roles]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[App_Roles]') AND type in (N'U'))
 DROP TABLE [dbo].[App_Roles]
 GO
-/****** Object:  Table [dbo].[App_RoleMenus]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[App_RoleMenus]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[App_RoleMenus]') AND type in (N'U'))
 DROP TABLE [dbo].[App_RoleMenus]
 GO
-/****** Object:  Table [dbo].[App_RefreshTokens]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[App_RefreshTokens]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[App_RefreshTokens]') AND type in (N'U'))
 DROP TABLE [dbo].[App_RefreshTokens]
 GO
-/****** Object:  Table [dbo].[App_Menus]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[App_Menus]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[App_Menus]') AND type in (N'U'))
 DROP TABLE [dbo].[App_Menus]
 GO
-/****** Object:  Table [dbo].[App_LoginAttempts]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  Table [dbo].[App_LoginAttempts]    Script Date: 12/1/2026 3:48:43 PM ******/
 IF  EXISTS (SELECT * FROM sys.objects WHERE object_id = OBJECT_ID(N'[dbo].[App_LoginAttempts]') AND type in (N'U'))
 DROP TABLE [dbo].[App_LoginAttempts]
 GO
-/****** Object:  UserDefinedTableType [dbo].[UnitStaircaseBulkSaveType]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  UserDefinedTableType [dbo].[UnitStaircaseBulkSaveType]    Script Date: 12/1/2026 3:48:43 PM ******/
 DROP TYPE [dbo].[UnitStaircaseBulkSaveType]
 GO
-/****** Object:  UserDefinedTableType [dbo].[UnitBulkSaveType]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  UserDefinedTableType [dbo].[UnitBulkSaveType]    Script Date: 12/1/2026 3:48:43 PM ******/
 DROP TYPE [dbo].[UnitBulkSaveType]
 GO
-/****** Object:  UserDefinedTableType [dbo].[SpaceBulkType]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  UserDefinedTableType [dbo].[SpaceBulkType]    Script Date: 12/1/2026 3:48:43 PM ******/
 DROP TYPE [dbo].[SpaceBulkType]
 GO
-/****** Object:  UserDefinedTableType [dbo].[BuildingStaircaseBulkSaveType]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  UserDefinedTableType [dbo].[BuildingStaircaseElevatorBulkType]    Script Date: 12/1/2026 3:48:43 PM ******/
+DROP TYPE [dbo].[BuildingStaircaseElevatorBulkType]
+GO
+/****** Object:  UserDefinedTableType [dbo].[BuildingStaircaseBulkSaveType]    Script Date: 12/1/2026 3:48:43 PM ******/
 DROP TYPE [dbo].[BuildingStaircaseBulkSaveType]
 GO
-/****** Object:  UserDefinedTableType [dbo].[BuildingFloorStaircaseBulkSaveType]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  UserDefinedTableType [dbo].[BuildingFloorStaircaseBulkSaveType]    Script Date: 12/1/2026 3:48:43 PM ******/
 DROP TYPE [dbo].[BuildingFloorStaircaseBulkSaveType]
 GO
-/****** Object:  UserDefinedTableType [dbo].[BuildingFloorBulkSaveType]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  UserDefinedTableType [dbo].[BuildingFloorElevatorBulkType]    Script Date: 12/1/2026 3:48:43 PM ******/
+DROP TYPE [dbo].[BuildingFloorElevatorBulkType]
+GO
+/****** Object:  UserDefinedTableType [dbo].[BuildingFloorBulkSaveType]    Script Date: 12/1/2026 3:48:43 PM ******/
 DROP TYPE [dbo].[BuildingFloorBulkSaveType]
 GO
-/****** Object:  UserDefinedTableType [dbo].[BuildingConfigurationBulkUpdateType]    Script Date: 11/3/2026 8:51:38 PM ******/
-DROP TYPE [dbo].[BuildingConfigurationBulkUpdateType]
+/****** Object:  UserDefinedTableType [dbo].[BuildingElevatorBulkSaveType]    Script Date: 12/1/2026 3:48:43 PM ******/
+DROP TYPE [dbo].[BuildingElevatorBulkSaveType]
 GO
-/****** Object:  UserDefinedTableType [dbo].[BuildingConfigurationBulkType]    Script Date: 11/3/2026 8:51:38 PM ******/
-DROP TYPE [dbo].[BuildingConfigurationBulkType]
-GO
-/****** Object:  UserDefinedTableType [dbo].[BuildingConfigurationBulkSaveType]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  UserDefinedTableType [dbo].[BuildingConfigurationBulkSaveType]    Script Date: 12/1/2026 3:48:43 PM ******/
 DROP TYPE [dbo].[BuildingConfigurationBulkSaveType]
 GO
-/****** Object:  UserDefinedTableType [dbo].[BuildingBulkType]    Script Date: 11/3/2026 8:51:38 PM ******/
+/****** Object:  UserDefinedTableType [dbo].[BuildingBulkType]    Script Date: 12/1/2026 3:48:43 PM ******/
 DROP TYPE [dbo].[BuildingBulkType]
 GO
-USE [master]
-GO
-/****** Object:  Database [Tower]    Script Date: 11/3/2026 8:51:38 PM ******/
-DROP DATABASE [Tower]
-GO
-/****** Object:  Database [Tower]    Script Date: 11/3/2026 8:51:38 PM ******/
-CREATE DATABASE [Tower]
- CONTAINMENT = NONE
- ON  PRIMARY 
-( NAME = N'Tower', FILENAME = N'C:\Program Files\Microsoft SQL Server\MSSQL16.MSSQLSERVER\MSSQL\DATA\Tower.mdf' , SIZE = 73728KB , MAXSIZE = UNLIMITED, FILEGROWTH = 65536KB )
- LOG ON 
-( NAME = N'Tower_log', FILENAME = N'C:\Program Files\Microsoft SQL Server\MSSQL16.MSSQLSERVER\MSSQL\DATA\Tower_log.ldf' , SIZE = 8192KB , MAXSIZE = 2048GB , FILEGROWTH = 65536KB )
- WITH CATALOG_COLLATION = DATABASE_DEFAULT, LEDGER = OFF
-GO
-ALTER DATABASE [Tower] SET COMPATIBILITY_LEVEL = 160
-GO
-IF (1 = FULLTEXTSERVICEPROPERTY('IsFullTextInstalled'))
-begin
-EXEC [Tower].[dbo].[sp_fulltext_database] @action = 'enable'
-end
-GO
-ALTER DATABASE [Tower] SET ANSI_NULL_DEFAULT OFF 
-GO
-ALTER DATABASE [Tower] SET ANSI_NULLS OFF 
-GO
-ALTER DATABASE [Tower] SET ANSI_PADDING OFF 
-GO
-ALTER DATABASE [Tower] SET ANSI_WARNINGS OFF 
-GO
-ALTER DATABASE [Tower] SET ARITHABORT OFF 
-GO
-ALTER DATABASE [Tower] SET AUTO_CLOSE OFF 
-GO
-ALTER DATABASE [Tower] SET AUTO_SHRINK OFF 
-GO
-ALTER DATABASE [Tower] SET AUTO_UPDATE_STATISTICS ON 
-GO
-ALTER DATABASE [Tower] SET CURSOR_CLOSE_ON_COMMIT OFF 
-GO
-ALTER DATABASE [Tower] SET CURSOR_DEFAULT  GLOBAL 
-GO
-ALTER DATABASE [Tower] SET CONCAT_NULL_YIELDS_NULL OFF 
-GO
-ALTER DATABASE [Tower] SET NUMERIC_ROUNDABORT OFF 
-GO
-ALTER DATABASE [Tower] SET QUOTED_IDENTIFIER OFF 
-GO
-ALTER DATABASE [Tower] SET RECURSIVE_TRIGGERS OFF 
-GO
-ALTER DATABASE [Tower] SET  DISABLE_BROKER 
-GO
-ALTER DATABASE [Tower] SET AUTO_UPDATE_STATISTICS_ASYNC OFF 
-GO
-ALTER DATABASE [Tower] SET DATE_CORRELATION_OPTIMIZATION OFF 
-GO
-ALTER DATABASE [Tower] SET TRUSTWORTHY OFF 
-GO
-ALTER DATABASE [Tower] SET ALLOW_SNAPSHOT_ISOLATION OFF 
-GO
-ALTER DATABASE [Tower] SET PARAMETERIZATION SIMPLE 
-GO
-ALTER DATABASE [Tower] SET READ_COMMITTED_SNAPSHOT OFF 
-GO
-ALTER DATABASE [Tower] SET HONOR_BROKER_PRIORITY OFF 
-GO
-ALTER DATABASE [Tower] SET RECOVERY FULL 
-GO
-ALTER DATABASE [Tower] SET  MULTI_USER 
-GO
-ALTER DATABASE [Tower] SET PAGE_VERIFY CHECKSUM  
-GO
-ALTER DATABASE [Tower] SET DB_CHAINING OFF 
-GO
-ALTER DATABASE [Tower] SET FILESTREAM( NON_TRANSACTED_ACCESS = OFF ) 
-GO
-ALTER DATABASE [Tower] SET TARGET_RECOVERY_TIME = 60 SECONDS 
-GO
-ALTER DATABASE [Tower] SET DELAYED_DURABILITY = DISABLED 
-GO
-ALTER DATABASE [Tower] SET ACCELERATED_DATABASE_RECOVERY = OFF  
-GO
-EXEC sys.sp_db_vardecimal_storage_format N'Tower', N'ON'
-GO
-ALTER DATABASE [Tower] SET QUERY_STORE = ON
-GO
-ALTER DATABASE [Tower] SET QUERY_STORE (OPERATION_MODE = READ_WRITE, CLEANUP_POLICY = (STALE_QUERY_THRESHOLD_DAYS = 30), DATA_FLUSH_INTERVAL_SECONDS = 900, INTERVAL_LENGTH_MINUTES = 60, MAX_STORAGE_SIZE_MB = 1000, QUERY_CAPTURE_MODE = AUTO, SIZE_BASED_CLEANUP_MODE = AUTO, MAX_PLANS_PER_QUERY = 200, WAIT_STATS_CAPTURE_MODE = ON)
-GO
-USE [Tower]
-GO
-/****** Object:  UserDefinedTableType [dbo].[BuildingBulkType]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  UserDefinedTableType [dbo].[BuildingBulkType]    Script Date: 12/1/2026 3:48:43 PM ******/
 CREATE TYPE [dbo].[BuildingBulkType] AS TABLE(
 	[BuildingId] [bigint] NULL,
 	[BuildingName] [nvarchar](150) NULL,
@@ -2349,7 +2405,7 @@ CREATE TYPE [dbo].[BuildingBulkType] AS TABLE(
 	[OrgId] [bigint] NULL
 )
 GO
-/****** Object:  UserDefinedTableType [dbo].[BuildingConfigurationBulkSaveType]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  UserDefinedTableType [dbo].[BuildingConfigurationBulkSaveType]    Script Date: 12/1/2026 3:48:43 PM ******/
 CREATE TYPE [dbo].[BuildingConfigurationBulkSaveType] AS TABLE(
 	[BuildingConfigurationId] [bigint] NOT NULL DEFAULT ((0)),
 	[BuildingId] [bigint] NOT NULL,
@@ -2359,10 +2415,10 @@ CREATE TYPE [dbo].[BuildingConfigurationBulkSaveType] AS TABLE(
 	[StaircaseCount] [int] NOT NULL,
 	[ElevatorCount] [int] NOT NULL,
 	[DefaultUnitsPerFloor] [int] NOT NULL,
-	[FloorNamingType] [tinyint] NOT NULL,
+	[FloorNamingType] [int] NOT NULL,
 	[FloorNumberStart] [int] NOT NULL,
-	[UnitNamingType] [tinyint] NOT NULL,
-	[UnitNumberPattern] [nvarchar](100) NOT NULL,
+	[UnitNamingType] [int] NOT NULL,
+	[UnitNumberPattern] [int] NOT NULL,
 	[UnitLetterStart] [char](1) NULL,
 	[UnitLetterEnd] [char](1) NULL,
 	[IsUnitNumberUnique] [bit] NOT NULL,
@@ -2371,54 +2427,29 @@ CREATE TYPE [dbo].[BuildingConfigurationBulkSaveType] AS TABLE(
 	[IsActive] [bit] NOT NULL
 )
 GO
-/****** Object:  UserDefinedTableType [dbo].[BuildingConfigurationBulkType]    Script Date: 11/3/2026 8:51:39 PM ******/
-CREATE TYPE [dbo].[BuildingConfigurationBulkType] AS TABLE(
+/****** Object:  UserDefinedTableType [dbo].[BuildingElevatorBulkSaveType]    Script Date: 12/1/2026 3:48:43 PM ******/
+CREATE TYPE [dbo].[BuildingElevatorBulkSaveType] AS TABLE(
+	[BuildingElevatorId] [bigint] NULL,
 	[BuildingId] [bigint] NOT NULL,
-	[BasementFloorCount] [int] NOT NULL,
-	[GroundFloorCount] [int] NOT NULL,
-	[AboveGroundFloorCount] [int] NOT NULL,
-	[StaircaseCount] [int] NOT NULL,
-	[ElevatorCount] [int] NOT NULL,
-	[DefaultUnitsPerFloor] [int] NOT NULL,
-	[FloorNamingType] [tinyint] NOT NULL,
-	[FloorNumberStart] [int] NOT NULL,
-	[UnitNamingType] [tinyint] NOT NULL,
-	[UnitNumberPattern] [nvarchar](100) NOT NULL,
-	[UnitLetterStart] [char](1) NULL,
-	[UnitLetterEnd] [char](1) NULL,
-	[IsUnitNumberUnique] [bit] NOT NULL,
-	[ResetUnitNumberPerFloor] [bit] NOT NULL,
-	[AllowExceedFloorCapacity] [bit] NOT NULL,
+	[ElevatorCode] [nvarchar](60) NOT NULL,
+	[ElevatorName] [nvarchar](200) NOT NULL,
+	[ElevatorNameEn] [nvarchar](200) NULL,
+	[ElevatorType] [int] NOT NULL,
+	[Capacity] [int] NULL,
+	[MaxWeight] [decimal](10, 2) NULL,
+	[IsService] [bit] NOT NULL,
+	[IsEmergency] [bit] NOT NULL,
+	[Description] [nvarchar](1000) NULL,
+	[DisplayOrder] [int] NOT NULL,
 	[IsActive] [bit] NOT NULL
 )
 GO
-/****** Object:  UserDefinedTableType [dbo].[BuildingConfigurationBulkUpdateType]    Script Date: 11/3/2026 8:51:39 PM ******/
-CREATE TYPE [dbo].[BuildingConfigurationBulkUpdateType] AS TABLE(
-	[BuildingConfigurationId] [bigint] NOT NULL,
-	[BuildingId] [bigint] NOT NULL,
-	[BasementFloorCount] [int] NOT NULL,
-	[GroundFloorCount] [int] NOT NULL,
-	[AboveGroundFloorCount] [int] NOT NULL,
-	[StaircaseCount] [int] NOT NULL,
-	[ElevatorCount] [int] NOT NULL,
-	[DefaultUnitsPerFloor] [int] NOT NULL,
-	[FloorNamingType] [tinyint] NOT NULL,
-	[FloorNumberStart] [int] NOT NULL,
-	[UnitNamingType] [tinyint] NOT NULL,
-	[UnitNumberPattern] [nvarchar](100) NOT NULL,
-	[UnitLetterStart] [char](1) NULL,
-	[UnitLetterEnd] [char](1) NULL,
-	[IsUnitNumberUnique] [bit] NOT NULL,
-	[ResetUnitNumberPerFloor] [bit] NOT NULL,
-	[AllowExceedFloorCapacity] [bit] NOT NULL,
-	[IsActive] [bit] NOT NULL
-)
-GO
-/****** Object:  UserDefinedTableType [dbo].[BuildingFloorBulkSaveType]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  UserDefinedTableType [dbo].[BuildingFloorBulkSaveType]    Script Date: 12/1/2026 3:48:43 PM ******/
 CREATE TYPE [dbo].[BuildingFloorBulkSaveType] AS TABLE(
 	[BuildingFloorId] [bigint] NOT NULL,
 	[BuildingId] [bigint] NOT NULL,
 	[FloorNumber] [int] NOT NULL,
+	[FloorType] [int] NOT NULL,
 	[FloorCode] [nvarchar](40) NOT NULL,
 	[FloorName] [nvarchar](200) NOT NULL,
 	[FloorNameEn] [nvarchar](200) NULL,
@@ -2426,7 +2457,16 @@ CREATE TYPE [dbo].[BuildingFloorBulkSaveType] AS TABLE(
 	[IsActive] [bit] NOT NULL
 )
 GO
-/****** Object:  UserDefinedTableType [dbo].[BuildingFloorStaircaseBulkSaveType]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  UserDefinedTableType [dbo].[BuildingFloorElevatorBulkType]    Script Date: 12/1/2026 3:48:43 PM ******/
+CREATE TYPE [dbo].[BuildingFloorElevatorBulkType] AS TABLE(
+	[BuildingFloorElevatorId] [bigint] NULL,
+	[BuildingId] [bigint] NOT NULL,
+	[BuildingFloorId] [bigint] NOT NULL,
+	[BuildingElevatorId] [bigint] NOT NULL,
+	[IsActive] [bit] NOT NULL
+)
+GO
+/****** Object:  UserDefinedTableType [dbo].[BuildingFloorStaircaseBulkSaveType]    Script Date: 12/1/2026 3:48:43 PM ******/
 CREATE TYPE [dbo].[BuildingFloorStaircaseBulkSaveType] AS TABLE(
 	[BuildingFloorStaircaseId] [bigint] NOT NULL,
 	[BuildingId] [bigint] NOT NULL,
@@ -2435,7 +2475,7 @@ CREATE TYPE [dbo].[BuildingFloorStaircaseBulkSaveType] AS TABLE(
 	[IsActive] [bit] NOT NULL
 )
 GO
-/****** Object:  UserDefinedTableType [dbo].[BuildingStaircaseBulkSaveType]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  UserDefinedTableType [dbo].[BuildingStaircaseBulkSaveType]    Script Date: 12/1/2026 3:48:43 PM ******/
 CREATE TYPE [dbo].[BuildingStaircaseBulkSaveType] AS TABLE(
 	[BuildingStaircaseId] [bigint] NOT NULL,
 	[BuildingId] [bigint] NOT NULL,
@@ -2449,7 +2489,16 @@ CREATE TYPE [dbo].[BuildingStaircaseBulkSaveType] AS TABLE(
 	[IsActive] [bit] NOT NULL
 )
 GO
-/****** Object:  UserDefinedTableType [dbo].[SpaceBulkType]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  UserDefinedTableType [dbo].[BuildingStaircaseElevatorBulkType]    Script Date: 12/1/2026 3:48:43 PM ******/
+CREATE TYPE [dbo].[BuildingStaircaseElevatorBulkType] AS TABLE(
+	[BuildingStaircaseElevatorId] [bigint] NULL,
+	[BuildingId] [bigint] NOT NULL,
+	[BuildingStaircaseId] [bigint] NOT NULL,
+	[BuildingElevatorId] [bigint] NOT NULL,
+	[IsActive] [bit] NOT NULL
+)
+GO
+/****** Object:  UserDefinedTableType [dbo].[SpaceBulkType]    Script Date: 12/1/2026 3:48:43 PM ******/
 CREATE TYPE [dbo].[SpaceBulkType] AS TABLE(
 	[SpaceId] [bigint] NULL,
 	[OrgId] [bigint] NULL,
@@ -2466,7 +2515,7 @@ CREATE TYPE [dbo].[SpaceBulkType] AS TABLE(
 	[IsActive] [bit] NULL
 )
 GO
-/****** Object:  UserDefinedTableType [dbo].[UnitBulkSaveType]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  UserDefinedTableType [dbo].[UnitBulkSaveType]    Script Date: 12/1/2026 3:48:43 PM ******/
 CREATE TYPE [dbo].[UnitBulkSaveType] AS TABLE(
 	[UnitId] [bigint] NOT NULL,
 	[BuildingId] [bigint] NOT NULL,
@@ -2478,7 +2527,7 @@ CREATE TYPE [dbo].[UnitBulkSaveType] AS TABLE(
 	[IsActive] [bit] NOT NULL
 )
 GO
-/****** Object:  UserDefinedTableType [dbo].[UnitStaircaseBulkSaveType]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  UserDefinedTableType [dbo].[UnitStaircaseBulkSaveType]    Script Date: 12/1/2026 3:48:43 PM ******/
 CREATE TYPE [dbo].[UnitStaircaseBulkSaveType] AS TABLE(
 	[UnitStaircaseId] [bigint] NOT NULL,
 	[UnitId] [bigint] NOT NULL,
@@ -2488,7 +2537,7 @@ CREATE TYPE [dbo].[UnitStaircaseBulkSaveType] AS TABLE(
 	[IsActive] [bit] NOT NULL
 )
 GO
-/****** Object:  Table [dbo].[App_LoginAttempts]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[App_LoginAttempts]    Script Date: 12/1/2026 3:48:43 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -2504,7 +2553,7 @@ CREATE TABLE [dbo].[App_LoginAttempts](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[App_Menus]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[App_Menus]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -2534,7 +2583,7 @@ CREATE TABLE [dbo].[App_Menus](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[App_RefreshTokens]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[App_RefreshTokens]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -2557,7 +2606,7 @@ CREATE TABLE [dbo].[App_RefreshTokens](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[App_RoleMenus]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[App_RoleMenus]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -2579,7 +2628,7 @@ CREATE TABLE [dbo].[App_RoleMenus](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[App_Roles]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[App_Roles]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -2599,7 +2648,7 @@ CREATE TABLE [dbo].[App_Roles](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[App_UserOtpRateLimits]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[App_UserOtpRateLimits]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -2619,7 +2668,7 @@ CREATE TABLE [dbo].[App_UserOtpRateLimits](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[App_UserOtpRequests]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[App_UserOtpRequests]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -2645,7 +2694,7 @@ CREATE TABLE [dbo].[App_UserOtpRequests](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[App_UserProfiles]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[App_UserProfiles]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -2672,7 +2721,7 @@ CREATE TABLE [dbo].[App_UserProfiles](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[App_UserRoles]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[App_UserRoles]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -2696,7 +2745,7 @@ CREATE TABLE [dbo].[App_UserRoles](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[App_Users]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[App_Users]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -2728,7 +2777,7 @@ CREATE TABLE [dbo].[App_Users](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[App_UserSessions]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[App_UserSessions]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -2749,7 +2798,7 @@ CREATE TABLE [dbo].[App_UserSessions](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[App_UserSignupPending]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[App_UserSignupPending]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -2766,7 +2815,7 @@ PRIMARY KEY CLUSTERED
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[App_UserSignupRateLimits]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[App_UserSignupRateLimits]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -2783,7 +2832,7 @@ CREATE TABLE [dbo].[App_UserSignupRateLimits](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Base_Geo]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Base_Geo]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -2807,7 +2856,7 @@ CREATE TABLE [dbo].[Base_Geo](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Base_Lookup]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Base_Lookup]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -2821,7 +2870,7 @@ CREATE TABLE [dbo].[Base_Lookup](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Base_LookupValues]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Base_LookupValues]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -2838,7 +2887,7 @@ CREATE TABLE [dbo].[Base_LookupValues](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Booking_ClassSeries]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Booking_ClassSeries]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -2869,7 +2918,7 @@ CREATE TABLE [dbo].[Booking_ClassSeries](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Booking_ClassSessions]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Booking_ClassSessions]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -2893,7 +2942,7 @@ CREATE TABLE [dbo].[Booking_ClassSessions](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Booking_Equipment]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Booking_Equipment]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -2924,7 +2973,7 @@ CREATE TABLE [dbo].[Booking_Equipment](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Booking_HallRentalDetails]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Booking_HallRentalDetails]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -2952,7 +3001,7 @@ CREATE TABLE [dbo].[Booking_HallRentalDetails](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Booking_Participants]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Booking_Participants]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -2976,7 +3025,7 @@ CREATE TABLE [dbo].[Booking_Participants](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Booking_RentalParticipants]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Booking_RentalParticipants]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -2998,7 +3047,7 @@ CREATE TABLE [dbo].[Booking_RentalParticipants](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Booking_ReservationEquipment]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Booking_ReservationEquipment]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3020,7 +3069,7 @@ CREATE TABLE [dbo].[Booking_ReservationEquipment](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Booking_Space]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Booking_Space]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3045,13 +3094,14 @@ CREATE TABLE [dbo].[Booking_Space](
 	[UpdatedAt] [datetime] NULL,
 	[UserUpdater] [int] NULL,
 	[BookingDescriptionEn] [nvarchar](1000) NULL,
+	[BookingTitleEn] [nvarchar](200) NULL,
  CONSTRAINT [PK_Booking_Space] PRIMARY KEY CLUSTERED 
 (
 	[BookingId] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Booking_SpaceAmenities]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Booking_SpaceAmenities]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3074,7 +3124,7 @@ CREATE TABLE [dbo].[Booking_SpaceAmenities](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[BuildingConfigurations]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[BuildingConfigurations]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3091,7 +3141,7 @@ CREATE TABLE [dbo].[BuildingConfigurations](
 	[FloorNamingType] [int] NOT NULL,
 	[FloorNumberStart] [int] NOT NULL,
 	[UnitNamingType] [int] NOT NULL,
-	[UnitNumberPattern] [nvarchar](100) NOT NULL,
+	[UnitNumberPattern] [int] NOT NULL,
 	[UnitLetterStart] [nchar](10) NULL,
 	[UnitLetterEnd] [nchar](10) NULL,
 	[IsUnitNumberUnique] [bit] NOT NULL,
@@ -3109,7 +3159,56 @@ CREATE TABLE [dbo].[BuildingConfigurations](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[BuildingFloors]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[BuildingElevators]    Script Date: 12/1/2026 3:48:44 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[BuildingElevators](
+	[BuildingElevatorId] [bigint] IDENTITY(1,1) NOT NULL,
+	[BuildingId] [bigint] NOT NULL,
+	[ElevatorCode] [nvarchar](60) NOT NULL,
+	[ElevatorName] [nvarchar](200) NOT NULL,
+	[ElevatorNameEn] [nvarchar](200) NULL,
+	[ElevatorType] [int] NOT NULL,
+	[Capacity] [int] NULL,
+	[MaxWeight] [decimal](10, 2) NULL,
+	[IsService] [bit] NOT NULL,
+	[IsEmergency] [bit] NOT NULL,
+	[Description] [nvarchar](1000) NULL,
+	[DisplayOrder] [int] NOT NULL,
+	[IsActive] [bit] NOT NULL,
+	[IsDeleted] [bit] NOT NULL,
+	[CreatedAt] [datetime] NOT NULL,
+	[UserCreater] [int] NULL,
+	[UpdatedAt] [datetime] NULL,
+	[UserUpdater] [int] NULL,
+ CONSTRAINT [PK_BuildingElevators] PRIMARY KEY CLUSTERED 
+(
+	[BuildingElevatorId] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+/****** Object:  Table [dbo].[BuildingFloorElevators]    Script Date: 12/1/2026 3:48:44 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[BuildingFloorElevators](
+	[BuildingFloorElevatorId] [bigint] IDENTITY(1,1) NOT NULL,
+	[BuildingId] [bigint] NOT NULL,
+	[BuildingFloorId] [bigint] NOT NULL,
+	[BuildingElevatorId] [bigint] NOT NULL,
+	[UserCreater] [int] NULL,
+	[IsActive] [bit] NOT NULL,
+	[CreatedAt] [datetime] NOT NULL,
+ CONSTRAINT [PK_BuildingFloorElevators] PRIMARY KEY CLUSTERED 
+(
+	[BuildingFloorElevatorId] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+/****** Object:  Table [dbo].[BuildingFloors]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3117,6 +3216,7 @@ GO
 CREATE TABLE [dbo].[BuildingFloors](
 	[BuildingFloorId] [bigint] IDENTITY(1,1) NOT NULL,
 	[BuildingId] [bigint] NOT NULL,
+	[FloorType] [int] NULL,
 	[FloorNumber] [int] NOT NULL,
 	[FloorCode] [nvarchar](20) NOT NULL,
 	[FloorName] [nvarchar](100) NOT NULL,
@@ -3133,7 +3233,7 @@ CREATE TABLE [dbo].[BuildingFloors](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[BuildingFloorStaircases]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[BuildingFloorStaircases]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3152,7 +3252,7 @@ CREATE TABLE [dbo].[BuildingFloorStaircases](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Buildings]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Buildings]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3175,7 +3275,26 @@ CREATE TABLE [dbo].[Buildings](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[BuildingStaircases]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[BuildingStaircaseElevators]    Script Date: 12/1/2026 3:48:44 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[BuildingStaircaseElevators](
+	[BuildingStaircaseElevatorId] [bigint] IDENTITY(1,1) NOT NULL,
+	[BuildingId] [bigint] NOT NULL,
+	[BuildingStaircaseId] [bigint] NOT NULL,
+	[BuildingElevatorId] [bigint] NOT NULL,
+	[UserCreater] [int] NULL,
+	[IsActive] [bit] NOT NULL,
+	[CreatedAt] [datetime] NOT NULL,
+ CONSTRAINT [PK_BuildingStaircaseElevators] PRIMARY KEY CLUSTERED 
+(
+	[BuildingStaircaseElevatorId] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+/****** Object:  Table [dbo].[BuildingStaircases]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3202,7 +3321,7 @@ CREATE TABLE [dbo].[BuildingStaircases](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[EmployeeAssignments]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[EmployeeAssignments]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3229,7 +3348,7 @@ CREATE TABLE [dbo].[EmployeeAssignments](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Employees]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Employees]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3261,7 +3380,7 @@ CREATE TABLE [dbo].[Employees](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[EmployeeTypeRoles]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[EmployeeTypeRoles]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3282,7 +3401,7 @@ CREATE TABLE [dbo].[EmployeeTypeRoles](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[EmployeeTypes]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[EmployeeTypes]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3303,7 +3422,7 @@ CREATE TABLE [dbo].[EmployeeTypes](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Enrollment_Class]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Enrollment_Class]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3334,7 +3453,7 @@ CREATE TABLE [dbo].[Enrollment_Class](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Enrollment_Waitlist]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Enrollment_Waitlist]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3358,7 +3477,7 @@ CREATE TABLE [dbo].[Enrollment_Waitlist](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Organizations]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Organizations]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3381,7 +3500,7 @@ CREATE TABLE [dbo].[Organizations](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Policy_Reservation]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Policy_Reservation]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3411,7 +3530,7 @@ CREATE TABLE [dbo].[Policy_Reservation](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Pricing_CommissionPlans]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Pricing_CommissionPlans]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3440,7 +3559,7 @@ CREATE TABLE [dbo].[Pricing_CommissionPlans](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Pricing_CommissionTiers]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Pricing_CommissionTiers]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3463,7 +3582,7 @@ CREATE TABLE [dbo].[Pricing_CommissionTiers](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Pricing_FinancialTransactions]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Pricing_FinancialTransactions]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3492,7 +3611,7 @@ CREATE TABLE [dbo].[Pricing_FinancialTransactions](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Pricing_Rules]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Pricing_Rules]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3527,7 +3646,7 @@ CREATE TABLE [dbo].[Pricing_Rules](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Pricing_Settlements]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Pricing_Settlements]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3558,7 +3677,7 @@ CREATE TABLE [dbo].[Pricing_Settlements](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Spaces]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Spaces]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3588,7 +3707,7 @@ CREATE TABLE [dbo].[Spaces](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[Units]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[Units]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3614,7 +3733,7 @@ CREATE TABLE [dbo].[Units](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[UnitStaircases]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[UnitStaircases]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3634,7 +3753,7 @@ CREATE TABLE [dbo].[UnitStaircases](
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 ) ON [PRIMARY]
 GO
-/****** Object:  Table [dbo].[UserResidencies]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Table [dbo].[UserResidencies]    Script Date: 12/1/2026 3:48:44 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -3693,123 +3812,47 @@ SET IDENTITY_INSERT [dbo].[App_Menus] OFF
 GO
 SET IDENTITY_INSERT [dbo].[App_RefreshTokens] ON 
 GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (9, 1, N'7FE952C303D41D95367C5CCC2BE89E0EA87FBCDFFA9FC12DD44A62637851F430', CAST(N'2026-11-05T13:33:30.430' AS DateTime), CAST(N'2026-10-06T13:33:30.430' AS DateTime), NULL, NULL, N'8fcfb327-1c13-4260-8642-fc3977c332a4', N'Mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:157.0) Gecko/20100101 Firefox/157.0', N'127.0.0.1')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (10, 1, N'E7E6061C3C8B5BD42805B57DEFA9D2725508D30793340A3FD1DF562DA7C29825', CAST(N'2026-11-12T11:56:13.337' AS DateTime), CAST(N'2026-10-13T11:56:13.337' AS DateTime), NULL, NULL, N'd93c5191-db78-4303-b2f9-17b8e1b24da7', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:157.0) Gecko/20100101 Firefox/157.0', N'127.0.0.1')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (11, 1, N'5E73D6FF4DDBF0EFF7483632099C1C666BF6B7A9384267E8123FA62FFB6F33AF', CAST(N'2026-11-12T11:56:20.793' AS DateTime), CAST(N'2026-10-13T11:56:20.793' AS DateTime), NULL, NULL, N'8a706548-5e2d-42ba-b329-61a140555874', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:157.0) Gecko/20100101 Firefox/157.0', N'127.0.0.1')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (12, 1, N'8A8012C18C2259A9FA45FAA57503BC904C567D649AFEB1DF8F6D3D99C4D1A857', CAST(N'2026-11-13T12:07:12.187' AS DateTime), CAST(N'2026-10-14T12:07:12.187' AS DateTime), NULL, NULL, N'6ce80ef5-41e5-4395-bff3-ff1ccaae83a9', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'127.0.0.1')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (13, 1, N'5415F0C14FA3B5BE24279F8DA230AC1E2BAA98FEB82D0CE1EAEE234B17FF81DF', CAST(N'2026-11-14T14:32:32.920' AS DateTime), CAST(N'2026-10-15T14:32:32.920' AS DateTime), NULL, NULL, N'a93a2d0a-8627-473a-916a-d0171c4ec751', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'127.0.0.1')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (14, 1, N'B028E157F44DDE2D7794901E8C08B601875D9DAE0975954D8D28B86429131CEB', CAST(N'2026-11-20T16:10:55.400' AS DateTime), CAST(N'2026-10-21T16:10:55.400' AS DateTime), NULL, NULL, N'a8714c69-d531-419b-95fd-fbd9ff62864f', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'127.0.0.1')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (15, 1, N'6B1FE9A7A1CE85F8297F245E18380CC3E1544E84B15FDF552BE0C57FD7358A0F', CAST(N'2026-11-20T16:17:34.580' AS DateTime), CAST(N'2026-10-21T16:18:10.873' AS DateTime), NULL, NULL, N'cb09756b-ee29-404d-a55a-29e62f75de5e', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'127.0.0.1')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (16, 1, N'5028E5BE6618696A47CF93B17127D09DDD78C8F2ACFA5F31438F4B653D7788BA', CAST(N'2026-11-20T16:20:59.400' AS DateTime), CAST(N'2026-10-21T16:20:59.400' AS DateTime), NULL, NULL, N'c10bf65b-1c29-4a45-bc08-0809810def19', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'127.0.0.1')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (17, 1, N'0529C17A8A02F4CB4E3A7960C2724788F202CF864EC30C962E348E2C448E7A10', CAST(N'2026-11-20T16:31:19.313' AS DateTime), CAST(N'2026-10-21T16:31:19.313' AS DateTime), NULL, NULL, N'cb9ff217-5f2c-4614-8379-898bf4f4960a', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'127.0.0.1')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (18, 1, N'67F3DDBBFE22614748A704A4BF81E6C57B6BBFCFFE05E6D9927D546E4370F1F0', CAST(N'2026-11-20T16:41:54.087' AS DateTime), CAST(N'2026-10-21T16:41:54.087' AS DateTime), NULL, NULL, N'bd47e6ef-f57f-4a21-a41d-6d09911554bb', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'127.0.0.1')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (19, 1, N'C9CC8A00B864101152CA43691090DBB311D8FA3CD5C32F86C4D8E31867A472FC', CAST(N'2026-11-20T16:41:56.163' AS DateTime), CAST(N'2026-10-21T16:41:56.163' AS DateTime), NULL, NULL, N'e9314348-4ec8-4874-b0d1-41da8cad895b', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'127.0.0.1')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (20, 1, N'1D59833E8C6E28C20451D4BE06D410391483E70106EA650ACA8B2A75C7EF4B6C', CAST(N'2026-11-20T16:48:53.087' AS DateTime), CAST(N'2026-10-21T16:48:53.087' AS DateTime), CAST(N'2026-10-21T16:49:14.697' AS DateTime), N'933D0B0376A75DAD3E88F75581290DAA8F6F0C76EE925B294E53A73245C9957E', N'4ee2ca66-e2bb-49a4-ba9f-206a9b07289a', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (21, 1, N'933D0B0376A75DAD3E88F75581290DAA8F6F0C76EE925B294E53A73245C9957E', CAST(N'2026-11-20T16:49:14.683' AS DateTime), CAST(N'2026-10-21T16:49:14.683' AS DateTime), CAST(N'2026-10-21T17:06:12.820' AS DateTime), N'AD2722F5242AB4CBC8E88CBF85BC1E18989F7D982AF1BD98A838F9C42AAE0922', N'4ee2ca66-e2bb-49a4-ba9f-206a9b07289a', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (22, 1, N'AD2722F5242AB4CBC8E88CBF85BC1E18989F7D982AF1BD98A838F9C42AAE0922', CAST(N'2026-11-20T17:06:12.763' AS DateTime), CAST(N'2026-10-21T17:06:12.763' AS DateTime), CAST(N'2026-10-21T17:07:51.453' AS DateTime), N'392F7D229A94B8E3D57A298BDFA79F792699C790B63EFF8DB568EE8ED88C78D2', N'4ee2ca66-e2bb-49a4-ba9f-206a9b07289a', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (23, 1, N'392F7D229A94B8E3D57A298BDFA79F792699C790B63EFF8DB568EE8ED88C78D2', CAST(N'2026-11-20T17:07:51.433' AS DateTime), CAST(N'2026-10-21T17:07:51.433' AS DateTime), CAST(N'2026-10-21T17:07:59.363' AS DateTime), N'A123530A6FDFCA9CB63D5FD12903E4200DA1D79849CF94AFCB2479F81EAB37A9', N'4ee2ca66-e2bb-49a4-ba9f-206a9b07289a', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (24, 1, N'A123530A6FDFCA9CB63D5FD12903E4200DA1D79849CF94AFCB2479F81EAB37A9', CAST(N'2026-11-20T17:07:59.360' AS DateTime), CAST(N'2026-10-21T17:07:59.360' AS DateTime), NULL, NULL, N'4ee2ca66-e2bb-49a4-ba9f-206a9b07289a', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (25, 1, N'94EEE4D73C81AF64722FAC77C8FE6BF79ACEFD563F8F9B5627DD1119CF151927', CAST(N'2026-11-20T17:08:12.627' AS DateTime), CAST(N'2026-10-21T17:08:12.627' AS DateTime), CAST(N'2026-10-21T17:10:15.500' AS DateTime), N'0A9024A230248F37E99A068DCCEDE7445F2B436FB90513612323AE4B63EBAB9A', N'30341805-dd8a-4d34-a948-99632e95dfb0', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (26, 1, N'0A9024A230248F37E99A068DCCEDE7445F2B436FB90513612323AE4B63EBAB9A', CAST(N'2026-11-20T17:10:15.473' AS DateTime), CAST(N'2026-10-21T17:10:15.473' AS DateTime), CAST(N'2026-10-21T21:03:31.227' AS DateTime), N'77520D95E44F90FC367F14108C03CA87CC864F95D3D7ABCB2ABC5B968D856400', N'30341805-dd8a-4d34-a948-99632e95dfb0', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (27, 1, N'F8F1E5ED3328878110F44380791C93A645E40EF065D4D0C9B7AF9FB6CABC6455', CAST(N'2026-11-20T18:29:26.200' AS DateTime), CAST(N'2026-10-21T18:29:26.200' AS DateTime), NULL, NULL, N'05a4114f-23f8-4823-9368-39f470cedf5f', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'127.0.0.1')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (28, 1, N'746D2D50476F66503A38CCD24797302B11FB45DB90D897BBCF88FADAF007C513', CAST(N'2026-11-20T18:36:11.287' AS DateTime), CAST(N'2026-10-21T18:36:11.287' AS DateTime), NULL, NULL, N'c33fdc46-474a-4f61-952e-2e3fc79764d7', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'127.0.0.1')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (29, 1, N'77520D95E44F90FC367F14108C03CA87CC864F95D3D7ABCB2ABC5B968D856400', CAST(N'2026-11-20T21:03:31.187' AS DateTime), CAST(N'2026-10-21T21:03:31.187' AS DateTime), NULL, NULL, N'30341805-dd8a-4d34-a948-99632e95dfb0', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (30, 1, N'B91BC7DAF5CCF13008FBF2B0580DBF8B8F9E41061BEC3F309A9A7CA7D713AC40', CAST(N'2026-11-20T21:03:39.887' AS DateTime), CAST(N'2026-10-21T21:03:39.887' AS DateTime), CAST(N'2026-10-21T21:03:58.850' AS DateTime), N'533C6C872DCC3E72F2401350CA2D68D26D66A8FCF8D19E88CBAE6CD831D01E6A', N'17dda247-70c2-4b54-8666-7bbd2afd2beb', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (31, 1, N'533C6C872DCC3E72F2401350CA2D68D26D66A8FCF8D19E88CBAE6CD831D01E6A', CAST(N'2026-11-20T21:03:58.847' AS DateTime), CAST(N'2026-10-21T21:03:58.847' AS DateTime), CAST(N'2026-10-21T21:04:52.737' AS DateTime), N'2553D71B12CAE555C632570E07B7D7D28E379A10654DD4D978BA2D3BE2B73F5D', N'17dda247-70c2-4b54-8666-7bbd2afd2beb', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (32, 1, N'2553D71B12CAE555C632570E07B7D7D28E379A10654DD4D978BA2D3BE2B73F5D', CAST(N'2026-11-20T21:04:52.740' AS DateTime), CAST(N'2026-10-21T21:04:52.740' AS DateTime), CAST(N'2026-10-21T21:55:38.843' AS DateTime), N'AAC7E542D8F7E9C246BFAF25976B9155D728C844B76A3813D0D1C79392FEC960', N'17dda247-70c2-4b54-8666-7bbd2afd2beb', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (33, 1, N'AAC7E542D8F7E9C246BFAF25976B9155D728C844B76A3813D0D1C79392FEC960', CAST(N'2026-11-20T21:55:38.760' AS DateTime), CAST(N'2026-10-21T21:55:38.760' AS DateTime), NULL, NULL, N'17dda247-70c2-4b54-8666-7bbd2afd2beb', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (34, 1, N'812A1DBDBB9D69785C770112B266BD133E4D8C3DA78092BB5C9BD6B27B1632E6', CAST(N'2026-11-20T21:55:47.067' AS DateTime), CAST(N'2026-10-21T21:55:47.067' AS DateTime), CAST(N'2026-10-21T22:12:27.413' AS DateTime), N'69BE6B2F05B5B332F687F11A16B92074F82BDDFD5E0640D858FE7F97CDEB8BD0', N'8fb6ada1-3d40-45f8-8682-67c0646bd40d', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (35, 1, N'69BE6B2F05B5B332F687F11A16B92074F82BDDFD5E0640D858FE7F97CDEB8BD0', CAST(N'2026-11-20T22:12:27.210' AS DateTime), CAST(N'2026-10-21T22:12:27.210' AS DateTime), CAST(N'2026-10-21T22:48:09.013' AS DateTime), N'15772FF654F2B7BFA4D958B7ABED5D06ABC5D584F1C997BA1E56B3687EF0C907', N'8fb6ada1-3d40-45f8-8682-67c0646bd40d', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (36, 1, N'15772FF654F2B7BFA4D958B7ABED5D06ABC5D584F1C997BA1E56B3687EF0C907', CAST(N'2026-11-20T22:48:08.963' AS DateTime), CAST(N'2026-10-21T22:48:08.963' AS DateTime), NULL, NULL, N'8fb6ada1-3d40-45f8-8682-67c0646bd40d', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (37, 1, N'EED7B3CD7970B7E5191DA5BCF179703CDC13A5796AF64634F86C3932D70E4424', CAST(N'2026-11-20T23:15:57.357' AS DateTime), CAST(N'2026-10-21T23:15:57.357' AS DateTime), CAST(N'2026-10-21T23:17:26.263' AS DateTime), N'A0FC4A7C05DCB46E87D217DAF86F7602F05891F84DD90B0BD4877E17169FADDE', N'3c2acfa2-3354-4538-a692-256d9157bcdd', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (38, 1, N'A0FC4A7C05DCB46E87D217DAF86F7602F05891F84DD90B0BD4877E17169FADDE', CAST(N'2026-11-20T23:17:26.237' AS DateTime), CAST(N'2026-10-21T23:17:26.237' AS DateTime), NULL, NULL, N'3c2acfa2-3354-4538-a692-256d9157bcdd', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (39, 1, N'A6A4F6EB278C879BFFFD48A22E1F97A9582686B1DBD6D7277AE79534A9FE0D4A', CAST(N'2026-11-20T23:17:31.850' AS DateTime), CAST(N'2026-10-21T23:17:31.850' AS DateTime), CAST(N'2026-10-21T23:17:56.953' AS DateTime), N'47EB3DEA31AF68A18B00F9D430D3C118F39875D3B6897B726B0977DF7D3E31F4', N'51e72bd1-d4be-43f2-93a8-a497ba81329f', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (40, 1, N'47EB3DEA31AF68A18B00F9D430D3C118F39875D3B6897B726B0977DF7D3E31F4', CAST(N'2026-11-20T23:17:56.957' AS DateTime), CAST(N'2026-10-21T23:17:56.957' AS DateTime), CAST(N'2026-10-21T23:19:06.893' AS DateTime), N'FEAFD33E5C3607A4F08844B348AB5985E2822863F53EF5076DF0E2B7B5B44901', N'51e72bd1-d4be-43f2-93a8-a497ba81329f', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (41, 1, N'FEAFD33E5C3607A4F08844B348AB5985E2822863F53EF5076DF0E2B7B5B44901', CAST(N'2026-11-20T23:19:06.867' AS DateTime), CAST(N'2026-10-21T23:19:06.867' AS DateTime), CAST(N'2026-10-21T23:26:08.887' AS DateTime), N'F3572103D4904C49C498C1321DFB4461292567BB9E8BADE8972AF886EED9155E', N'51e72bd1-d4be-43f2-93a8-a497ba81329f', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (42, 1, N'F3572103D4904C49C498C1321DFB4461292567BB9E8BADE8972AF886EED9155E', CAST(N'2026-11-20T23:26:08.863' AS DateTime), CAST(N'2026-10-21T23:26:08.863' AS DateTime), CAST(N'2026-10-21T23:30:39.670' AS DateTime), N'C9D12A6227D3868C685AE11B9EC5AFCE7F097097995F82A2AF4EA523A59CAC1D', N'51e72bd1-d4be-43f2-93a8-a497ba81329f', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (43, 1, N'C9D12A6227D3868C685AE11B9EC5AFCE7F097097995F82A2AF4EA523A59CAC1D', CAST(N'2026-11-20T23:30:39.587' AS DateTime), CAST(N'2026-10-21T23:30:39.587' AS DateTime), CAST(N'2026-10-21T23:37:06.383' AS DateTime), N'713D97E2F4344B56396703F9EDDFC0D6814847D263DC355543BDBEA9C1C874B6', N'51e72bd1-d4be-43f2-93a8-a497ba81329f', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (44, 1, N'713D97E2F4344B56396703F9EDDFC0D6814847D263DC355543BDBEA9C1C874B6', CAST(N'2026-11-20T23:37:06.367' AS DateTime), CAST(N'2026-10-21T23:37:06.367' AS DateTime), NULL, NULL, N'51e72bd1-d4be-43f2-93a8-a497ba81329f', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (45, 1, N'B181BC58AD1618394AAB24AD401D30002087F1845B3A333FD4F6B8BB3C932C0B', CAST(N'2026-11-24T09:25:05.297' AS DateTime), CAST(N'2026-10-25T09:25:05.297' AS DateTime), CAST(N'2026-10-25T12:26:01.040' AS DateTime), N'69F3CA662AE463855E4CD69F0E29D03FB81680F35C251CC8E31378EB5738D927', N'33208b38-7501-4602-8a8a-8135e169b4d9', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (46, 1, N'69F3CA662AE463855E4CD69F0E29D03FB81680F35C251CC8E31378EB5738D927', CAST(N'2026-11-24T12:26:00.983' AS DateTime), CAST(N'2026-10-25T12:26:00.983' AS DateTime), CAST(N'2026-10-25T12:26:06.847' AS DateTime), N'F880DC631FD377B5ED1599504D02081A235A9F60B45F9E6AE313354CFBC8A45C', N'33208b38-7501-4602-8a8a-8135e169b4d9', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
 INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (47, 1, N'F880DC631FD377B5ED1599504D02081A235A9F60B45F9E6AE313354CFBC8A45C', CAST(N'2026-11-24T12:26:06.847' AS DateTime), CAST(N'2026-10-25T12:26:06.847' AS DateTime), NULL, NULL, N'33208b38-7501-4602-8a8a-8135e169b4d9', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (48, 1, N'5331744AA1682BFF91EE3C2EE7F5332FD5DB3E85E7B735E444F49471A21676F7', CAST(N'2026-11-24T12:26:13.347' AS DateTime), CAST(N'2026-10-25T12:26:13.347' AS DateTime), CAST(N'2026-10-25T14:08:37.847' AS DateTime), N'D8D74A9ACF8E15D17FFA1C6E7ABE88001811D546C17C298DF7EAF7DA0984EF30', N'8fb0b455-6b20-43a5-805c-92b1e321512e', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
 GO
 INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (49, 1, N'D8D74A9ACF8E15D17FFA1C6E7ABE88001811D546C17C298DF7EAF7DA0984EF30', CAST(N'2026-11-24T14:08:37.820' AS DateTime), CAST(N'2026-10-25T14:08:37.820' AS DateTime), NULL, NULL, N'8fb0b455-6b20-43a5-805c-92b1e321512e', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
 GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (50, 1, N'4F7299411D5F7278682C5A901DC4798C72681C6075828FEB3BC388186901F678', CAST(N'2026-11-24T14:09:41.600' AS DateTime), CAST(N'2026-10-25T14:09:41.600' AS DateTime), CAST(N'2026-10-25T14:19:56.397' AS DateTime), N'427310F7B083BAB7F4E019D8F67461D58482E9F4285D8EDBF02FA59EECFF5068', N'9a0560cc-4d45-46df-97fd-4d146582b239', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (51, 1, N'427310F7B083BAB7F4E019D8F67461D58482E9F4285D8EDBF02FA59EECFF5068', CAST(N'2026-11-24T14:19:56.380' AS DateTime), CAST(N'2026-10-25T14:19:56.380' AS DateTime), CAST(N'2026-10-25T15:06:36.177' AS DateTime), N'14159A39C5B99746234031186A38E5201A3DF33722950C2809CCA531A1A7E249', N'9a0560cc-4d45-46df-97fd-4d146582b239', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (52, 1, N'14159A39C5B99746234031186A38E5201A3DF33722950C2809CCA531A1A7E249', CAST(N'2026-11-24T15:06:36.133' AS DateTime), CAST(N'2026-10-25T15:06:36.133' AS DateTime), CAST(N'2026-10-25T16:29:28.043' AS DateTime), N'0A24DC76DF0E9FADA1087C935129E59E359DC7C1F5F4773776E31C6EEB45658C', N'9a0560cc-4d45-46df-97fd-4d146582b239', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (53, 1, N'0A24DC76DF0E9FADA1087C935129E59E359DC7C1F5F4773776E31C6EEB45658C', CAST(N'2026-11-24T16:29:28.023' AS DateTime), CAST(N'2026-10-25T16:29:28.023' AS DateTime), CAST(N'2026-10-25T17:24:07.783' AS DateTime), N'D7A7425B5EDE60A45522633CD3E6B4D9DA7F035246E558CA6B35B5AE3B98F30A', N'9a0560cc-4d45-46df-97fd-4d146582b239', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (54, 1, N'D7A7425B5EDE60A45522633CD3E6B4D9DA7F035246E558CA6B35B5AE3B98F30A', CAST(N'2026-11-24T17:24:07.757' AS DateTime), CAST(N'2026-10-25T17:24:07.757' AS DateTime), CAST(N'2026-10-25T17:24:13.867' AS DateTime), N'1687E361EA6BE7E98A16DCD862F6431B71CD8DFB539F402A909A00ACD08C7D14', N'9a0560cc-4d45-46df-97fd-4d146582b239', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
 INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (55, 1, N'1687E361EA6BE7E98A16DCD862F6431B71CD8DFB539F402A909A00ACD08C7D14', CAST(N'2026-11-24T17:24:13.870' AS DateTime), CAST(N'2026-10-25T17:24:13.870' AS DateTime), NULL, NULL, N'9a0560cc-4d45-46df-97fd-4d146582b239', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (56, 1, N'832C6B0443B02A7926498DD1811E41192F389A0AAFE83C98A8F0E6C796862956', CAST(N'2026-11-24T17:24:19.917' AS DateTime), CAST(N'2026-10-25T17:24:19.917' AS DateTime), CAST(N'2026-10-25T17:47:06.720' AS DateTime), N'F6BE716FD309DA4FEA8D2E467AF595A411F72FE35367D9003E5593576140C5BB', N'ff95d53a-bcfb-479f-99ca-1ab1c6e3bc7e', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (57, 1, N'F6BE716FD309DA4FEA8D2E467AF595A411F72FE35367D9003E5593576140C5BB', CAST(N'2026-11-24T17:47:06.560' AS DateTime), CAST(N'2026-10-25T17:47:06.560' AS DateTime), CAST(N'2026-10-25T17:56:35.550' AS DateTime), N'C597E946AEA5501E61E685CFF3A7D6F2A3B92295C933692738A5D207F8C91329', N'ff95d53a-bcfb-479f-99ca-1ab1c6e3bc7e', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (58, 1, N'C597E946AEA5501E61E685CFF3A7D6F2A3B92295C933692738A5D207F8C91329', CAST(N'2026-11-24T17:56:35.210' AS DateTime), CAST(N'2026-10-25T17:56:35.210' AS DateTime), CAST(N'2026-10-26T08:56:46.530' AS DateTime), N'B3A048AC44DAF08967C477BC9C7FBB718C451C6FBDB765F640F0B838695DE282', N'ff95d53a-bcfb-479f-99ca-1ab1c6e3bc7e', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
 GO
 INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (59, 1, N'B3A048AC44DAF08967C477BC9C7FBB718C451C6FBDB765F640F0B838695DE282', CAST(N'2026-11-25T08:56:46.507' AS DateTime), CAST(N'2026-10-26T08:56:46.507' AS DateTime), NULL, NULL, N'ff95d53a-bcfb-479f-99ca-1ab1c6e3bc7e', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
 GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (60, 1, N'118D671675947A92693444B800EA60A1AA663A78B9D28238CE147A6268FCCDA1', CAST(N'2026-11-25T08:57:43.107' AS DateTime), CAST(N'2026-10-26T08:57:43.107' AS DateTime), CAST(N'2026-10-26T08:59:02.953' AS DateTime), N'AE96649FBC1D24955B255CD20D2A586478A849B360CD31ADBDA4B36D270B6EDE', N'6761758c-2609-42dc-8a37-620aced4f076', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (61, 1, N'AE96649FBC1D24955B255CD20D2A586478A849B360CD31ADBDA4B36D270B6EDE', CAST(N'2026-11-25T08:59:02.907' AS DateTime), CAST(N'2026-10-26T08:59:02.907' AS DateTime), CAST(N'2026-10-26T09:30:30.410' AS DateTime), N'56C7DAEFD0D668FD666ABA3F649C547BCA17ED9D5D13B46BA9D7E4AB682B89D5', N'6761758c-2609-42dc-8a37-620aced4f076', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (62, 1, N'56C7DAEFD0D668FD666ABA3F649C547BCA17ED9D5D13B46BA9D7E4AB682B89D5', CAST(N'2026-11-25T09:30:30.387' AS DateTime), CAST(N'2026-10-26T09:30:30.387' AS DateTime), CAST(N'2026-10-26T09:44:16.457' AS DateTime), N'77626BD27F389591C863149B3DF4087EDAF25816F1DDE33B4216DE8D92085B5F', N'6761758c-2609-42dc-8a37-620aced4f076', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (63, 1, N'77626BD27F389591C863149B3DF4087EDAF25816F1DDE33B4216DE8D92085B5F', CAST(N'2026-11-25T09:44:16.430' AS DateTime), CAST(N'2026-10-26T09:44:16.430' AS DateTime), CAST(N'2026-10-26T09:44:20.860' AS DateTime), N'FFD867DBD3B8D1ACE6156C203D699BB39B3C7C5C61163639386607FDFD622F7D', N'6761758c-2609-42dc-8a37-620aced4f076', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (64, 1, N'FFD867DBD3B8D1ACE6156C203D699BB39B3C7C5C61163639386607FDFD622F7D', CAST(N'2026-11-25T09:44:20.860' AS DateTime), CAST(N'2026-10-26T09:44:20.860' AS DateTime), CAST(N'2026-10-26T09:44:20.937' AS DateTime), N'4AF557F057F9A30A3706797CD54049E11AF8F22962A3B0B346F011DE1FC4EE15', N'6761758c-2609-42dc-8a37-620aced4f076', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (65, 1, N'4AF557F057F9A30A3706797CD54049E11AF8F22962A3B0B346F011DE1FC4EE15', CAST(N'2026-11-25T09:44:20.937' AS DateTime), CAST(N'2026-10-26T09:44:20.937' AS DateTime), CAST(N'2026-10-26T09:51:27.647' AS DateTime), N'D0813D2C08726C30BD3286B4C08138C5FACC3E4C089EBB0C3323575598646DBC', N'6761758c-2609-42dc-8a37-620aced4f076', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
-INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (66, 1, N'D0813D2C08726C30BD3286B4C08138C5FACC3E4C089EBB0C3323575598646DBC', CAST(N'2026-11-25T09:51:27.627' AS DateTime), CAST(N'2026-10-26T09:51:27.627' AS DateTime), CAST(N'2026-10-26T09:56:19.767' AS DateTime), N'4933264F73097105A300DF8EC40DF38D4F7AC430BFC72D9CE733B81D53D6DD7C', N'6761758c-2609-42dc-8a37-620aced4f076', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
-GO
 INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (67, 1, N'4933264F73097105A300DF8EC40DF38D4F7AC430BFC72D9CE733B81D53D6DD7C', CAST(N'2026-11-25T09:56:19.737' AS DateTime), CAST(N'2026-10-26T09:56:19.737' AS DateTime), NULL, NULL, N'6761758c-2609-42dc-8a37-620aced4f076', NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91')
+GO
+INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (68, 1, N'7475594FC487505796348238A4B45426A95A1F0C218CBF4D6CB4619AD5595F45', CAST(N'2026-12-25T14:54:44.667' AS DateTime), CAST(N'2026-11-25T14:54:44.667' AS DateTime), NULL, NULL, N'fac0d72b-58de-4a53-87b2-65eb26f8f309', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0', N'127.0.0.1')
+GO
+INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (69, 1, N'0BA38A6CDD062A3F16B11170FE4D49ADB573A432DD47311E355501CFB239A9E9', CAST(N'2026-12-25T15:10:59.270' AS DateTime), CAST(N'2026-11-25T15:10:59.270' AS DateTime), NULL, NULL, N'5217e3df-701e-4246-9cc1-a0d9d72f682b', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0', N'127.0.0.1')
+GO
+INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (70, 1, N'BB6FA64931FC4CDBEC49A1443B577B39B62F8BA5291A0B9209F161D8CA438AA2', CAST(N'2026-12-25T15:15:26.807' AS DateTime), CAST(N'2026-11-25T15:15:26.807' AS DateTime), NULL, NULL, N'c42f933f-7387-4e6d-9d13-c66fb420634a', N'Mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0', N'127.0.0.1')
+GO
+INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (71, 1, N'4DC6301240E3A97AF703DEF6077020D5502704C0A5858F695CEB056775B22827', CAST(N'2026-12-30T10:47:09.127' AS DateTime), CAST(N'2026-11-30T10:47:09.127' AS DateTime), NULL, NULL, N'e5499ed7-c9a8-46a6-8a2e-0282b28a4a41', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1')
+GO
+INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (72, 1, N'F07367C58FDF2E76B7C5985FF248B375DF0AB32ABB85CA1429BCF24AD4C14787', CAST(N'2026-12-30T11:41:19.803' AS DateTime), CAST(N'2026-11-30T11:41:19.803' AS DateTime), NULL, NULL, N'88ca2bc4-a591-4795-965f-11570d9b4c3f', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'::1')
+GO
+INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (73, 1, N'46EF4B3F4DFCA2BCC1580DC288312140AA55CE2BA7159577310950C68DF9C570', CAST(N'2026-12-30T12:16:29.260' AS DateTime), CAST(N'2026-11-30T12:16:29.260' AS DateTime), NULL, NULL, N'8e575328-7297-4b83-82dd-e0ba97f29986', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1')
+GO
+INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (74, 1, N'E0D06875C5291FF31B9582F7CE8BFCD0D61E3056487ED8FE25BF2F46042F01B4', CAST(N'2026-12-30T12:19:29.500' AS DateTime), CAST(N'2026-11-30T12:19:29.500' AS DateTime), NULL, NULL, N'b4fab606-5a7c-4558-b27d-fa042b839323', N'Mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1')
+GO
+INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (75, 1, N'8ACB7A10C31BF6B821FEC390A516DC5F361CF075709342FCAC475DA99E38864C', CAST(N'2026-12-30T15:08:09.237' AS DateTime), CAST(N'2026-11-30T15:08:09.237' AS DateTime), NULL, NULL, N'3a49a6d7-5db4-4792-81b1-29308da12d5d', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1')
+GO
+INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (76, 1, N'9BE37C57EC632E39C749186C725306D6DA2AC6F15C3A428BEB8A70ACAF776F61', CAST(N'2026-12-30T15:24:48.287' AS DateTime), CAST(N'2026-11-30T15:24:48.287' AS DateTime), NULL, NULL, N'2fcf1695-48ae-4600-8c9a-83dedda6461e', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1')
+GO
+INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (77, 1, N'D099A92F26878F06A41678751034FF3B83BD68CD1451A917AC5CCBC154F84A48', CAST(N'2026-12-30T15:56:19.753' AS DateTime), CAST(N'2026-11-30T15:56:19.753' AS DateTime), NULL, NULL, N'a1f09669-c8e2-4414-873a-2eb466d5da8d', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1')
+GO
+INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (78, 1, N'D12ABD23449905AC4567099DE024EA62CAEA9DD155F99B13CEEF2646F26583DF', CAST(N'2026-12-31T10:06:20.110' AS DateTime), CAST(N'2026-12-01T10:06:20.110' AS DateTime), NULL, NULL, N'fdfe7fd1-230c-41a1-b53c-6e585a206975', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1')
+GO
+INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (79, 1, N'05B1B614AEAF671CBF5B87AA653E9AEEF146F488929DAD558A3EBC9F887716BC', CAST(N'2026-12-31T10:35:32.707' AS DateTime), CAST(N'2026-12-01T10:35:32.707' AS DateTime), NULL, NULL, N'4d402ecc-ebe8-417b-842d-7c127443e480', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1')
+GO
+INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (80, 1, N'B3349F9B11A7A1EFADE4B99830C9676BD45AE551304051C7596B28D31B255FA4', CAST(N'2026-12-31T11:21:34.480' AS DateTime), CAST(N'2026-12-01T11:21:34.480' AS DateTime), NULL, NULL, N'439d87f1-6890-409a-b112-e4bb6fe4e335', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1')
+GO
+INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (81, 1, N'D53E1C3EC3DF30A0AA56CA86DC5E421D76A21C9FAA606937F2E2DCD8C703505E', CAST(N'2026-12-31T11:25:55.103' AS DateTime), CAST(N'2026-12-01T11:25:55.103' AS DateTime), NULL, NULL, N'df0f62e7-3964-465f-bae6-82133df6b1de', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1')
+GO
+INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (82, 1, N'1B9ECCBA2229A4E5039E9FB560A96EB2F80861CC1B331006EBD936512C93360A', CAST(N'2026-12-31T11:40:16.813' AS DateTime), CAST(N'2026-12-01T11:40:16.813' AS DateTime), NULL, NULL, N'8d0f1446-285b-4177-976b-985bb2e771be', N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1')
+GO
+INSERT [dbo].[App_RefreshTokens] ([Id], [UserId], [TokenHash], [ExpiresAt], [CreatedAt], [RevokedAt], [ReplacedByTokenHash], [SessionId], [DeviceName], [UserAgent], [CreatedIp]) VALUES (83, 1, N'C1A8DE228914C8F20EF4C9BC7E2F974194DFB295F1C2768F642EE8125905B1C8', CAST(N'2026-12-31T12:12:03.973' AS DateTime), CAST(N'2026-12-01T12:12:03.973' AS DateTime), NULL, NULL, N'f946b1c5-7a58-4ec6-9e92-6cd1460b43ec', N'Mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1')
 GO
 SET IDENTITY_INSERT [dbo].[App_RefreshTokens] OFF
 GO
@@ -4061,7 +4104,7 @@ SET IDENTITY_INSERT [dbo].[App_UserRoles] OFF
 GO
 SET IDENTITY_INSERT [dbo].[App_Users] ON 
 GO
-INSERT [dbo].[App_Users] ([UserId], [Username], [PasswordHash], [Email], [Mobile], [FirstName], [LastName], [NationalId], [Gender], [BirthDate], [AvatarUrl], [PhoneVerified], [LastLoginAt], [IsActive], [IsDeleted], [CreatedAt], [UserCreater], [UpdatedAt], [UserUpdater], [OrgId]) VALUES (1, N'admin', N'1234', N'admin@boosatan.ir', N'09120000001', N'مدیر', N'سیستم', N'0012345678', 1, CAST(N'1985-01-15T00:00:00.000' AS DateTime), NULL, 1, CAST(N'2026-10-26T12:27:43.083' AS DateTime), 1, NULL, CAST(N'2026-09-01T17:22:05.450' AS DateTime), NULL, NULL, NULL, 1)
+INSERT [dbo].[App_Users] ([UserId], [Username], [PasswordHash], [Email], [Mobile], [FirstName], [LastName], [NationalId], [Gender], [BirthDate], [AvatarUrl], [PhoneVerified], [LastLoginAt], [IsActive], [IsDeleted], [CreatedAt], [UserCreater], [UpdatedAt], [UserUpdater], [OrgId]) VALUES (1, N'admin', N'1234', N'admin@boosatan.ir', N'09120000001', N'مدیر', N'سیستم', N'0012345678', 1, CAST(N'1985-01-15T00:00:00.000' AS DateTime), NULL, 1, CAST(N'2026-12-01T15:42:03.250' AS DateTime), 1, NULL, CAST(N'2026-09-01T17:22:05.450' AS DateTime), NULL, NULL, NULL, 1)
 GO
 INSERT [dbo].[App_Users] ([UserId], [Username], [PasswordHash], [Email], [Mobile], [FirstName], [LastName], [NationalId], [Gender], [BirthDate], [AvatarUrl], [PhoneVerified], [LastLoginAt], [IsActive], [IsDeleted], [CreatedAt], [UserCreater], [UpdatedAt], [UserUpdater], [OrgId]) VALUES (2, N'club.manager', N'1234', N'club.manager@boosatan.ir', N'09120000002', N'رضا', N'احمدی', N'0012345679', 1, CAST(N'1988-03-20T00:00:00.000' AS DateTime), NULL, 1, NULL, 1, NULL, CAST(N'2026-09-01T17:22:05.453' AS DateTime), NULL, NULL, NULL, NULL)
 GO
@@ -4085,7 +4128,11 @@ INSERT [dbo].[App_Users] ([UserId], [Username], [PasswordHash], [Email], [Mobile
 GO
 SET IDENTITY_INSERT [dbo].[App_Users] OFF
 GO
+INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'e5499ed7-c9a8-46a6-8a2e-0282b28a4a41', 1, NULL, N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1', CAST(N'2026-11-30T10:47:08.7277578' AS DateTime2), CAST(N'2026-11-30T10:47:08.7277578' AS DateTime2), NULL)
+GO
 INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'c10bf65b-1c29-4a45-bc08-0809810def19', 1, NULL, N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'127.0.0.1', CAST(N'2026-10-21T16:20:59.1095866' AS DateTime2), CAST(N'2026-10-21T16:20:59.1095866' AS DateTime2), NULL)
+GO
+INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'88ca2bc4-a591-4795-965f-11570d9b4c3f', 1, NULL, N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'::1', CAST(N'2026-11-30T11:41:19.7958530' AS DateTime2), CAST(N'2026-11-30T11:41:19.7958530' AS DateTime2), NULL)
 GO
 INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'd93c5191-db78-4303-b2f9-17b8e1b24da7', 1, NULL, N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:157.0) Gecko/20100101 Firefox/157.0', N'127.0.0.1', CAST(N'2026-10-13T11:56:13.0404173' AS DateTime2), CAST(N'2026-10-13T11:56:13.0404173' AS DateTime2), NULL)
 GO
@@ -4095,9 +4142,13 @@ INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceN
 GO
 INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'3c2acfa2-3354-4538-a692-256d9157bcdd', 1, 1, NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91', CAST(N'2026-10-21T23:15:57.3451704' AS DateTime2), CAST(N'2026-10-21T23:17:26.2748703' AS DateTime2), NULL)
 GO
+INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'3a49a6d7-5db4-4792-81b1-29308da12d5d', 1, NULL, N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1', CAST(N'2026-11-30T15:08:08.8148658' AS DateTime2), CAST(N'2026-11-30T15:08:08.8148658' AS DateTime2), NULL)
+GO
 INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'cb09756b-ee29-404d-a55a-29e62f75de5e', 1, NULL, N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'127.0.0.1', CAST(N'2026-10-21T16:13:11.4368635' AS DateTime2), CAST(N'2026-10-21T16:13:11.4368635' AS DateTime2), NULL)
 GO
 INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'c33fdc46-474a-4f61-952e-2e3fc79764d7', 1, NULL, N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'127.0.0.1', CAST(N'2026-10-21T18:36:10.7117124' AS DateTime2), CAST(N'2026-10-21T18:36:10.7117124' AS DateTime2), NULL)
+GO
+INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'a1f09669-c8e2-4414-873a-2eb466d5da8d', 1, NULL, N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1', CAST(N'2026-11-30T15:56:19.7511735' AS DateTime2), CAST(N'2026-11-30T15:56:19.7511735' AS DateTime2), NULL)
 GO
 INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'05a4114f-23f8-4823-9368-39f470cedf5f', 1, NULL, N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'127.0.0.1', CAST(N'2026-10-21T18:29:25.9215271' AS DateTime2), CAST(N'2026-10-21T18:29:25.9215271' AS DateTime2), NULL)
 GO
@@ -4109,23 +4160,47 @@ INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceN
 GO
 INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'6761758c-2609-42dc-8a37-620aced4f076', 1, 1, NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91', CAST(N'2026-10-26T08:57:43.1018777' AS DateTime2), CAST(N'2026-10-26T09:56:19.7863961' AS DateTime2), NULL)
 GO
+INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'fac0d72b-58de-4a53-87b2-65eb26f8f309', 1, NULL, N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0', N'127.0.0.1', CAST(N'2026-11-25T14:54:44.4328320' AS DateTime2), CAST(N'2026-11-25T14:54:44.4328320' AS DateTime2), NULL)
+GO
 INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'8fb6ada1-3d40-45f8-8682-67c0646bd40d', 1, 1, NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91', CAST(N'2026-10-21T21:55:47.0605608' AS DateTime2), CAST(N'2026-10-21T22:48:09.0379178' AS DateTime2), NULL)
+GO
+INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'f946b1c5-7a58-4ec6-9e92-6cd1460b43ec', 1, NULL, N'Mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1', CAST(N'2026-12-01T12:12:03.6025946' AS DateTime2), CAST(N'2026-12-01T12:12:03.6025946' AS DateTime2), NULL)
 GO
 INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'bd47e6ef-f57f-4a21-a41d-6d09911554bb', 1, NULL, NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'127.0.0.1', CAST(N'2026-10-21T16:41:53.9289790' AS DateTime2), CAST(N'2026-10-21T16:41:53.9289790' AS DateTime2), NULL)
 GO
+INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'fdfe7fd1-230c-41a1-b53c-6e585a206975', 1, NULL, N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1', CAST(N'2026-12-01T10:06:19.6347941' AS DateTime2), CAST(N'2026-12-01T10:06:19.6347941' AS DateTime2), NULL)
+GO
 INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'17dda247-70c2-4b54-8666-7bbd2afd2beb', 1, 1, NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91', CAST(N'2026-10-21T21:03:39.8821864' AS DateTime2), CAST(N'2026-10-21T21:55:38.9011504' AS DateTime2), NULL)
 GO
+INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'4d402ecc-ebe8-417b-842d-7c127443e480', 1, NULL, N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1', CAST(N'2026-12-01T10:35:32.3768618' AS DateTime2), CAST(N'2026-12-01T10:35:32.3768618' AS DateTime2), NULL)
+GO
 INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'33208b38-7501-4602-8a8a-8135e169b4d9', 1, 1, NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91', CAST(N'2026-10-25T09:25:05.0282126' AS DateTime2), CAST(N'2026-10-25T12:26:06.8491634' AS DateTime2), NULL)
+GO
+INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'df0f62e7-3964-465f-bae6-82133df6b1de', 1, NULL, N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1', CAST(N'2026-12-01T11:25:54.6842304' AS DateTime2), CAST(N'2026-12-01T11:25:54.6842304' AS DateTime2), NULL)
+GO
+INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'2fcf1695-48ae-4600-8c9a-83dedda6461e', 1, NULL, N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1', CAST(N'2026-11-30T15:24:47.9053702' AS DateTime2), CAST(N'2026-11-30T15:24:47.9053702' AS DateTime2), NULL)
 GO
 INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'cb9ff217-5f2c-4614-8379-898bf4f4960a', 1, NULL, N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'127.0.0.1', CAST(N'2026-10-21T16:31:19.0447940' AS DateTime2), CAST(N'2026-10-21T16:31:19.0447940' AS DateTime2), NULL)
 GO
 INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'8fb0b455-6b20-43a5-805c-92b1e321512e', 1, 1, NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91', CAST(N'2026-10-25T12:26:13.3426937' AS DateTime2), CAST(N'2026-10-25T14:08:37.8877793' AS DateTime2), NULL)
 GO
+INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'8d0f1446-285b-4177-976b-985bb2e771be', 1, NULL, N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1', CAST(N'2026-12-01T11:40:16.4693662' AS DateTime2), CAST(N'2026-12-01T11:40:16.4693662' AS DateTime2), NULL)
+GO
 INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'30341805-dd8a-4d34-a948-99632e95dfb0', 1, 1, NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91', CAST(N'2026-10-21T17:08:12.6241710' AS DateTime2), CAST(N'2026-10-21T21:03:31.5840540' AS DateTime2), NULL)
+GO
+INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'5217e3df-701e-4246-9cc1-a0d9d72f682b', 1, NULL, N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0', N'127.0.0.1', CAST(N'2026-11-25T15:10:58.7097986' AS DateTime2), CAST(N'2026-11-25T15:10:58.7097986' AS DateTime2), NULL)
 GO
 INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'51e72bd1-d4be-43f2-93a8-a497ba81329f', 1, 1, NULL, N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'10.208.8.91', CAST(N'2026-10-21T23:17:31.8455829' AS DateTime2), CAST(N'2026-10-21T23:37:06.3949768' AS DateTime2), NULL)
 GO
+INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'c42f933f-7387-4e6d-9d13-c66fb420634a', 1, NULL, N'Mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0', N'127.0.0.1', CAST(N'2026-11-25T15:15:26.3620259' AS DateTime2), CAST(N'2026-11-25T15:15:26.3620259' AS DateTime2), NULL)
+GO
 INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'a93a2d0a-8627-473a-916a-d0171c4ec751', 1, NULL, N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'127.0.0.1', CAST(N'2026-10-15T14:32:32.4607320' AS DateTime2), CAST(N'2026-10-15T14:32:32.4607320' AS DateTime2), NULL)
+GO
+INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'8e575328-7297-4b83-82dd-e0ba97f29986', 1, NULL, N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1', CAST(N'2026-11-30T12:16:28.7985211' AS DateTime2), CAST(N'2026-11-30T12:16:28.7985211' AS DateTime2), NULL)
+GO
+INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'439d87f1-6890-409a-b112-e4bb6fe4e335', 1, NULL, N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1', CAST(N'2026-12-01T11:21:34.0940428' AS DateTime2), CAST(N'2026-12-01T11:21:34.0940428' AS DateTime2), NULL)
+GO
+INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'b4fab606-5a7c-4558-b27d-fa042b839323', 1, NULL, N'Mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0', N'127.0.0.1', CAST(N'2026-11-30T12:19:28.9290055' AS DateTime2), CAST(N'2026-11-30T12:19:28.9290055' AS DateTime2), NULL)
 GO
 INSERT [dbo].[App_UserSessions] ([SessionId], [UserId], [ActiveRoleId], [DeviceName], [UserAgent], [CreatedIp], [CreatedAt], [LastSeenAt], [RevokedAt]) VALUES (N'a8714c69-d531-419b-95fd-fbd9ff62864f', 1, NULL, N'mobile', N'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0', N'127.0.0.1', CAST(N'2026-10-21T16:10:54.9463833' AS DateTime2), CAST(N'2026-10-21T16:10:54.9463833' AS DateTime2), NULL)
 GO
@@ -4160,6 +4235,12 @@ GO
 INSERT [dbo].[Base_Lookup] ([LookupId], [LookupTitle]) VALUES (14, N'نوع نام‌گذاری واحد')
 GO
 INSERT [dbo].[Base_Lookup] ([LookupId], [LookupTitle]) VALUES (15, N'نوع نام‌گذاری طبقه')
+GO
+INSERT [dbo].[Base_Lookup] ([LookupId], [LookupTitle]) VALUES (16, N'نوع آسانسور')
+GO
+INSERT [dbo].[Base_Lookup] ([LookupId], [LookupTitle]) VALUES (17, N'الگوی شماره واحد')
+GO
+INSERT [dbo].[Base_Lookup] ([LookupId], [LookupTitle]) VALUES (18, N'نوع طبقه')
 GO
 INSERT [dbo].[Base_LookupValues] ([LookupValueId], [LookupId], [LookupValueTitleFr], [LookupValueTitleEn], [SortId]) VALUES (1001, 10, N'ساختمان', N'Standalone Building', NULL)
 GO
@@ -4223,6 +4304,42 @@ INSERT [dbo].[Base_LookupValues] ([LookupValueId], [LookupId], [LookupValueTitle
 GO
 INSERT [dbo].[Base_LookupValues] ([LookupValueId], [LookupId], [LookupValueTitleFr], [LookupValueTitleEn], [SortId]) VALUES (1503, 15, N'با حروف فارسی', NULL, NULL)
 GO
+INSERT [dbo].[Base_LookupValues] ([LookupValueId], [LookupId], [LookupValueTitleFr], [LookupValueTitleEn], [SortId]) VALUES (1601, 16, N'نفر بر', NULL, NULL)
+GO
+INSERT [dbo].[Base_LookupValues] ([LookupValueId], [LookupId], [LookupValueTitleFr], [LookupValueTitleEn], [SortId]) VALUES (1602, 16, N'باری', NULL, NULL)
+GO
+INSERT [dbo].[Base_LookupValues] ([LookupValueId], [LookupId], [LookupValueTitleFr], [LookupValueTitleEn], [SortId]) VALUES (1701, 17, N'عدد', NULL, NULL)
+GO
+INSERT [dbo].[Base_LookupValues] ([LookupValueId], [LookupId], [LookupValueTitleFr], [LookupValueTitleEn], [SortId]) VALUES (1702, 17, N'حرف انگلیسی', NULL, NULL)
+GO
+INSERT [dbo].[Base_LookupValues] ([LookupValueId], [LookupId], [LookupValueTitleFr], [LookupValueTitleEn], [SortId]) VALUES (1703, 17, N'حرف فارسی', NULL, NULL)
+GO
+INSERT [dbo].[Base_LookupValues] ([LookupValueId], [LookupId], [LookupValueTitleFr], [LookupValueTitleEn], [SortId]) VALUES (1704, 17, N'موقعیت جغرافیایی (شمال، جنوب، غرب و...)', NULL, NULL)
+GO
+INSERT [dbo].[Base_LookupValues] ([LookupValueId], [LookupId], [LookupValueTitleFr], [LookupValueTitleEn], [SortId]) VALUES (1801, 18, N'زیر زمین', N'aboveGround', NULL)
+GO
+INSERT [dbo].[Base_LookupValues] ([LookupValueId], [LookupId], [LookupValueTitleFr], [LookupValueTitleEn], [SortId]) VALUES (1802, 18, N'همکف', N'Ground', NULL)
+GO
+INSERT [dbo].[Base_LookupValues] ([LookupValueId], [LookupId], [LookupValueTitleFr], [LookupValueTitleEn], [SortId]) VALUES (1803, 18, N'روی زمین', N'basement', NULL)
+GO
+SET IDENTITY_INSERT [dbo].[BuildingConfigurations] ON 
+GO
+INSERT [dbo].[BuildingConfigurations] ([BuildingConfigurationId], [BuildingId], [BasementFloorCount], [GroundFloorCount], [AboveGroundFloorCount], [StaircaseCount], [ElevatorCount], [DefaultUnitsPerFloor], [FloorNamingType], [FloorNumberStart], [UnitNamingType], [UnitNumberPattern], [UnitLetterStart], [UnitLetterEnd], [IsUnitNumberUnique], [ResetUnitNumberPerFloor], [AllowExceedFloorCapacity], [IsActive], [IsDeleted], [CreatedAt], [UserCreater], [UpdatedAt], [UserUpdater]) VALUES (1, 1, 2, 1, 5, 3, 6, 1, 1501, 1, 1401, 1701, N'A         ', N'J         ', 1, 1, 1, 1, 0, CAST(N'2026-11-30T14:17:52.200' AS DateTime), 1, CAST(N'2026-11-30T15:50:58.550' AS DateTime), 1)
+GO
+SET IDENTITY_INSERT [dbo].[BuildingConfigurations] OFF
+GO
+SET IDENTITY_INSERT [dbo].[BuildingElevators] ON 
+GO
+INSERT [dbo].[BuildingElevators] ([BuildingElevatorId], [BuildingId], [ElevatorCode], [ElevatorName], [ElevatorNameEn], [ElevatorType], [Capacity], [MaxWeight], [IsService], [IsEmergency], [Description], [DisplayOrder], [IsActive], [IsDeleted], [CreatedAt], [UserCreater], [UpdatedAt], [UserUpdater]) VALUES (3, 1, N'A', N'آسانسور 1', N'El1', 1601, 18, CAST(1400.00 AS Decimal(10, 2)), 1, 1, N'اسانسور راه پله اول', 1, 1, 0, CAST(N'2026-12-01T15:04:01.310' AS DateTime), 1, CAST(N'2026-12-01T15:12:37.767' AS DateTime), 1)
+GO
+SET IDENTITY_INSERT [dbo].[BuildingElevators] OFF
+GO
+SET IDENTITY_INSERT [dbo].[BuildingFloors] ON 
+GO
+INSERT [dbo].[BuildingFloors] ([BuildingFloorId], [BuildingId], [FloorType], [FloorNumber], [FloorCode], [FloorName], [FloorNameEn], [MaxUnits], [IsActive], [CreatedAt], [UserCreater], [UpdatedAt], [UserUpdater]) VALUES (8, 1, 1501, 1, N'F01', N'طبقه اول', N'First Floor', 8, 1, CAST(N'2026-11-30T19:30:28.490' AS DateTime), 1, NULL, NULL)
+GO
+SET IDENTITY_INSERT [dbo].[BuildingFloors] OFF
+GO
 SET IDENTITY_INSERT [dbo].[Buildings] ON 
 GO
 INSERT [dbo].[Buildings] ([BuildingId], [BuildingName], [BuildingAddress], [BuildingDescription], [IsActive], [IsDeleted], [CreatedAt], [UserCreater], [UpdatedAt], [UserUpdater], [OrgId]) VALUES (1, N'برج بوستان', N'تهران، منطقه ۱، خیابان نمونه، پلاک ۱۰۰', N'برج مسکونی بوستان با امکانات رفاهی و باشگاه ورزشی اختصاصی', 1, 0, CAST(N'2026-09-01T17:22:05.297' AS DateTime), NULL, CAST(N'2026-10-25T21:27:25.027' AS DateTime), 1, 1)
@@ -4232,6 +4349,12 @@ GO
 INSERT [dbo].[Buildings] ([BuildingId], [BuildingName], [BuildingAddress], [BuildingDescription], [IsActive], [IsDeleted], [CreatedAt], [UserCreater], [UpdatedAt], [UserUpdater], [OrgId]) VALUES (5, N'تبریز برج گلستان', N'تبریز ', N'', 1, 0, CAST(N'2026-10-25T21:27:25.027' AS DateTime), 1, NULL, NULL, 1)
 GO
 SET IDENTITY_INSERT [dbo].[Buildings] OFF
+GO
+SET IDENTITY_INSERT [dbo].[BuildingStaircases] ON 
+GO
+INSERT [dbo].[BuildingStaircases] ([BuildingStaircaseId], [BuildingId], [StaircaseCode], [StaircaseName], [StaircaseNameEn], [StaircaseType], [IsEmergency], [Description], [DisplayOrder], [IsActive], [IsDeleted], [CreatedAt], [UserCreater], [UpdatedAt], [UserUpdater]) VALUES (3, 1, N'ST-01', N'راه‌پله اصلی', N'Main Staircase', 1301, 0, N'توضیحات راه‌پله اول', 1, 1, 0, CAST(N'2026-12-01T15:44:28.277' AS DateTime), 1, CAST(N'2026-12-01T15:46:47.140' AS DateTime), 1)
+GO
+SET IDENTITY_INSERT [dbo].[BuildingStaircases] OFF
 GO
 SET IDENTITY_INSERT [dbo].[Organizations] ON 
 GO
@@ -4279,13 +4402,13 @@ SET IDENTITY_INSERT [dbo].[UserResidencies] OFF
 GO
 SET ANSI_PADDING ON
 GO
-/****** Object:  Index [UQ_RefreshTokens_TokenHash]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_RefreshTokens_TokenHash]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[App_RefreshTokens] ADD  CONSTRAINT [UQ_RefreshTokens_TokenHash] UNIQUE NONCLUSTERED 
 (
 	[TokenHash] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 GO
-/****** Object:  Index [UQ_RoleMenus_Role_Menu]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_RoleMenus_Role_Menu]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[App_RoleMenus] ADD  CONSTRAINT [UQ_RoleMenus_Role_Menu] UNIQUE NONCLUSTERED 
 (
 	[RoleId] ASC,
@@ -4294,19 +4417,19 @@ ALTER TABLE [dbo].[App_RoleMenus] ADD  CONSTRAINT [UQ_RoleMenus_Role_Menu] UNIQU
 GO
 SET ANSI_PADDING ON
 GO
-/****** Object:  Index [UQ_UserOtpRateLimits_Mobile]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_UserOtpRateLimits_Mobile]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[App_UserOtpRateLimits] ADD  CONSTRAINT [UQ_UserOtpRateLimits_Mobile] UNIQUE NONCLUSTERED 
 (
 	[Mobile] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 GO
-/****** Object:  Index [UQ_UserProfiles_UserId]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_UserProfiles_UserId]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[App_UserProfiles] ADD  CONSTRAINT [UQ_UserProfiles_UserId] UNIQUE NONCLUSTERED 
 (
 	[UserId] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 GO
-/****** Object:  Index [UQ_UserRoles_User_Role]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_UserRoles_User_Role]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[App_UserRoles] ADD  CONSTRAINT [UQ_UserRoles_User_Role] UNIQUE NONCLUSTERED 
 (
 	[UserId] ASC,
@@ -4315,7 +4438,7 @@ ALTER TABLE [dbo].[App_UserRoles] ADD  CONSTRAINT [UQ_UserRoles_User_Role] UNIQU
 GO
 SET ANSI_PADDING ON
 GO
-/****** Object:  Index [UQ_Users_Email]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_Users_Email]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[App_Users] ADD  CONSTRAINT [UQ_Users_Email] UNIQUE NONCLUSTERED 
 (
 	[Email] ASC
@@ -4323,7 +4446,7 @@ ALTER TABLE [dbo].[App_Users] ADD  CONSTRAINT [UQ_Users_Email] UNIQUE NONCLUSTER
 GO
 SET ANSI_PADDING ON
 GO
-/****** Object:  Index [UQ_Users_NationalId]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_Users_NationalId]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[App_Users] ADD  CONSTRAINT [UQ_Users_NationalId] UNIQUE NONCLUSTERED 
 (
 	[NationalId] ASC
@@ -4331,7 +4454,7 @@ ALTER TABLE [dbo].[App_Users] ADD  CONSTRAINT [UQ_Users_NationalId] UNIQUE NONCL
 GO
 SET ANSI_PADDING ON
 GO
-/****** Object:  Index [UQ_Users_Username]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_Users_Username]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[App_Users] ADD  CONSTRAINT [UQ_Users_Username] UNIQUE NONCLUSTERED 
 (
 	[Username] ASC
@@ -4339,204 +4462,153 @@ ALTER TABLE [dbo].[App_Users] ADD  CONSTRAINT [UQ_Users_Username] UNIQUE NONCLUS
 GO
 SET ANSI_PADDING ON
 GO
-/****** Object:  Index [UQ_App_UserSignupRateLimits_RateKey]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_App_UserSignupRateLimits_RateKey]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[App_UserSignupRateLimits] ADD  CONSTRAINT [UQ_App_UserSignupRateLimits_RateKey] UNIQUE NONCLUSTERED 
 (
 	[RateKey] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 GO
-/****** Object:  Index [UQ_Booking_ClassSessions_Booking]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_Booking_ClassSessions_Booking]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[Booking_ClassSessions] ADD  CONSTRAINT [UQ_Booking_ClassSessions_Booking] UNIQUE NONCLUSTERED 
 (
 	[BookingId] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 GO
-/****** Object:  Index [IX_Booking_ClassSessions_Series]    Script Date: 11/3/2026 8:51:39 PM ******/
-CREATE NONCLUSTERED INDEX [IX_Booking_ClassSessions_Series] ON [dbo].[Booking_ClassSessions]
-(
-	[ClassSeriesId] ASC,
-	[IsDeleted] ASC,
-	[IsActive] ASC
-)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
-GO
-/****** Object:  Index [UX_Booking_Participants_UserId]    Script Date: 11/3/2026 8:51:39 PM ******/
-CREATE UNIQUE NONCLUSTERED INDEX [UX_Booking_Participants_UserId] ON [dbo].[Booking_Participants]
-(
-	[UserId] ASC
-)
-WHERE ([UserId] IS NOT NULL)
-WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
-GO
-/****** Object:  Index [UQ_Booking_RentalParticipants]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_Booking_RentalParticipants]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[Booking_RentalParticipants] ADD  CONSTRAINT [UQ_Booking_RentalParticipants] UNIQUE NONCLUSTERED 
 (
 	[BookingId] ASC,
 	[ParticipantId] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 GO
-/****** Object:  Index [UQ_Booking_ReservationEquipment]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_Booking_ReservationEquipment]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[Booking_ReservationEquipment] ADD  CONSTRAINT [UQ_Booking_ReservationEquipment] UNIQUE NONCLUSTERED 
 (
 	[BookingId] ASC,
 	[EquipmentId] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 GO
-/****** Object:  Index [IX_Booking_Space_Space_Time]    Script Date: 11/3/2026 8:51:39 PM ******/
-CREATE NONCLUSTERED INDEX [IX_Booking_Space_Space_Time] ON [dbo].[Booking_Space]
-(
-	[SpaceId] ASC,
-	[StartAt] ASC,
-	[EndAt] ASC
-)
-INCLUDE([BookingStatus],[BookingType]) 
-WHERE ([IsDeleted]=(0))
-WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
-GO
-/****** Object:  Index [UQ_BuildingConfigurations_Building]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_BuildingConfigurations_Building]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[BuildingConfigurations] ADD  CONSTRAINT [UQ_BuildingConfigurations_Building] UNIQUE NONCLUSTERED 
 (
 	[BuildingId] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 GO
+/****** Object:  Index [UQ_BuildingElevators_Id_Building]    Script Date: 12/1/2026 3:48:44 PM ******/
+ALTER TABLE [dbo].[BuildingElevators] ADD  CONSTRAINT [UQ_BuildingElevators_Id_Building] UNIQUE NONCLUSTERED 
+(
+	[BuildingElevatorId] ASC,
+	[BuildingId] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+GO
+/****** Object:  Index [UQ_BuildingFloorElevators_Floor_Elevator]    Script Date: 12/1/2026 3:48:44 PM ******/
+ALTER TABLE [dbo].[BuildingFloorElevators] ADD  CONSTRAINT [UQ_BuildingFloorElevators_Floor_Elevator] UNIQUE NONCLUSTERED 
+(
+	[BuildingFloorId] ASC,
+	[BuildingElevatorId] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+GO
 SET ANSI_PADDING ON
 GO
-/****** Object:  Index [UQ_BuildingFloors_Building_FloorCode]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_BuildingFloors_Building_FloorCode]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[BuildingFloors] ADD  CONSTRAINT [UQ_BuildingFloors_Building_FloorCode] UNIQUE NONCLUSTERED 
 (
 	[BuildingId] ASC,
 	[FloorCode] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 GO
-/****** Object:  Index [UQ_BuildingFloors_Building_FloorNumber]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_BuildingFloors_Building_FloorNumber]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[BuildingFloors] ADD  CONSTRAINT [UQ_BuildingFloors_Building_FloorNumber] UNIQUE NONCLUSTERED 
 (
 	[BuildingId] ASC,
 	[FloorNumber] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 GO
-/****** Object:  Index [UQ_BuildingFloors_Id_Building]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_BuildingFloors_Id_Building]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[BuildingFloors] ADD  CONSTRAINT [UQ_BuildingFloors_Id_Building] UNIQUE NONCLUSTERED 
 (
 	[BuildingFloorId] ASC,
 	[BuildingId] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 GO
-/****** Object:  Index [UQ_BuildingFloorStaircases_Floor_Staircase]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_BuildingFloorStaircases_Floor_Staircase]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[BuildingFloorStaircases] ADD  CONSTRAINT [UQ_BuildingFloorStaircases_Floor_Staircase] UNIQUE NONCLUSTERED 
 (
 	[BuildingFloorId] ASC,
 	[BuildingStaircaseId] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 GO
+/****** Object:  Index [UQ_BuildingStaircaseElevators_Relation]    Script Date: 12/1/2026 3:48:44 PM ******/
+ALTER TABLE [dbo].[BuildingStaircaseElevators] ADD  CONSTRAINT [UQ_BuildingStaircaseElevators_Relation] UNIQUE NONCLUSTERED 
+(
+	[BuildingStaircaseId] ASC,
+	[BuildingElevatorId] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+GO
 SET ANSI_PADDING ON
 GO
-/****** Object:  Index [UQ_BuildingStaircases_Code]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_BuildingStaircases_Code]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[BuildingStaircases] ADD  CONSTRAINT [UQ_BuildingStaircases_Code] UNIQUE NONCLUSTERED 
 (
 	[BuildingId] ASC,
 	[StaircaseCode] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 GO
-/****** Object:  Index [UQ_BuildingStaircases_Id_Building]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_BuildingStaircases_Id_Building]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[BuildingStaircases] ADD  CONSTRAINT [UQ_BuildingStaircases_Id_Building] UNIQUE NONCLUSTERED 
 (
 	[BuildingStaircaseId] ASC,
 	[BuildingId] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 GO
-/****** Object:  Index [UQ_EmployeeTypeRoles]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_EmployeeTypeRoles]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[EmployeeTypeRoles] ADD  CONSTRAINT [UQ_EmployeeTypeRoles] UNIQUE NONCLUSTERED 
 (
 	[EmployeeTypeId] ASC,
 	[RoleId] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 GO
-/****** Object:  Index [UQ_Enrollment_Class_SessionParticipant]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_Enrollment_Class_SessionParticipant]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[Enrollment_Class] ADD  CONSTRAINT [UQ_Enrollment_Class_SessionParticipant] UNIQUE NONCLUSTERED 
 (
 	[ClassSessionId] ASC,
 	[ParticipantId] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 GO
-/****** Object:  Index [IX_Enrollment_Class_Session_Status]    Script Date: 11/3/2026 8:51:39 PM ******/
-CREATE NONCLUSTERED INDEX [IX_Enrollment_Class_Session_Status] ON [dbo].[Enrollment_Class]
-(
-	[ClassSessionId] ASC,
-	[EnrollmentStatus] ASC,
-	[PaymentStatus] ASC
-)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
-GO
-/****** Object:  Index [UQ_Enrollment_Waitlist_Participant]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_Enrollment_Waitlist_Participant]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[Enrollment_Waitlist] ADD  CONSTRAINT [UQ_Enrollment_Waitlist_Participant] UNIQUE NONCLUSTERED 
 (
 	[ClassSessionId] ASC,
 	[ParticipantId] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 GO
-/****** Object:  Index [UQ_Enrollment_Waitlist_Queue]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_Enrollment_Waitlist_Queue]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[Enrollment_Waitlist] ADD  CONSTRAINT [UQ_Enrollment_Waitlist_Queue] UNIQUE NONCLUSTERED 
 (
 	[ClassSessionId] ASC,
 	[QueueNumber] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 GO
-/****** Object:  Index [UQ_Pricing_CommissionTiers_Order]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_Pricing_CommissionTiers_Order]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[Pricing_CommissionTiers] ADD  CONSTRAINT [UQ_Pricing_CommissionTiers_Order] UNIQUE NONCLUSTERED 
 (
 	[CommissionPlanId] ASC,
 	[TierOrder] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 GO
-/****** Object:  Index [IX_Pricing_FinancialTransactions_Booking]    Script Date: 11/3/2026 8:51:39 PM ******/
-CREATE NONCLUSTERED INDEX [IX_Pricing_FinancialTransactions_Booking] ON [dbo].[Pricing_FinancialTransactions]
-(
-	[BookingId] ASC,
-	[TransactionStatus] ASC
-)
-WHERE ([BookingId] IS NOT NULL)
-WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
-GO
-/****** Object:  Index [IX_Pricing_FinancialTransactions_Enrollment]    Script Date: 11/3/2026 8:51:39 PM ******/
-CREATE NONCLUSTERED INDEX [IX_Pricing_FinancialTransactions_Enrollment] ON [dbo].[Pricing_FinancialTransactions]
-(
-	[EnrollmentId] ASC,
-	[TransactionStatus] ASC
-)
-WHERE ([EnrollmentId] IS NOT NULL)
-WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
-GO
-/****** Object:  Index [IX_Pricing_Rules_Lookup]    Script Date: 11/3/2026 8:51:39 PM ******/
-CREATE NONCLUSTERED INDEX [IX_Pricing_Rules_Lookup] ON [dbo].[Pricing_Rules]
-(
-	[OrgId] ASC,
-	[BookingType] ASC,
-	[ParticipantCategory] ASC,
-	[IsActive] ASC,
-	[IsDeleted] ASC,
-	[ValidFrom] ASC
-)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
-GO
-/****** Object:  Index [UQ_Units_UnitId_BuildingFloor]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_Units_UnitId_BuildingFloor]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[Units] ADD  CONSTRAINT [UQ_Units_UnitId_BuildingFloor] UNIQUE NONCLUSTERED 
 (
 	[UnitId] ASC,
 	[BuildingFloorId] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 GO
-/****** Object:  Index [UQ_UnitStaircases_Unit_Staircase]    Script Date: 11/3/2026 8:51:39 PM ******/
+/****** Object:  Index [UQ_UnitStaircases_Unit_Staircase]    Script Date: 12/1/2026 3:48:44 PM ******/
 ALTER TABLE [dbo].[UnitStaircases] ADD  CONSTRAINT [UQ_UnitStaircases_Unit_Staircase] UNIQUE NONCLUSTERED 
 (
 	[UnitId] ASC,
 	[BuildingStaircaseId] ASC
 )WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
-GO
-/****** Object:  Index [UX_UnitStaircases_Primary]    Script Date: 11/3/2026 8:51:39 PM ******/
-CREATE UNIQUE NONCLUSTERED INDEX [UX_UnitStaircases_Primary] ON [dbo].[UnitStaircases]
-(
-	[UnitId] ASC
-)
-WHERE ([IsPrimary]=(1) AND [IsActive]=(1))
-WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
 GO
 ALTER TABLE [dbo].[App_LoginAttempts] ADD  CONSTRAINT [DF_LoginAttempts_FailedCount]  DEFAULT ((0)) FOR [FailedCount]
 GO
@@ -4678,6 +4750,24 @@ ALTER TABLE [dbo].[BuildingConfigurations] ADD  CONSTRAINT [DF_BuildingConfigura
 GO
 ALTER TABLE [dbo].[BuildingConfigurations] ADD  CONSTRAINT [DF_BuildingConfigurations_CreatedAt_1]  DEFAULT (getdate()) FOR [CreatedAt]
 GO
+ALTER TABLE [dbo].[BuildingElevators] ADD  CONSTRAINT [DF_BuildingElevators_ElevatorType]  DEFAULT ((1)) FOR [ElevatorType]
+GO
+ALTER TABLE [dbo].[BuildingElevators] ADD  CONSTRAINT [DF_BuildingElevators_IsService]  DEFAULT ((0)) FOR [IsService]
+GO
+ALTER TABLE [dbo].[BuildingElevators] ADD  CONSTRAINT [DF_BuildingElevators_IsEmergency]  DEFAULT ((0)) FOR [IsEmergency]
+GO
+ALTER TABLE [dbo].[BuildingElevators] ADD  CONSTRAINT [DF_BuildingElevators_DisplayOrder]  DEFAULT ((1)) FOR [DisplayOrder]
+GO
+ALTER TABLE [dbo].[BuildingElevators] ADD  CONSTRAINT [DF_BuildingElevators_IsActive_1]  DEFAULT ((1)) FOR [IsActive]
+GO
+ALTER TABLE [dbo].[BuildingElevators] ADD  CONSTRAINT [DF_BuildingElevators_IsDeleted_1]  DEFAULT ((0)) FOR [IsDeleted]
+GO
+ALTER TABLE [dbo].[BuildingElevators] ADD  CONSTRAINT [DF_BuildingElevators_CreatedAt_1]  DEFAULT (getdate()) FOR [CreatedAt]
+GO
+ALTER TABLE [dbo].[BuildingFloorElevators] ADD  CONSTRAINT [DF_BuildingFloorElevators_IsActive_1]  DEFAULT ((1)) FOR [IsActive]
+GO
+ALTER TABLE [dbo].[BuildingFloorElevators] ADD  CONSTRAINT [DF_BuildingFloorElevators_CreatedAt_1]  DEFAULT (getdate()) FOR [CreatedAt]
+GO
 ALTER TABLE [dbo].[BuildingFloors] ADD  CONSTRAINT [DF_BuildingFloors_MaxUnits]  DEFAULT ((1)) FOR [MaxUnits]
 GO
 ALTER TABLE [dbo].[BuildingFloors] ADD  CONSTRAINT [DF_BuildingFloors_IsActive]  DEFAULT ((1)) FOR [IsActive]
@@ -4691,6 +4781,10 @@ GO
 ALTER TABLE [dbo].[Buildings] ADD  CONSTRAINT [DF_Buildings_IsActive]  DEFAULT ((1)) FOR [IsActive]
 GO
 ALTER TABLE [dbo].[Buildings] ADD  CONSTRAINT [DF_Buildings_CreatedAt]  DEFAULT (getdate()) FOR [CreatedAt]
+GO
+ALTER TABLE [dbo].[BuildingStaircaseElevators] ADD  CONSTRAINT [DF_BuildingStaircaseElevators_IsActive_1]  DEFAULT ((1)) FOR [IsActive]
+GO
+ALTER TABLE [dbo].[BuildingStaircaseElevators] ADD  CONSTRAINT [DF_BuildingStaircaseElevators_CreatedAt_1]  DEFAULT (getdate()) FOR [CreatedAt]
 GO
 ALTER TABLE [dbo].[BuildingStaircases] ADD  CONSTRAINT [DF_BuildingStaircases_Type]  DEFAULT ((1301)) FOR [StaircaseType]
 GO
@@ -5014,10 +5108,40 @@ REFERENCES [dbo].[Base_LookupValues] ([LookupValueId])
 GO
 ALTER TABLE [dbo].[BuildingConfigurations] CHECK CONSTRAINT [FK_BuildingConfigurations_Base_LookupValues1]
 GO
+ALTER TABLE [dbo].[BuildingConfigurations]  WITH CHECK ADD  CONSTRAINT [FK_BuildingConfigurations_Base_LookupValues2] FOREIGN KEY([UnitNumberPattern])
+REFERENCES [dbo].[Base_LookupValues] ([LookupValueId])
+GO
+ALTER TABLE [dbo].[BuildingConfigurations] CHECK CONSTRAINT [FK_BuildingConfigurations_Base_LookupValues2]
+GO
 ALTER TABLE [dbo].[BuildingConfigurations]  WITH CHECK ADD  CONSTRAINT [FK_BuildingConfigurations_Buildings] FOREIGN KEY([BuildingId])
 REFERENCES [dbo].[Buildings] ([BuildingId])
 GO
 ALTER TABLE [dbo].[BuildingConfigurations] CHECK CONSTRAINT [FK_BuildingConfigurations_Buildings]
+GO
+ALTER TABLE [dbo].[BuildingElevators]  WITH CHECK ADD  CONSTRAINT [FK_BuildingElevators_Base_LookupValues] FOREIGN KEY([ElevatorType])
+REFERENCES [dbo].[Base_LookupValues] ([LookupValueId])
+GO
+ALTER TABLE [dbo].[BuildingElevators] CHECK CONSTRAINT [FK_BuildingElevators_Base_LookupValues]
+GO
+ALTER TABLE [dbo].[BuildingElevators]  WITH CHECK ADD  CONSTRAINT [FK_BuildingElevators_Buildings] FOREIGN KEY([BuildingId])
+REFERENCES [dbo].[Buildings] ([BuildingId])
+GO
+ALTER TABLE [dbo].[BuildingElevators] CHECK CONSTRAINT [FK_BuildingElevators_Buildings]
+GO
+ALTER TABLE [dbo].[BuildingFloorElevators]  WITH CHECK ADD  CONSTRAINT [FK_BuildingFloorElevators_Elevators] FOREIGN KEY([BuildingElevatorId], [BuildingId])
+REFERENCES [dbo].[BuildingElevators] ([BuildingElevatorId], [BuildingId])
+GO
+ALTER TABLE [dbo].[BuildingFloorElevators] CHECK CONSTRAINT [FK_BuildingFloorElevators_Elevators]
+GO
+ALTER TABLE [dbo].[BuildingFloorElevators]  WITH CHECK ADD  CONSTRAINT [FK_BuildingFloorElevators_Floors] FOREIGN KEY([BuildingFloorId], [BuildingId])
+REFERENCES [dbo].[BuildingFloors] ([BuildingFloorId], [BuildingId])
+GO
+ALTER TABLE [dbo].[BuildingFloorElevators] CHECK CONSTRAINT [FK_BuildingFloorElevators_Floors]
+GO
+ALTER TABLE [dbo].[BuildingFloors]  WITH CHECK ADD  CONSTRAINT [FK_BuildingFloors_Base_LookupValues] FOREIGN KEY([FloorType])
+REFERENCES [dbo].[Base_LookupValues] ([LookupValueId])
+GO
+ALTER TABLE [dbo].[BuildingFloors] CHECK CONSTRAINT [FK_BuildingFloors_Base_LookupValues]
 GO
 ALTER TABLE [dbo].[BuildingFloors]  WITH CHECK ADD  CONSTRAINT [FK_BuildingFloors_Buildings] FOREIGN KEY([BuildingId])
 REFERENCES [dbo].[Buildings] ([BuildingId])
@@ -5038,6 +5162,16 @@ ALTER TABLE [dbo].[Buildings]  WITH CHECK ADD  CONSTRAINT [FK_Buildings_Orgs] FO
 REFERENCES [dbo].[Organizations] ([OrgId])
 GO
 ALTER TABLE [dbo].[Buildings] CHECK CONSTRAINT [FK_Buildings_Orgs]
+GO
+ALTER TABLE [dbo].[BuildingStaircaseElevators]  WITH CHECK ADD  CONSTRAINT [FK_BuildingStaircaseElevators_Elevators] FOREIGN KEY([BuildingElevatorId], [BuildingId])
+REFERENCES [dbo].[BuildingElevators] ([BuildingElevatorId], [BuildingId])
+GO
+ALTER TABLE [dbo].[BuildingStaircaseElevators] CHECK CONSTRAINT [FK_BuildingStaircaseElevators_Elevators]
+GO
+ALTER TABLE [dbo].[BuildingStaircaseElevators]  WITH CHECK ADD  CONSTRAINT [FK_BuildingStaircaseElevators_Staircases] FOREIGN KEY([BuildingStaircaseId], [BuildingId])
+REFERENCES [dbo].[BuildingStaircases] ([BuildingStaircaseId], [BuildingId])
+GO
+ALTER TABLE [dbo].[BuildingStaircaseElevators] CHECK CONSTRAINT [FK_BuildingStaircaseElevators_Staircases]
 GO
 ALTER TABLE [dbo].[BuildingStaircases]  WITH CHECK ADD  CONSTRAINT [FK_BuildingStaircases_Base_LookupValues] FOREIGN KEY([StaircaseType])
 REFERENCES [dbo].[Base_LookupValues] ([LookupValueId])
@@ -5318,6 +5452,10 @@ ALTER TABLE [dbo].[Booking_ReservationEquipment]  WITH CHECK ADD  CONSTRAINT [CK
 GO
 ALTER TABLE [dbo].[Booking_ReservationEquipment] CHECK CONSTRAINT [CK_Booking_ReservationEquipment_Quantity]
 GO
+ALTER TABLE [dbo].[Booking_Space]  WITH CHECK ADD  CONSTRAINT [CK_Booking_Space_BookingType] CHECK  (([BookingType]=(4) OR [BookingType]=(3) OR [BookingType]=(2) OR [BookingType]=(1)))
+GO
+ALTER TABLE [dbo].[Booking_Space] CHECK CONSTRAINT [CK_Booking_Space_BookingType]
+GO
 ALTER TABLE [dbo].[Booking_Space]  WITH CHECK ADD  CONSTRAINT [CK_Booking_Space_Status] CHECK  (([BookingStatus]=(6) OR [BookingStatus]=(5) OR [BookingStatus]=(4) OR [BookingStatus]=(3) OR [BookingStatus]=(2) OR [BookingStatus]=(1)))
 GO
 ALTER TABLE [dbo].[Booking_Space] CHECK CONSTRAINT [CK_Booking_Space_Status]
@@ -5326,45 +5464,9 @@ ALTER TABLE [dbo].[Booking_Space]  WITH CHECK ADD  CONSTRAINT [CK_Booking_Space_
 GO
 ALTER TABLE [dbo].[Booking_Space] CHECK CONSTRAINT [CK_Booking_Space_Time]
 GO
-ALTER TABLE [dbo].[Booking_Space]  WITH CHECK ADD  CONSTRAINT [CK_Booking_Space_Type] CHECK  (([BookingType]=(2) OR [BookingType]=(1)))
-GO
-ALTER TABLE [dbo].[Booking_Space] CHECK CONSTRAINT [CK_Booking_Space_Type]
-GO
-ALTER TABLE [dbo].[BuildingConfigurations]  WITH CHECK ADD  CONSTRAINT [CK_BuildingConfigurations_Elevators] CHECK  (([ElevatorCount]>=(0)))
-GO
-ALTER TABLE [dbo].[BuildingConfigurations] CHECK CONSTRAINT [CK_BuildingConfigurations_Elevators]
-GO
-ALTER TABLE [dbo].[BuildingConfigurations]  WITH CHECK ADD  CONSTRAINT [CK_BuildingConfigurations_FloorNaming] CHECK  (([FloorNamingType]=(3) OR [FloorNamingType]=(2) OR [FloorNamingType]=(1)))
-GO
-ALTER TABLE [dbo].[BuildingConfigurations] CHECK CONSTRAINT [CK_BuildingConfigurations_FloorNaming]
-GO
-ALTER TABLE [dbo].[BuildingConfigurations]  WITH CHECK ADD  CONSTRAINT [CK_BuildingConfigurations_Floors] CHECK  (([BasementFloorCount]>=(0) AND [GroundFloorCount]>=(0) AND [AboveGroundFloorCount]>=(0)))
-GO
-ALTER TABLE [dbo].[BuildingConfigurations] CHECK CONSTRAINT [CK_BuildingConfigurations_Floors]
-GO
-ALTER TABLE [dbo].[BuildingConfigurations]  WITH CHECK ADD  CONSTRAINT [CK_BuildingConfigurations_Staircases] CHECK  (([StaircaseCount]>=(0)))
-GO
-ALTER TABLE [dbo].[BuildingConfigurations] CHECK CONSTRAINT [CK_BuildingConfigurations_Staircases]
-GO
-ALTER TABLE [dbo].[BuildingConfigurations]  WITH CHECK ADD  CONSTRAINT [CK_BuildingConfigurations_UnitNaming] CHECK  (([UnitNamingType]=(3) OR [UnitNamingType]=(2) OR [UnitNamingType]=(1)))
-GO
-ALTER TABLE [dbo].[BuildingConfigurations] CHECK CONSTRAINT [CK_BuildingConfigurations_UnitNaming]
-GO
-ALTER TABLE [dbo].[BuildingConfigurations]  WITH CHECK ADD  CONSTRAINT [CK_BuildingConfigurations_Units] CHECK  (([DefaultUnitsPerFloor]>=(0)))
-GO
-ALTER TABLE [dbo].[BuildingConfigurations] CHECK CONSTRAINT [CK_BuildingConfigurations_Units]
-GO
 ALTER TABLE [dbo].[BuildingFloors]  WITH CHECK ADD  CONSTRAINT [CK_BuildingFloors_MaxUnits] CHECK  (([MaxUnits]>=(0)))
 GO
 ALTER TABLE [dbo].[BuildingFloors] CHECK CONSTRAINT [CK_BuildingFloors_MaxUnits]
-GO
-ALTER TABLE [dbo].[BuildingStaircases]  WITH CHECK ADD  CONSTRAINT [CK_BuildingStaircases_DisplayOrder] CHECK  (([DisplayOrder]>(0)))
-GO
-ALTER TABLE [dbo].[BuildingStaircases] CHECK CONSTRAINT [CK_BuildingStaircases_DisplayOrder]
-GO
-ALTER TABLE [dbo].[BuildingStaircases]  WITH CHECK ADD  CONSTRAINT [CK_BuildingStaircases_Type] CHECK  (([StaircaseType]>=(1) AND [StaircaseType]<=(5)))
-GO
-ALTER TABLE [dbo].[BuildingStaircases] CHECK CONSTRAINT [CK_BuildingStaircases_Type]
 GO
 ALTER TABLE [dbo].[Enrollment_Class]  WITH CHECK ADD  CONSTRAINT [CK_Enrollment_Class_Amounts] CHECK  (([BaseAmount]>=(0) AND [DiscountAmount]>=(0) AND [FinalAmount]>=(0) AND [DiscountAmount]<=[BaseAmount]))
 GO
@@ -5494,7 +5596,7 @@ ALTER TABLE [dbo].[Pricing_Settlements]  WITH CHECK ADD  CONSTRAINT [CK_Pricing_
 GO
 ALTER TABLE [dbo].[Pricing_Settlements] CHECK CONSTRAINT [CK_Pricing_Settlements_Status]
 GO
-/****** Object:  StoredProcedure [dbo].[App_LoginAttemptCheck]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_LoginAttemptCheck]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -5563,7 +5665,7 @@ BEGIN
         @LockedUntil AS LockedUntil;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[App_LoginAttemptFail]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_LoginAttemptFail]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -5651,7 +5753,7 @@ BEGIN
     END CATCH;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[App_LoginAttemptReset]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_LoginAttemptReset]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -5666,7 +5768,7 @@ BEGIN
     WHERE UsernameKey = @UsernameKey;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[App_RefreshTokenCleanupExpired]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_RefreshTokenCleanupExpired]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -5689,7 +5791,7 @@ BEGIN
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[App_RefreshTokenGetActive]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_RefreshTokenGetActive]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -5741,7 +5843,7 @@ BEGIN
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[App_RefreshTokenGetActiveSessions]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_RefreshTokenGetActiveSessions]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -5793,7 +5895,7 @@ BEGIN
     ORDER BY CreatedAt DESC;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[App_RefreshTokenRevoke]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_RefreshTokenRevoke]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -5820,7 +5922,7 @@ BEGIN
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[App_RefreshTokenRevokeAll]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_RefreshTokenRevokeAll]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -5847,7 +5949,7 @@ BEGIN
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[App_RefreshTokenRevokeSession]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_RefreshTokenRevokeSession]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -5874,7 +5976,7 @@ BEGIN
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[App_RefreshTokenRotate]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_RefreshTokenRotate]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -6023,7 +6125,7 @@ BEGIN
     END CATCH
 END
 GO
-/****** Object:  StoredProcedure [dbo].[App_RefreshTokenSave]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_RefreshTokenSave]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -6075,7 +6177,7 @@ BEGIN
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[App_SuperAdminRegister]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_SuperAdminRegister]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -6338,7 +6440,7 @@ BEGIN
     END CATCH;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserGetForRefresh]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserGetForRefresh]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -6463,7 +6565,7 @@ BEGIN
     OPTION (MAXRECURSION 100);
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserGetForSession]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserGetForSession]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -6673,7 +6775,7 @@ BEGIN
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserLogin]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserLogin]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -7007,7 +7109,7 @@ BEGIN
     END CATCH
 END
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserProfilesGet]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserProfilesGet]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -7101,7 +7203,7 @@ BEGIN
     END CATCH
 END
 GO
-/****** Object:  StoredProcedure [dbo].[App_UsersCompleteProfile]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UsersCompleteProfile]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -7558,7 +7660,7 @@ BEGIN
 
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserSessionAuthorizationGet]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserSessionAuthorizationGet]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -7616,7 +7718,7 @@ BEGIN
     END CATCH
 END
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserSessionClearActiveRole]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserSessionClearActiveRole]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -7678,7 +7780,7 @@ BEGIN
     END CATCH
 END
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserSessionCreate]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserSessionCreate]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -7740,7 +7842,7 @@ BEGIN
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserSessionGet]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserSessionGet]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -7776,7 +7878,7 @@ BEGIN
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserSessionGetActive]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserSessionGetActive]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -7815,7 +7917,7 @@ BEGIN
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserSessionRevoke]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserSessionRevoke]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -7865,7 +7967,7 @@ BEGIN
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserSessionRevokeAll]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserSessionRevokeAll]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -7916,7 +8018,7 @@ BEGIN
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserSessionSetActiveRole]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserSessionSetActiveRole]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -8045,7 +8147,7 @@ BEGIN
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[App_UserSessionUpdateLastSeen]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UserSessionUpdateLastSeen]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -8072,7 +8174,7 @@ BEGIN
 
 END
 GO
-/****** Object:  StoredProcedure [dbo].[App_UsersLoginGet]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UsersLoginGet]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -8182,7 +8284,7 @@ BEGIN
         m.SortOrder;
 END
 GO
-/****** Object:  StoredProcedure [dbo].[App_UsersOtpVerify]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UsersOtpVerify]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -8647,7 +8749,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[App_UsersSignup]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UsersSignup]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -9158,7 +9260,7 @@ BEGIN
     END CATCH;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[App_UsersSignupStartOtp]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UsersSignupStartOtp]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -9469,7 +9571,7 @@ BEGIN
     END CATCH;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[App_UsersSignupVerifyOtp]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UsersSignupVerifyOtp]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -9776,7 +9878,7 @@ BEGIN
     END CATCH;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[App_UsersSignupWithPassword]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[App_UsersSignupWithPassword]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10037,7 +10139,7 @@ BEGIN
     END CATCH;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Base_Geo_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Base_Geo_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10104,7 +10206,7 @@ BEGIN
     SET @ResultMessage = N'اطلاعات موقعیت جغرافیایی با موفقیت دریافت شد.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Base_GeoGetChildren]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Base_GeoGetChildren]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10218,7 +10320,7 @@ BEGIN
     END CATCH;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Base_LookupValues_Get]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Base_LookupValues_Get]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10234,7 +10336,7 @@ BEGIN
     ORDER BY LookupValueId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Base_LookupValues_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Base_LookupValues_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10272,7 +10374,45 @@ BEGIN
     SET @ResultMessage = N'مقدار پایه با موفقیت دریافت شد.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ClassSeries_Delete]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Base_LookupValues_GetByLookupId]    Script Date: 12/1/2026 3:48:45 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE PROCEDURE [dbo].[Base_LookupValues_GetByLookupId]
+(
+    @LookupId INT,
+    @ResultCode INT OUTPUT,
+    @ResultMessage NVARCHAR(500) OUTPUT
+)
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    IF @LookupId IS NULL OR @LookupId <= 0
+    BEGIN
+        SET @ResultCode = 400;
+        SET @ResultMessage = N'شناسه مقدار پایه معتبر نیست.';
+        RETURN;
+    END;
+
+    SELECT *
+    FROM dbo.Base_LookupValues
+    WHERE LookupId = @LookupId;
+
+    IF @@ROWCOUNT = 0
+    BEGIN
+        SET @ResultCode = 404;
+        SET @ResultMessage = N'مقدار پایه موردنظر یافت نشد.';
+        RETURN;
+    END;
+
+    SET @ResultCode = 200;
+    SET @ResultMessage = N'مقدار پایه با موفقیت دریافت شد.';
+END;
+GO
+/****** Object:  StoredProcedure [dbo].[Booking_ClassSeries_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10308,7 +10448,7 @@ BEGIN
         THROW 50005, N'سری کلاس یافت نشد یا قبلاً حذف شده است.', 1;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ClassSeries_GetActiveList]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ClassSeries_GetActiveList]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10328,7 +10468,7 @@ BEGIN
     ORDER BY ClassName;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ClassSeries_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ClassSeries_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10347,7 +10487,7 @@ BEGIN
       AND ISNULL(IsDeleted, 0) = 0;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ClassSeries_Save]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ClassSeries_Save]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10386,7 +10526,11 @@ BEGIN
        AND @RegistrationEndAt IS NOT NULL
        AND @RegistrationEndAt < @RegistrationStartAt
         THROW 50011, N'پایان ثبت‌نام نمی‌تواند قبل از شروع آن باشد.', 1;
-
+    
+    IF @CoachEmployeeId IS NULL
+       AND NULLIF(LTRIM(RTRIM(@ExternalCoachName)), N'') IS NULL
+        THROW 50003, N'مربی داخلی یا نام مربی خارجی را مشخص کنید.', 1;
+    
     IF @ClassSeriesId IS NULL
     BEGIN
         INSERT INTO dbo.Booking_ClassSeries
@@ -10438,7 +10582,7 @@ BEGIN
     EXEC dbo.Booking_ClassSeries_GetById @ClassSeriesId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ClassSession_Delete]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ClassSession_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10463,7 +10607,7 @@ BEGIN
         THROW 50021, N'جلسه کلاس یافت نشد یا قبلاً حذف شده است.', 1;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ClassSession_GetActiveList]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ClassSession_GetActiveList]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10483,7 +10627,7 @@ BEGIN
     ORDER BY ClassSessionId DESC;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ClassSession_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ClassSession_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10501,7 +10645,7 @@ BEGIN
       AND IsDeleted = 0;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ClassSession_Save]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ClassSession_Save]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10564,7 +10708,7 @@ BEGIN
     EXEC dbo.Booking_ClassSession_GetById @ClassSessionId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ClassSessions_Delete]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ClassSessions_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10600,7 +10744,7 @@ BEGIN
         THROW 50106, N'جلسه یافت نشد یا قبلاً حذف شده است.', 1;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ClassSessions_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ClassSessions_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10625,7 +10769,7 @@ BEGIN
       AND ISNULL(C.IsDeleted, 0) = 0;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Equipment_Delete]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Equipment_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10646,7 +10790,7 @@ BEGIN
         THROW 51312, N'تجهیزات پیدا نشد.', 1;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Equipment_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Equipment_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10662,7 +10806,7 @@ BEGIN
     WHERE EquipmentId = @EquipmentId AND IsDeleted = 0;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Equipment_GetList]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Equipment_GetList]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10686,7 +10830,7 @@ BEGIN
     ORDER BY EquipmentName;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Equipment_Save]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Equipment_Save]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10765,7 +10909,7 @@ BEGIN
     EXEC dbo.Booking_Equipment_GetById @EquipmentId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_HallRentalDetails_Delete]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_HallRentalDetails_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10781,7 +10925,7 @@ BEGIN
     WHERE BookingId = @BookingId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_HallRentalDetails_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_HallRentalDetails_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10801,7 +10945,7 @@ BEGIN
       AND b.IsDeleted = 0;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_HallRentalDetails_GetList]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_HallRentalDetails_GetList]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10828,7 +10972,7 @@ BEGIN
     ORDER BY b.StartAt DESC;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_HallRentalDetails_Save]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_HallRentalDetails_Save]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10901,7 +11045,7 @@ BEGIN
     EXEC dbo.Booking_HallRentalDetails_GetById @BookingId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Participant_Delete]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Participant_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10926,7 +11070,7 @@ BEGIN
         THROW 50031, N'شرکت‌کننده یافت نشد یا قبلاً حذف شده است.', 1;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Participant_GetActiveList]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Participant_GetActiveList]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10948,7 +11092,7 @@ BEGIN
     ORDER BY FullName;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Participant_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Participant_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -10966,7 +11110,7 @@ BEGIN
       AND ISNULL(IsDeleted, 0) = 0;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Participant_Save]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Participant_Save]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -11030,7 +11174,7 @@ BEGIN
     EXEC dbo.Booking_Participant_GetById @ParticipantId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Participants_Delete]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Participants_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -11073,7 +11217,7 @@ BEGIN
         THROW 50205, N'شرکت‌کننده یافت نشد یا قبلاً حذف شده است.', 1;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Participants_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Participants_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -11092,7 +11236,116 @@ BEGIN
       AND ISNULL(IsDeleted, 0) = 0;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_RentalParticipants_Delete]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Participants_Save]    Script Date: 12/1/2026 3:48:45 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE   PROCEDURE [dbo].[Booking_Participants_Save]
+(
+    @ParticipantId BIGINT = NULL,
+    @UserId BIGINT = NULL,
+    @FullName NVARCHAR(200),
+    @MobileNumber NVARCHAR(20) = NULL,
+    @Email NVARCHAR(254) = NULL,
+    @ParticipantType TINYINT,
+    @UserIdAction INT = NULL
+)
+AS
+BEGIN
+    SET NOCOUNT ON;
+    SET XACT_ABORT ON;
+
+    BEGIN TRY
+
+        -- اعتبارسنجی نام
+        IF NULLIF(LTRIM(RTRIM(@FullName)), N'') IS NULL
+            THROW 50001, N'نام شرکت‌کننده الزامی است.', 1;
+
+        -- اعتبارسنجی نوع شرکت‌کننده
+        IF @ParticipantType NOT IN (1, 2)
+            THROW 50002, N'نوع شرکت‌کننده معتبر نیست. مقدار 1 داخلی و مقدار 2 خارجی است.', 1;
+
+        -- شرکت‌کننده داخلی باید به کاربر سامانه متصل باشد
+        IF @ParticipantType = 1 AND @UserId IS NULL
+            THROW 50003, N'برای شرکت‌کننده داخلی، UserId الزامی است.', 1;
+
+        -- شرکت‌کننده خارجی نباید به کاربر داخلی متصل باشد
+        IF @ParticipantType = 2 AND @UserId IS NOT NULL
+            THROW 50004, N'برای شرکت‌کننده خارجی، UserId باید NULL باشد.', 1;
+
+        BEGIN TRANSACTION;
+
+        IF ISNULL(@ParticipantId, 0) = 0
+        BEGIN
+            INSERT INTO dbo.Booking_Participants
+            (
+                UserId,
+                FullName,
+                MobileNumber,
+                Email,
+                ParticipantType,
+                IsActive,
+                IsDeleted,
+                CreatedAt,
+                UserCreater
+            )
+            VALUES
+            (
+                @UserId,
+                LTRIM(RTRIM(@FullName)),
+                NULLIF(LTRIM(RTRIM(@MobileNumber)), N''),
+                NULLIF(LTRIM(RTRIM(@Email)), N''),
+                @ParticipantType,
+                1,
+                0,
+                GETDATE(),
+                @UserIdAction
+            );
+
+            SET @ParticipantId = CONVERT(BIGINT, SCOPE_IDENTITY());
+        END
+        ELSE
+        BEGIN
+            IF NOT EXISTS
+            (
+                SELECT 1
+                FROM dbo.Booking_Participants
+                WHERE ParticipantId = @ParticipantId
+                  AND ISNULL(IsDeleted, 0) = 0
+            )
+                THROW 50005, N'شرکت‌کننده موردنظر یافت نشد یا حذف شده است.', 1;
+
+            UPDATE dbo.Booking_Participants
+            SET
+                UserId = @UserId,
+                FullName = LTRIM(RTRIM(@FullName)),
+                MobileNumber = NULLIF(LTRIM(RTRIM(@MobileNumber)), N''),
+                Email = NULLIF(LTRIM(RTRIM(@Email)), N''),
+                ParticipantType = @ParticipantType,
+                UpdatedAt = GETDATE(),
+                UserUpdater = @UserIdAction
+            WHERE ParticipantId = @ParticipantId;
+        END
+
+        COMMIT TRANSACTION;
+
+        SELECT
+            @ParticipantId AS ParticipantId,
+            N'Success' AS Result;
+
+    END TRY
+    BEGIN CATCH
+        IF @@TRANCOUNT > 0
+            ROLLBACK TRANSACTION;
+
+        THROW;
+    END CATCH
+END;
+
+GO
+/****** Object:  StoredProcedure [dbo].[Booking_RentalParticipants_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -11108,7 +11361,7 @@ BEGIN
     WHERE RentalParticipantId = @RentalParticipantId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_RentalParticipants_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_RentalParticipants_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -11127,7 +11380,7 @@ BEGIN
     WHERE rp.RentalParticipantId = @RentalParticipantId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_RentalParticipants_GetList]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_RentalParticipants_GetList]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -11149,7 +11402,7 @@ BEGIN
     ORDER BY rp.RentalParticipantId DESC;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_RentalParticipants_Save]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_RentalParticipants_Save]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -11202,7 +11455,7 @@ BEGIN
     EXEC dbo.Booking_RentalParticipants_GetById @RentalParticipantId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ReservationEquipment_Delete]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ReservationEquipment_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -11239,7 +11492,7 @@ BEGIN
     COMMIT;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ReservationEquipment_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ReservationEquipment_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -11256,7 +11509,7 @@ BEGIN
     WHERE re.ReservationEquipmentId = @ReservationEquipmentId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ReservationEquipment_GetList]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ReservationEquipment_GetList]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -11276,7 +11529,7 @@ BEGIN
     ORDER BY re.ReservationEquipmentId DESC;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_ReservationEquipment_Save]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_ReservationEquipment_Save]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -11407,7 +11660,7 @@ BEGIN
     EXEC dbo.Booking_ReservationEquipment_GetById @ReservationEquipmentId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Space_Approve]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Space_Approve]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -11484,7 +11737,7 @@ BEGIN
     EXEC dbo.Booking_Space_GetById @BookingId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Space_Cancel]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Space_Cancel]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -11511,7 +11764,7 @@ BEGIN
     EXEC dbo.Booking_Space_GetById @BookingId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Space_CheckConflict]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Space_CheckConflict]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -11551,7 +11804,7 @@ BEGIN
     AS BIT) AS HasConflict;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Space_Delete]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Space_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -11575,7 +11828,7 @@ BEGIN
         THROW 50003, N'رزرو موردنظر یافت نشد یا قبلاً حذف شده است.', 1;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Space_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Space_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -11599,7 +11852,7 @@ BEGIN
       AND ISNULL(b.IsDeleted, 0) = 0;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Space_GetList]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Space_GetList]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -11640,7 +11893,7 @@ BEGIN
     ORDER BY b.StartAt DESC;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_Space_Save]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_Space_Save]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -11723,7 +11976,7 @@ BEGIN
     EXEC dbo.Booking_Space_GetById @BookingId = @BookingId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_SpaceAmenities_Delete]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_SpaceAmenities_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -11738,7 +11991,7 @@ BEGIN
     WHERE SpaceAmenityId = @SpaceAmenityId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_SpaceAmenities_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_SpaceAmenities_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -11754,7 +12007,7 @@ BEGIN
     WHERE SpaceAmenityId = @SpaceAmenityId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_SpaceAmenities_GetList]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_SpaceAmenities_GetList]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -11773,7 +12026,7 @@ BEGIN
     ORDER BY AmenityName;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Booking_SpaceAmenities_Save]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Booking_SpaceAmenities_Save]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -11828,166 +12081,12 @@ BEGIN
     EXEC dbo.Booking_SpaceAmenities_GetById @SpaceAmenityId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_BulkInsert]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_BulkSave]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-CREATE   PROCEDURE [dbo].[BuildingConfigurations_BulkInsert]
-(
-    @Items dbo.BuildingConfigurationBulkType READONLY,
-    @UserId INT = NULL,
-    @ResultCode INT OUTPUT,
-    @ResultMessage NVARCHAR(500) OUTPUT
-)
-AS
-BEGIN
-    SET NOCOUNT ON;
-    SET XACT_ABORT ON;
-
-    BEGIN TRY
-        BEGIN TRANSACTION;
-
-        IF NOT EXISTS (SELECT 1 FROM @Items)
-        BEGIN
-            SET @ResultCode = 400;
-            SET @ResultMessage = N'No records supplied.';
-            ROLLBACK TRANSACTION;
-            RETURN;
-        END;
-
-        IF EXISTS
-        (
-            SELECT 1
-            FROM @Items
-            WHERE BuildingId <= 0
-               OR BasementFloorCount < 0
-               OR GroundFloorCount < 0
-               OR AboveGroundFloorCount < 0
-               OR StaircaseCount < 0
-               OR ElevatorCount < 0
-               OR DefaultUnitsPerFloor < 0
-               OR FloorNamingType NOT IN (1,2,3)
-               OR UnitNamingType NOT IN (1,2,3)
-        )
-        BEGIN
-            SET @ResultCode = 400;
-            SET @ResultMessage = N'Invalid bulk configuration data.';
-            ROLLBACK TRANSACTION;
-            RETURN;
-        END;
-
-        IF EXISTS
-        (
-            SELECT 1
-            FROM @Items i
-            LEFT JOIN dbo.Buildings b
-                ON b.BuildingId = i.BuildingId
-               AND ISNULL(b.IsDeleted,0) = 0
-            WHERE b.BuildingId IS NULL
-        )
-        BEGIN
-            SET @ResultCode = 404;
-            SET @ResultMessage = N'One or more buildings were not found.';
-            ROLLBACK TRANSACTION;
-            RETURN;
-        END;
-
-        IF EXISTS
-        (
-            SELECT BuildingId
-            FROM @Items
-            GROUP BY BuildingId
-            HAVING COUNT(*) > 1
-        )
-        OR EXISTS
-        (
-            SELECT 1
-            FROM @Items i
-            INNER JOIN dbo.BuildingConfigurations c
-                ON c.BuildingId = i.BuildingId
-               AND c.IsDeleted = 0
-        )
-        BEGIN
-            SET @ResultCode = 409;
-            SET @ResultMessage = N'Duplicate building configuration.';
-            ROLLBACK TRANSACTION;
-            RETURN;
-        END;
-
-        INSERT INTO dbo.BuildingConfigurations
-        (
-            BuildingId,
-            BasementFloorCount,
-            GroundFloorCount,
-            AboveGroundFloorCount,
-            StaircaseCount,
-            ElevatorCount,
-            DefaultUnitsPerFloor,
-            FloorNamingType,
-            FloorNumberStart,
-            UnitNamingType,
-            UnitNumberPattern,
-            UnitLetterStart,
-            UnitLetterEnd,
-            IsUnitNumberUnique,
-            ResetUnitNumberPerFloor,
-            AllowExceedFloorCapacity,
-            IsActive,
-            IsDeleted,
-            CreatedAt,
-            UserCreater
-        )
-        SELECT
-            BuildingId,
-            BasementFloorCount,
-            GroundFloorCount,
-            AboveGroundFloorCount,
-            StaircaseCount,
-            ElevatorCount,
-            DefaultUnitsPerFloor,
-            FloorNamingType,
-            FloorNumberStart,
-            UnitNamingType,
-            UnitNumberPattern,
-            UnitLetterStart,
-            UnitLetterEnd,
-            IsUnitNumberUnique,
-            ResetUnitNumberPerFloor,
-            AllowExceedFloorCapacity,
-            IsActive,
-            0,
-            GETDATE(),
-            @UserId
-        FROM @Items;
-
-        COMMIT TRANSACTION;
-
-        SET @ResultCode = 201;
-        SET @ResultMessage = N'Configurations inserted successfully.';
-
-        SELECT *
-        FROM dbo.BuildingConfigurations
-        WHERE UserCreater = @UserId
-          AND CreatedAt >= DATEADD(MINUTE,-1,GETDATE())
-        ORDER BY BuildingConfigurationId DESC;
-
-    END TRY
-    BEGIN CATCH
-        IF @@TRANCOUNT > 0
-            ROLLBACK TRANSACTION;
-
-        SET @ResultCode = 500;
-        SET @ResultMessage = ERROR_MESSAGE();
-    END CATCH
-END;
-GO
-/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_BulkSave]    Script Date: 11/3/2026 8:51:40 PM ******/
-SET ANSI_NULLS ON
-GO
-SET QUOTED_IDENTIFIER ON
-GO
-CREATE   PROCEDURE [dbo].[BuildingConfigurations_BulkSave]
+CREATE PROCEDURE [dbo].[BuildingConfigurations_BulkSave]
 (
     @Items dbo.BuildingConfigurationBulkSaveType READONLY,
     @UserId INT = NULL,
@@ -12198,26 +12297,6 @@ BEGIN
         SET @ResultCode = 200;
         SET @ResultMessage = N'Bulk save completed successfully.';
 
-        SELECT *
-        FROM dbo.BuildingConfigurations
-        WHERE IsDeleted = 0
-          AND
-          (
-              BuildingConfigurationId IN
-              (
-                  SELECT BuildingConfigurationId
-                  FROM @Items
-                  WHERE BuildingConfigurationId > 0
-              )
-              OR BuildingId IN
-              (
-                  SELECT BuildingId
-                  FROM @Items
-                  WHERE BuildingConfigurationId = 0
-              )
-          )
-        ORDER BY BuildingConfigurationId;
-
     END TRY
     BEGIN CATCH
         IF @@TRANCOUNT > 0
@@ -12228,12 +12307,12 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_Delete]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-CREATE   PROCEDURE [dbo].[BuildingConfigurations_Delete]
+CREATE PROCEDURE [dbo].[BuildingConfigurations_Delete]
 (
     @BuildingConfigurationId BIGINT,
     @UserId INT = NULL,
@@ -12276,12 +12355,12 @@ BEGIN
     SET @ResultMessage = N'Configuration deleted successfully.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_Get]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_Get]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-CREATE   PROCEDURE [dbo].[BuildingConfigurations_Get]
+CREATE PROCEDURE [dbo].[BuildingConfigurations_Get]
 (
     @BuildingId BIGINT = NULL,
     @IsActive BIT = NULL,
@@ -12303,12 +12382,12 @@ BEGIN
     SET @ResultMessage = N'Configurations retrieved successfully.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-CREATE   PROCEDURE [dbo].[BuildingConfigurations_GetById]
+CREATE PROCEDURE [dbo].[BuildingConfigurations_GetById]
 (
     @BuildingConfigurationId BIGINT,
     @ResultCode INT OUTPUT,
@@ -12347,12 +12426,12 @@ BEGIN
     SET @ResultMessage = N'Configuration retrieved successfully.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_Insert]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_Insert]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-CREATE   PROCEDURE [dbo].[BuildingConfigurations_Insert]
+CREATE PROCEDURE [dbo].[BuildingConfigurations_Insert]
 (
     @BuildingId BIGINT,
     @BasementFloorCount INT = 0,
@@ -12361,10 +12440,10 @@ CREATE   PROCEDURE [dbo].[BuildingConfigurations_Insert]
     @StaircaseCount INT = 1,
     @ElevatorCount INT = 0,
     @DefaultUnitsPerFloor INT = 1,
-    @FloorNamingType TINYINT = 1,
+    @FloorNamingType INT = 1501,
     @FloorNumberStart INT = 1,
-    @UnitNamingType TINYINT = 1,
-    @UnitNumberPattern NVARCHAR(100) = N'{FLOOR}{UNIT}',
+    @UnitNamingType INT = 1401,
+    @UnitNumberPattern INT = 1701,
     @UnitLetterStart CHAR(1) = NULL,
     @UnitLetterEnd CHAR(1) = NULL,
     @IsUnitNumberUnique BIT = 1,
@@ -12380,20 +12459,20 @@ BEGIN
 
     BEGIN TRY
 
-        IF @BuildingId <= 0
-           OR @BasementFloorCount < 0
-           OR @GroundFloorCount < 0
-           OR @AboveGroundFloorCount < 0
-           OR @StaircaseCount < 0
-           OR @ElevatorCount < 0
-           OR @DefaultUnitsPerFloor < 0
-           OR @FloorNamingType NOT IN (1,2,3)
-           OR @UnitNamingType NOT IN (1,2,3)
-        BEGIN
-            SET @ResultCode = 400;
-            SET @ResultMessage = N'Invalid configuration data.';
-            RETURN;
-        END;
+        --IF @BuildingId <= 0
+        --   OR @BasementFloorCount < 0
+        --   OR @GroundFloorCount < 0
+        --   OR @AboveGroundFloorCount < 0
+        --   OR @StaircaseCount < 0
+        --   OR @ElevatorCount < 0
+        --   OR @DefaultUnitsPerFloor < 0
+        --   OR @FloorNamingType NOT IN (1,2,3)
+        --   OR @UnitNamingType NOT IN (1,2,3)
+        --BEGIN
+        --    SET @ResultCode = 400;
+        --    SET @ResultMessage = N'Invalid configuration data.';
+        --    RETURN;
+        --END;
 
         IF NOT EXISTS
         (
@@ -12473,10 +12552,6 @@ BEGIN
         SET @ResultCode = 201;
         SET @ResultMessage = N'Configuration created successfully.';
 
-        SELECT *
-        FROM dbo.BuildingConfigurations
-        WHERE BuildingConfigurationId = @NewId;
-
     END TRY
     BEGIN CATCH
         SET @ResultCode = 500;
@@ -12484,12 +12559,12 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_Update]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingConfigurations_Update]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-CREATE   PROCEDURE [dbo].[BuildingConfigurations_Update]
+CREATE PROCEDURE [dbo].[BuildingConfigurations_Update]
 (
     @BuildingConfigurationId BIGINT,
     @BasementFloorCount INT,
@@ -12498,10 +12573,10 @@ CREATE   PROCEDURE [dbo].[BuildingConfigurations_Update]
     @StaircaseCount INT,
     @ElevatorCount INT,
     @DefaultUnitsPerFloor INT,
-    @FloorNamingType TINYINT,
+    @FloorNamingType INT,
     @FloorNumberStart INT,
-    @UnitNamingType TINYINT,
-    @UnitNumberPattern NVARCHAR(100),
+    @UnitNamingType INT,
+    @UnitNumberPattern INT,
     @UnitLetterStart CHAR(1) = NULL,
     @UnitLetterEnd CHAR(1) = NULL,
     @IsUnitNumberUnique BIT,
@@ -12517,20 +12592,20 @@ BEGIN
 
     BEGIN TRY
 
-        IF @BuildingConfigurationId <= 0
-           OR @BasementFloorCount < 0
-           OR @GroundFloorCount < 0
-           OR @AboveGroundFloorCount < 0
-           OR @StaircaseCount < 0
-           OR @ElevatorCount < 0
-           OR @DefaultUnitsPerFloor < 0
-           OR @FloorNamingType NOT IN (1,2,3)
-           OR @UnitNamingType NOT IN (1,2,3)
-        BEGIN
-            SET @ResultCode = 400;
-            SET @ResultMessage = N'Invalid configuration data.';
-            RETURN;
-        END;
+        --IF @BuildingConfigurationId <= 0
+        --   OR @BasementFloorCount < 0
+        --   OR @GroundFloorCount < 0
+        --   OR @AboveGroundFloorCount < 0
+        --   OR @StaircaseCount < 0
+        --   OR @ElevatorCount < 0
+        --   OR @DefaultUnitsPerFloor < 0
+        --   OR @FloorNamingType NOT IN (1,2,3)
+        --   OR @UnitNamingType NOT IN (1,2,3)
+        --BEGIN
+        --    SET @ResultCode = 400;
+        --    SET @ResultMessage = N'Invalid configuration data.';
+        --    RETURN;
+        --END;
 
         IF NOT EXISTS
         (
@@ -12569,9 +12644,6 @@ BEGIN
         SET @ResultCode = 200;
         SET @ResultMessage = N'Configuration updated successfully.';
 
-        SELECT *
-        FROM dbo.BuildingConfigurations
-        WHERE BuildingConfigurationId = @BuildingConfigurationId;
 
     END TRY
     BEGIN CATCH
@@ -12580,12 +12652,931 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloors_BulkSave]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingElevators_Active]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-CREATE   PROCEDURE [dbo].[BuildingFloors_BulkSave]
+CREATE PROCEDURE [dbo].[BuildingElevators_Active]
+    @BuildingElevatorId BIGINT,
+    @BuildingId BIGINT,
+    @IsActive BIT,
+    @UserId INT,
+    @ResultCode INT OUTPUT
+AS
+BEGIN
+    SET NOCOUNT ON;
+    SET XACT_ABORT ON;
+
+    IF NOT EXISTS
+    (
+        SELECT 1 FROM dbo.BuildingElevators
+        WHERE BuildingElevatorId = @BuildingElevatorId
+          AND BuildingId = @BuildingId
+          AND IsDeleted = 0
+    )
+    BEGIN
+        SET @ResultCode = 404;
+        RETURN;
+    END;
+
+    BEGIN TRY
+        BEGIN TRANSACTION;
+
+        UPDATE dbo.BuildingElevators
+        SET IsActive = @IsActive,
+            UpdatedAt = GETDATE(),
+            UserUpdater = @UserId
+        WHERE BuildingElevatorId = @BuildingElevatorId
+          AND BuildingId = @BuildingId
+          AND IsDeleted = 0;
+
+        IF @IsActive = 0
+        BEGIN
+            UPDATE dbo.BuildingFloorElevators
+            SET IsActive = 0
+            WHERE BuildingElevatorId = @BuildingElevatorId;
+
+            UPDATE dbo.BuildingStaircaseElevators
+            SET IsActive = 0
+            WHERE BuildingElevatorId = @BuildingElevatorId;
+        END;
+
+        COMMIT TRANSACTION;
+        SET @ResultCode = 200;
+    END TRY
+    BEGIN CATCH
+        IF @@TRANCOUNT > 0 ROLLBACK TRANSACTION;
+        SET @ResultCode = 500;
+    END CATCH;
+END;
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingElevators_BulkSave]    Script Date: 12/1/2026 3:48:45 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE PROCEDURE [dbo].[BuildingElevators_BulkSave]
+    @Items dbo.BuildingElevatorBulkSaveType READONLY,
+    @CurrentUserId INT,
+    @ResultCode INT OUTPUT
+AS
+BEGIN
+    SET NOCOUNT ON;
+    SET XACT_ABORT ON;
+
+    SET @ResultCode = 400;
+
+    IF NOT EXISTS (SELECT 1 FROM @Items)
+        RETURN;
+
+    IF EXISTS
+    (
+        SELECT BuildingId, ElevatorCode
+        FROM @Items
+        GROUP BY BuildingId, ElevatorCode
+        HAVING COUNT(*) > 1
+    )
+        RETURN;
+
+    IF EXISTS
+    (
+        SELECT 1
+        FROM @Items i
+        LEFT JOIN dbo.Buildings b ON b.BuildingId = i.BuildingId
+        WHERE b.BuildingId IS NULL
+           OR NULLIF(LTRIM(RTRIM(i.ElevatorCode)), '') IS NULL
+           OR NULLIF(LTRIM(RTRIM(i.ElevatorName)), '') IS NULL
+           OR i.ElevatorType NOT BETWEEN 1 AND 7
+           OR (i.Capacity IS NOT NULL AND i.Capacity <= 0)
+           OR (i.MaxWeight IS NOT NULL AND i.MaxWeight <= 0)
+           OR i.DisplayOrder <= 0
+    )
+        RETURN;
+
+    IF EXISTS
+    (
+        SELECT 1
+        FROM @Items i
+        JOIN dbo.BuildingElevators e
+          ON e.BuildingId = i.BuildingId
+         AND e.ElevatorCode = i.ElevatorCode
+         AND e.IsDeleted = 0
+         AND ISNULL(i.BuildingElevatorId, 0) <> e.BuildingElevatorId
+    )
+    BEGIN
+        SET @ResultCode = 409;
+        RETURN;
+    END;
+
+    IF EXISTS
+    (
+        SELECT 1
+        FROM @Items i
+        WHERE ISNULL(i.BuildingElevatorId, 0) > 0
+          AND NOT EXISTS
+          (
+              SELECT 1 FROM dbo.BuildingElevators e
+              WHERE e.BuildingElevatorId = i.BuildingElevatorId
+                AND e.BuildingId = i.BuildingId
+                AND e.IsDeleted = 0
+          )
+    )
+    BEGIN
+        SET @ResultCode = 404;
+        RETURN;
+    END;
+
+    BEGIN TRY
+        BEGIN TRANSACTION;
+
+        UPDATE e
+        SET e.ElevatorCode = i.ElevatorCode,
+            e.ElevatorName = i.ElevatorName,
+            e.ElevatorNameEn = i.ElevatorNameEn,
+            e.ElevatorType = i.ElevatorType,
+            e.Capacity = i.Capacity,
+            e.MaxWeight = i.MaxWeight,
+            e.IsService = i.IsService,
+            e.IsEmergency = i.IsEmergency,
+            e.Description = i.Description,
+            e.DisplayOrder = i.DisplayOrder,
+            e.IsActive = i.IsActive,
+            e.UpdatedAt = GETDATE(),
+            e.UserUpdater = @CurrentUserId
+        FROM dbo.BuildingElevators e
+        JOIN @Items i ON i.BuildingElevatorId = e.BuildingElevatorId
+        WHERE ISNULL(i.BuildingElevatorId, 0) > 0;
+
+        INSERT INTO dbo.BuildingElevators
+        (
+            BuildingId, ElevatorCode, ElevatorName, ElevatorNameEn,
+            ElevatorType, Capacity, MaxWeight, IsService, IsEmergency,
+            Description, DisplayOrder, IsActive, IsDeleted,
+            CreatedAt, UserCreater
+        )
+        SELECT
+            BuildingId, ElevatorCode, ElevatorName, ElevatorNameEn,
+            ElevatorType, Capacity, MaxWeight, IsService, IsEmergency,
+            Description, DisplayOrder, IsActive, 0,
+            GETDATE(), @CurrentUserId
+        FROM @Items
+        WHERE ISNULL(BuildingElevatorId, 0) = 0;
+
+        UPDATE fe
+        SET fe.IsActive = 0
+        FROM dbo.BuildingFloorElevators fe
+        JOIN @Items i ON i.BuildingElevatorId = fe.BuildingElevatorId
+        WHERE i.IsActive = 0;
+
+        UPDATE se
+        SET se.IsActive = 0
+        FROM dbo.BuildingStaircaseElevators se
+        JOIN @Items i ON i.BuildingElevatorId = se.BuildingElevatorId
+        WHERE i.IsActive = 0;
+
+        COMMIT TRANSACTION;
+        SET @ResultCode = 200;
+    END TRY
+    BEGIN CATCH
+        IF @@TRANCOUNT > 0 ROLLBACK TRANSACTION;
+        SET @ResultCode = 500;
+    END CATCH;
+END;
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingElevators_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE PROCEDURE [dbo].[BuildingElevators_Delete]
+    @BuildingElevatorId BIGINT,
+    @BuildingId BIGINT,
+    @UserId INT,
+    @ResultCode INT OUTPUT
+AS
+BEGIN
+    SET NOCOUNT ON;
+    SET XACT_ABORT ON;
+
+    IF NOT EXISTS
+    (
+        SELECT 1 FROM dbo.BuildingElevators
+        WHERE BuildingElevatorId = @BuildingElevatorId
+          AND BuildingId = @BuildingId
+          AND IsDeleted = 0
+    )
+    BEGIN
+        SET @ResultCode = 404;
+        RETURN;
+    END;
+
+    BEGIN TRY
+        BEGIN TRANSACTION;
+
+        UPDATE dbo.BuildingElevators
+        SET IsDeleted = 1,
+            IsActive = 0,
+            UpdatedAt = GETDATE(),
+            UserUpdater = @UserId
+        WHERE BuildingElevatorId = @BuildingElevatorId
+          AND BuildingId = @BuildingId;
+
+        UPDATE dbo.BuildingFloorElevators
+        SET IsActive = 0
+        WHERE BuildingElevatorId = @BuildingElevatorId;
+
+        UPDATE dbo.BuildingStaircaseElevators
+        SET IsActive = 0
+        WHERE BuildingElevatorId = @BuildingElevatorId;
+
+        COMMIT TRANSACTION;
+        SET @ResultCode = 200;
+    END TRY
+    BEGIN CATCH
+        IF @@TRANCOUNT > 0 ROLLBACK TRANSACTION;
+        SET @ResultCode = 500;
+    END CATCH;
+END;
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingElevators_Get]    Script Date: 12/1/2026 3:48:45 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE PROCEDURE [dbo].[BuildingElevators_Get]
+    @BuildingId BIGINT,
+    @Search NVARCHAR(200) = NULL,
+    @ElevatorType INT = NULL,
+    @IsService BIT = NULL,
+    @IsEmergency BIT = NULL,
+    @IsActive BIT = NULL,
+    @IncludeDeleted BIT = 0,
+    @PageNumber INT = 1,
+    @PageSize INT = 50,
+    @ResultCode INT OUTPUT
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    IF @BuildingId <= 0 OR @PageNumber < 1
+       OR @PageSize < 1 OR @PageSize > 500
+    BEGIN
+        SET @ResultCode = 400;
+        RETURN;
+    END;
+
+    SELECT *
+    FROM dbo.BuildingElevators
+    WHERE BuildingId = @BuildingId
+      AND (@IncludeDeleted = 1 OR IsDeleted = 0)
+      AND (@ElevatorType IS NULL OR ElevatorType = @ElevatorType)
+      AND (@IsService IS NULL OR IsService = @IsService)
+      AND (@IsEmergency IS NULL OR IsEmergency = @IsEmergency)
+      AND (@IsActive IS NULL OR IsActive = @IsActive)
+      AND
+      (
+          @Search IS NULL
+          OR ElevatorCode LIKE N'%' + @Search + N'%'
+          OR ElevatorName LIKE N'%' + @Search + N'%'
+          OR ElevatorNameEn LIKE N'%' + @Search + N'%'
+      )
+    ORDER BY DisplayOrder, BuildingElevatorId
+    OFFSET (@PageNumber - 1) * @PageSize ROWS
+    FETCH NEXT @PageSize ROWS ONLY;
+
+    SET @ResultCode = 200;
+END;
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingElevators_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE PROCEDURE [dbo].[BuildingElevators_GetById]
+    @BuildingElevatorId BIGINT,
+    @BuildingId BIGINT,
+    @ResultCode INT OUTPUT
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    SELECT *
+    FROM dbo.BuildingElevators
+    WHERE BuildingElevatorId = @BuildingElevatorId
+      AND BuildingId = @BuildingId
+      AND IsDeleted = 0;
+
+    IF @@ROWCOUNT = 0
+        SET @ResultCode = 404;
+    ELSE
+        SET @ResultCode = 200;
+END;
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingElevators_Insert]    Script Date: 12/1/2026 3:48:45 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE PROCEDURE [dbo].[BuildingElevators_Insert]
+    @BuildingId BIGINT,
+    @ElevatorCode NVARCHAR(60),
+    @ElevatorName NVARCHAR(200),
+    @ElevatorNameEn NVARCHAR(200) = NULL,
+    @ElevatorType INT = 1601,
+    @Capacity INT = NULL,
+    @MaxWeight DECIMAL(10,2) = NULL,
+    @IsService BIT = 0,
+    @IsEmergency BIT = 0,
+    @Description NVARCHAR(1000) = NULL,
+    @DisplayOrder INT = 1,
+    @IsActive BIT = 1,
+    @UserId INT,
+    @ResultCode INT OUTPUT
+AS
+BEGIN
+    SET NOCOUNT ON;
+    SET XACT_ABORT ON;
+
+    SET @ResultCode = 400;
+
+    IF @BuildingId <= 0 OR NULLIF(LTRIM(RTRIM(@ElevatorCode)), '') IS NULL
+       OR NULLIF(LTRIM(RTRIM(@ElevatorName)), '') IS NULL
+       OR (@Capacity IS NOT NULL AND @Capacity <= 0)
+       OR (@MaxWeight IS NOT NULL AND @MaxWeight <= 0)
+       OR @DisplayOrder <= 0
+        RETURN;
+
+    IF NOT EXISTS
+    (
+        SELECT 1 FROM dbo.Buildings
+        WHERE BuildingId = @BuildingId
+    )
+    BEGIN
+        SET @ResultCode = 404;
+        RETURN;
+    END;
+
+    IF EXISTS
+    (
+        SELECT 1 FROM dbo.BuildingElevators
+        WHERE BuildingId = @BuildingId
+          AND ElevatorCode = @ElevatorCode
+          AND IsDeleted = 0
+    )
+    BEGIN
+        SET @ResultCode = 409;
+        RETURN;
+    END;
+
+    INSERT INTO dbo.BuildingElevators
+    (
+        BuildingId, ElevatorCode, ElevatorName, ElevatorNameEn,
+        ElevatorType, Capacity, MaxWeight, IsService, IsEmergency,
+        Description, DisplayOrder, IsActive, IsDeleted,
+        CreatedAt, UserCreater
+    )
+    VALUES
+    (
+        @BuildingId, @ElevatorCode, @ElevatorName, @ElevatorNameEn,
+        @ElevatorType, @Capacity, @MaxWeight, @IsService, @IsEmergency,
+        @Description, @DisplayOrder, @IsActive, 0,
+        GETDATE(), @UserId
+    );
+
+    SET @ResultCode = 200;
+
+END;
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingElevators_Update]    Script Date: 12/1/2026 3:48:45 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE PROCEDURE [dbo].[BuildingElevators_Update]
+    @BuildingElevatorId BIGINT,
+    @BuildingId BIGINT,
+    @ElevatorCode NVARCHAR(60),
+    @ElevatorName NVARCHAR(200),
+    @ElevatorNameEn NVARCHAR(200) = NULL,
+    @ElevatorType INT = 1601,
+    @Capacity INT = NULL,
+    @MaxWeight DECIMAL(10,2) = NULL,
+    @IsService BIT = 0,
+    @IsEmergency BIT = 0,
+    @Description NVARCHAR(1000) = NULL,
+    @DisplayOrder INT = 1,
+    @IsActive BIT = 1,
+    @UserId INT,
+    @ResultCode INT OUTPUT
+AS
+BEGIN
+    SET NOCOUNT ON;
+    SET XACT_ABORT ON;
+
+    SET @ResultCode = 400;
+
+    IF @BuildingElevatorId <= 0 OR @BuildingId <= 0
+       OR NULLIF(LTRIM(RTRIM(@ElevatorCode)), '') IS NULL
+       OR NULLIF(LTRIM(RTRIM(@ElevatorName)), '') IS NULL
+       OR (@Capacity IS NOT NULL AND @Capacity <= 0)
+       OR (@MaxWeight IS NOT NULL AND @MaxWeight <= 0)
+       OR @DisplayOrder <= 0
+        RETURN;
+
+    IF NOT EXISTS
+    (
+        SELECT 1 FROM dbo.BuildingElevators
+        WHERE BuildingElevatorId = @BuildingElevatorId
+          AND BuildingId = @BuildingId
+          AND IsDeleted = 0
+    )
+    BEGIN
+        SET @ResultCode = 404;
+        RETURN;
+    END;
+
+    IF EXISTS
+    (
+        SELECT 1 FROM dbo.BuildingElevators
+        WHERE BuildingId = @BuildingId
+          AND ElevatorCode = @ElevatorCode
+          AND BuildingElevatorId <> @BuildingElevatorId
+          AND IsDeleted = 0
+    )
+    BEGIN
+        SET @ResultCode = 409;
+        RETURN;
+    END;
+
+    BEGIN TRY
+        BEGIN TRANSACTION;
+
+        UPDATE dbo.BuildingElevators
+        SET ElevatorCode = @ElevatorCode,
+            ElevatorName = @ElevatorName,
+            ElevatorNameEn = @ElevatorNameEn,
+            ElevatorType = @ElevatorType,
+            Capacity = @Capacity,
+            MaxWeight = @MaxWeight,
+            IsService = @IsService,
+            IsEmergency = @IsEmergency,
+            Description = @Description,
+            DisplayOrder = @DisplayOrder,
+            IsActive = @IsActive,
+            UpdatedAt = GETDATE(),
+            UserUpdater = @UserId
+        WHERE BuildingElevatorId = @BuildingElevatorId
+          AND BuildingId = @BuildingId
+          AND IsDeleted = 0;
+
+        IF @IsActive = 0
+        BEGIN
+            UPDATE dbo.BuildingFloorElevators
+            SET IsActive = 0
+            WHERE BuildingElevatorId = @BuildingElevatorId;
+
+            UPDATE dbo.BuildingStaircaseElevators
+            SET IsActive = 0
+            WHERE BuildingElevatorId = @BuildingElevatorId;
+        END;
+
+        COMMIT TRANSACTION;
+
+        SET @ResultCode = 200;
+
+
+    END TRY
+    BEGIN CATCH
+        IF @@TRANCOUNT > 0 ROLLBACK TRANSACTION;
+        SET @ResultCode = 500;
+    END CATCH;
+END;
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingFloorElevators_Active]    Script Date: 12/1/2026 3:48:45 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE   PROCEDURE [dbo].[BuildingFloorElevators_Active]
+    @BuildingFloorElevatorId BIGINT,
+    @BuildingId BIGINT,
+    @IsActive BIT,
+    @ResultCode INT OUTPUT
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    IF NOT EXISTS
+    (
+        SELECT 1 FROM dbo.BuildingFloorElevators
+        WHERE BuildingFloorElevatorId = @BuildingFloorElevatorId
+          AND BuildingId = @BuildingId
+    )
+    BEGIN
+        SET @ResultCode = 404;
+        RETURN;
+    END;
+
+    IF @IsActive = 1
+       AND
+       (
+           NOT EXISTS
+           (
+               SELECT 1
+               FROM dbo.BuildingFloorElevators fe
+               INNER JOIN dbo.BuildingFloors f
+                   ON f.BuildingFloorId = fe.BuildingFloorId
+                  AND f.BuildingId = fe.BuildingId
+               WHERE fe.BuildingFloorElevatorId = @BuildingFloorElevatorId
+                 AND f.IsActive = 1
+           )
+           OR NOT EXISTS
+           (
+               SELECT 1
+               FROM dbo.BuildingFloorElevators fe
+               INNER JOIN dbo.BuildingElevators e
+                   ON e.BuildingElevatorId = fe.BuildingElevatorId
+                  AND e.BuildingId = fe.BuildingId
+               WHERE fe.BuildingFloorElevatorId = @BuildingFloorElevatorId
+                 AND e.IsActive = 1
+                 AND e.IsDeleted = 0
+           )
+       )
+    BEGIN
+        SET @ResultCode = 409;
+        RETURN;
+    END;
+
+    UPDATE dbo.BuildingFloorElevators
+    SET IsActive = @IsActive
+    WHERE BuildingFloorElevatorId = @BuildingFloorElevatorId
+      AND BuildingId = @BuildingId;
+
+    SET @ResultCode = 200;
+END;
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingFloorElevators_BulkSave]    Script Date: 12/1/2026 3:48:45 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE   PROCEDURE [dbo].[BuildingFloorElevators_BulkSave]
+    @Items dbo.BuildingFloorElevatorBulkType READONLY,
+    @CurrentUserId INT,
+    @ResultCode INT OUTPUT
+AS
+BEGIN
+    SET NOCOUNT ON;
+    SET XACT_ABORT ON;
+
+    SET @ResultCode = 400;
+
+    IF NOT EXISTS (SELECT 1 FROM @Items)
+        RETURN;
+
+    IF EXISTS
+    (
+        SELECT BuildingFloorId, BuildingElevatorId
+        FROM @Items
+        GROUP BY BuildingFloorId, BuildingElevatorId
+        HAVING COUNT(*) > 1
+    )
+        RETURN;
+
+    IF EXISTS
+    (
+        SELECT 1
+        FROM @Items i
+        WHERE NOT EXISTS
+        (
+            SELECT 1 FROM dbo.BuildingFloors f
+            WHERE f.BuildingFloorId = i.BuildingFloorId
+              AND f.BuildingId = i.BuildingId
+        )
+        OR NOT EXISTS
+        (
+            SELECT 1 FROM dbo.BuildingElevators e
+            WHERE e.BuildingElevatorId = i.BuildingElevatorId
+              AND e.BuildingId = i.BuildingId
+              AND e.IsDeleted = 0
+        )
+    )
+    BEGIN
+        SET @ResultCode = 404;
+        RETURN;
+    END;
+
+    IF EXISTS
+    (
+        SELECT 1
+        FROM @Items i
+        JOIN dbo.BuildingFloorElevators fe
+          ON fe.BuildingFloorId = i.BuildingFloorId
+         AND fe.BuildingElevatorId = i.BuildingElevatorId
+        WHERE ISNULL(i.BuildingFloorElevatorId, 0) <> fe.BuildingFloorElevatorId
+    )
+    BEGIN
+        SET @ResultCode = 409;
+        RETURN;
+    END;
+
+    IF EXISTS
+    (
+        SELECT 1
+        FROM @Items i
+        WHERE ISNULL(i.BuildingFloorElevatorId, 0) > 0
+          AND NOT EXISTS
+          (
+              SELECT 1 FROM dbo.BuildingFloorElevators fe
+              WHERE fe.BuildingFloorElevatorId = i.BuildingFloorElevatorId
+                AND fe.BuildingId = i.BuildingId
+          )
+    )
+    BEGIN
+        SET @ResultCode = 404;
+        RETURN;
+    END;
+
+    BEGIN TRY
+        BEGIN TRANSACTION;
+
+        UPDATE fe
+        SET fe.BuildingFloorId = i.BuildingFloorId,
+            fe.BuildingElevatorId = i.BuildingElevatorId,
+            fe.IsActive = i.IsActive
+        FROM dbo.BuildingFloorElevators fe
+        INNER JOIN @Items i
+            ON i.BuildingFloorElevatorId = fe.BuildingFloorElevatorId
+        WHERE ISNULL(i.BuildingFloorElevatorId, 0) > 0;
+
+        INSERT INTO dbo.BuildingFloorElevators
+        (
+            BuildingId, BuildingFloorId, BuildingElevatorId,
+            IsActive, CreatedAt, UserCreater
+        )
+        SELECT
+            i.BuildingId, i.BuildingFloorId, i.BuildingElevatorId,
+            i.IsActive, GETDATE(), @CurrentUserId
+        FROM @Items i
+        WHERE ISNULL(i.BuildingFloorElevatorId, 0) = 0;
+
+        COMMIT TRANSACTION;
+        SET @ResultCode = 200;
+    END TRY
+    BEGIN CATCH
+        IF @@TRANCOUNT > 0 ROLLBACK TRANSACTION;
+        SET @ResultCode = 500;
+    END CATCH;
+END;
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingFloorElevators_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE   PROCEDURE [dbo].[BuildingFloorElevators_Delete]
+    @BuildingFloorElevatorId BIGINT,
+    @BuildingId BIGINT,
+    @ResultCode INT OUTPUT
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    DELETE FROM dbo.BuildingFloorElevators
+    WHERE BuildingFloorElevatorId = @BuildingFloorElevatorId
+      AND BuildingId = @BuildingId;
+
+    SET @ResultCode =
+        CASE WHEN @@ROWCOUNT = 0 THEN 404 ELSE 200 END;
+END;
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingFloorElevators_Get]    Script Date: 12/1/2026 3:48:45 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE   PROCEDURE [dbo].[BuildingFloorElevators_Get]
+    @BuildingId BIGINT,
+    @BuildingFloorId BIGINT = NULL,
+    @BuildingElevatorId BIGINT = NULL,
+    @IsActive BIT = NULL,
+    @PageNumber INT = 1,
+    @PageSize INT = 50,
+    @ResultCode INT OUTPUT
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    IF @BuildingId <= 0 OR @PageNumber < 1
+       OR @PageSize < 1 OR @PageSize > 500
+    BEGIN
+        SET @ResultCode = 400;
+        RETURN;
+    END;
+
+    SELECT
+        fe.*,
+        f.FloorNumber,
+        f.FloorCode,
+        f.FloorName,
+        e.ElevatorCode,
+        e.ElevatorName,
+        e.ElevatorType
+    FROM dbo.BuildingFloorElevators fe
+    INNER JOIN dbo.BuildingFloors f
+        ON f.BuildingFloorId = fe.BuildingFloorId
+       AND f.BuildingId = fe.BuildingId
+    INNER JOIN dbo.BuildingElevators e
+        ON e.BuildingElevatorId = fe.BuildingElevatorId
+       AND e.BuildingId = fe.BuildingId
+    WHERE fe.BuildingId = @BuildingId
+      AND (@BuildingFloorId IS NULL OR fe.BuildingFloorId = @BuildingFloorId)
+      AND (@BuildingElevatorId IS NULL OR fe.BuildingElevatorId = @BuildingElevatorId)
+      AND (@IsActive IS NULL OR fe.IsActive = @IsActive)
+    ORDER BY f.FloorNumber, e.DisplayOrder, e.BuildingElevatorId
+    OFFSET (@PageNumber - 1) * @PageSize ROWS
+    FETCH NEXT @PageSize ROWS ONLY;
+
+    SET @ResultCode = 200;
+END;
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingFloorElevators_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE   PROCEDURE [dbo].[BuildingFloorElevators_GetById]
+    @BuildingFloorElevatorId BIGINT,
+    @BuildingId BIGINT,
+    @ResultCode INT OUTPUT
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    SELECT *
+    FROM dbo.BuildingFloorElevators
+    WHERE BuildingFloorElevatorId = @BuildingFloorElevatorId
+      AND BuildingId = @BuildingId;
+
+    SET @ResultCode =
+        CASE WHEN @@ROWCOUNT = 0 THEN 404 ELSE 200 END;
+END;
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingFloorElevators_Insert]    Script Date: 12/1/2026 3:48:45 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE   PROCEDURE [dbo].[BuildingFloorElevators_Insert]
+    @BuildingId BIGINT,
+    @BuildingFloorId BIGINT,
+    @BuildingElevatorId BIGINT,
+    @IsActive BIT = 1,
+    @UserId INT,
+    @ResultCode INT OUTPUT
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    SET @ResultCode = 400;
+
+    IF @BuildingId <= 0 OR @BuildingFloorId <= 0
+       OR @BuildingElevatorId <= 0
+        RETURN;
+
+    IF NOT EXISTS
+    (
+        SELECT 1 FROM dbo.BuildingFloors
+        WHERE BuildingFloorId = @BuildingFloorId
+          AND BuildingId = @BuildingId
+          AND IsActive = 1
+    )
+    OR NOT EXISTS
+    (
+        SELECT 1 FROM dbo.BuildingElevators
+        WHERE BuildingElevatorId = @BuildingElevatorId
+          AND BuildingId = @BuildingId
+          AND IsActive = 1
+          AND IsDeleted = 0
+    )
+    BEGIN
+        SET @ResultCode = 404;
+        RETURN;
+    END;
+
+    IF EXISTS
+    (
+        SELECT 1 FROM dbo.BuildingFloorElevators
+        WHERE BuildingFloorId = @BuildingFloorId
+          AND BuildingElevatorId = @BuildingElevatorId
+    )
+    BEGIN
+        SET @ResultCode = 409;
+        RETURN;
+    END;
+
+    INSERT INTO dbo.BuildingFloorElevators
+    (
+        BuildingId, BuildingFloorId, BuildingElevatorId,
+        IsActive, CreatedAt, UserCreater
+    )
+    VALUES
+    (
+        @BuildingId, @BuildingFloorId, @BuildingElevatorId,
+        @IsActive, GETDATE(), @UserId
+    );
+
+    SET @ResultCode = 200;
+
+    SELECT *
+    FROM dbo.BuildingFloorElevators
+    WHERE BuildingFloorElevatorId = SCOPE_IDENTITY();
+END;
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingFloorElevators_Update]    Script Date: 12/1/2026 3:48:45 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE   PROCEDURE [dbo].[BuildingFloorElevators_Update]
+    @BuildingFloorElevatorId BIGINT,
+    @BuildingId BIGINT,
+    @BuildingFloorId BIGINT,
+    @BuildingElevatorId BIGINT,
+    @IsActive BIT,
+    @ResultCode INT OUTPUT
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    SET @ResultCode = 400;
+
+    IF @BuildingFloorElevatorId <= 0 OR @BuildingId <= 0
+       OR @BuildingFloorId <= 0 OR @BuildingElevatorId <= 0
+        RETURN;
+
+    IF NOT EXISTS
+    (
+        SELECT 1 FROM dbo.BuildingFloorElevators
+        WHERE BuildingFloorElevatorId = @BuildingFloorElevatorId
+          AND BuildingId = @BuildingId
+    )
+    BEGIN
+        SET @ResultCode = 404;
+        RETURN;
+    END;
+
+    IF NOT EXISTS
+    (
+        SELECT 1 FROM dbo.BuildingFloors
+        WHERE BuildingFloorId = @BuildingFloorId
+          AND BuildingId = @BuildingId
+    )
+    OR NOT EXISTS
+    (
+        SELECT 1 FROM dbo.BuildingElevators
+        WHERE BuildingElevatorId = @BuildingElevatorId
+          AND BuildingId = @BuildingId
+          AND IsDeleted = 0
+    )
+    BEGIN
+        SET @ResultCode = 404;
+        RETURN;
+    END;
+
+    IF EXISTS
+    (
+        SELECT 1 FROM dbo.BuildingFloorElevators
+        WHERE BuildingFloorId = @BuildingFloorId
+          AND BuildingElevatorId = @BuildingElevatorId
+          AND BuildingFloorElevatorId <> @BuildingFloorElevatorId
+    )
+    BEGIN
+        SET @ResultCode = 409;
+        RETURN;
+    END;
+
+    UPDATE dbo.BuildingFloorElevators
+    SET BuildingFloorId = @BuildingFloorId,
+        BuildingElevatorId = @BuildingElevatorId,
+        IsActive = @IsActive
+    WHERE BuildingFloorElevatorId = @BuildingFloorElevatorId
+      AND BuildingId = @BuildingId;
+
+    SET @ResultCode = 200;
+
+    SELECT *
+    FROM dbo.BuildingFloorElevators
+    WHERE BuildingFloorElevatorId = @BuildingFloorElevatorId;
+END;
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingFloors_BulkSave]    Script Date: 12/1/2026 3:48:45 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE PROCEDURE [dbo].[BuildingFloors_BulkSave]
 (
     @Items dbo.BuildingFloorBulkSaveType READONLY,
     @UserId INT = NULL,
@@ -12696,6 +13687,7 @@ BEGIN
         UPDATE f
         SET FloorNumber = i.FloorNumber,
             FloorCode = i.FloorCode,
+            FloorType = i.FloorType,
             FloorName = i.FloorName,
             FloorNameEn = i.FloorNameEn,
             MaxUnits = i.MaxUnits,
@@ -12710,12 +13702,12 @@ BEGIN
 
         INSERT INTO dbo.BuildingFloors
         (
-            BuildingId, FloorNumber, FloorCode,
+            BuildingId, FloorNumber, FloorCode,FloorType,
             FloorName, FloorNameEn, MaxUnits,
             IsActive, CreatedAt, UserCreater
         )
         SELECT
-            i.BuildingId, i.FloorNumber, i.FloorCode,
+            i.BuildingId, i.FloorNumber, i.FloorCode,i.FloorType,
             i.FloorName, i.FloorNameEn, i.MaxUnits,
             i.IsActive, GETDATE(), @UserId
         FROM @Items i
@@ -12726,13 +13718,6 @@ BEGIN
         SET @ResultCode = 200;
         SET @ResultMessage = N'Floors saved successfully.';
 
-        SELECT f.*
-        FROM dbo.BuildingFloors f
-        INNER JOIN @Items i
-          ON (i.BuildingFloorId > 0 AND f.BuildingFloorId = i.BuildingFloorId)
-          OR (i.BuildingFloorId = 0
-              AND f.BuildingId = i.BuildingId
-              AND f.FloorNumber = i.FloorNumber);
     END TRY
     BEGIN CATCH
         IF @@TRANCOUNT > 0 ROLLBACK;
@@ -12741,12 +13726,12 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloors_Delete]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloors_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-CREATE   PROCEDURE [dbo].[BuildingFloors_Delete]
+CREATE PROCEDURE [dbo].[BuildingFloors_Delete]
 (
     @BuildingFloorId BIGINT,
     @ResultCode INT OUTPUT,
@@ -12808,12 +13793,12 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloors_Get]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloors_Get]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-CREATE   PROCEDURE [dbo].[BuildingFloors_Get]
+CREATE PROCEDURE [dbo].[BuildingFloors_Get]
 (
     @BuildingId BIGINT = NULL,
     @IsActive BIT = NULL,
@@ -12839,12 +13824,12 @@ BEGIN
     SET @ResultMessage = N'Floors retrieved successfully.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloors_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloors_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-CREATE   PROCEDURE [dbo].[BuildingFloors_GetById]
+CREATE PROCEDURE [dbo].[BuildingFloors_GetById]
 (
     @BuildingFloorId BIGINT,
     @ResultCode INT OUTPUT,
@@ -12885,15 +13870,16 @@ BEGIN
     SET @ResultMessage = N'Floor retrieved successfully.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloors_Insert]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloors_Insert]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-CREATE   PROCEDURE [dbo].[BuildingFloors_Insert]
+CREATE PROCEDURE [dbo].[BuildingFloors_Insert]
 (
     @BuildingId BIGINT,
     @FloorNumber INT,
+    @FloorType INT,
     @FloorCode NVARCHAR(40),
     @FloorName NVARCHAR(200),
     @FloorNameEn NVARCHAR(200) = NULL,
@@ -12942,13 +13928,13 @@ BEGIN
 
         INSERT INTO dbo.BuildingFloors
         (
-            BuildingId, FloorNumber, FloorCode,
+            BuildingId, FloorNumber, FloorCode,FloorType,
             FloorName, FloorNameEn, MaxUnits,
             IsActive, CreatedAt, UserCreater
         )
         VALUES
         (
-            @BuildingId, @FloorNumber, @FloorCode,
+            @BuildingId, @FloorNumber, @FloorCode,@FloorType,
             @FloorName, @FloorNameEn, @MaxUnits,
             1, GETDATE(), @UserId
         );
@@ -12958,9 +13944,6 @@ BEGIN
         SET @ResultCode = 201;
         SET @ResultMessage = N'Floor created successfully.';
 
-        SELECT *
-        FROM dbo.BuildingFloors
-        WHERE BuildingFloorId = @NewId;
     END TRY
     BEGIN CATCH
         SET @ResultCode = 500;
@@ -12968,12 +13951,12 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloors_SetActive]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloors_SetActive]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-CREATE   PROCEDURE [dbo].[BuildingFloors_SetActive]
+CREATE PROCEDURE [dbo].[BuildingFloors_SetActive]
 (
     @BuildingFloorId BIGINT,
     @IsActive BIT,
@@ -13019,14 +14002,15 @@ BEGIN
     SET @ResultMessage = N'Floor status updated successfully.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloors_Update]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloors_Update]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-CREATE   PROCEDURE [dbo].[BuildingFloors_Update]
+CREATE PROCEDURE [dbo].[BuildingFloors_Update]
 (
     @BuildingFloorId BIGINT,
+    @FloorType INT,
     @FloorNumber INT,
     @FloorCode NVARCHAR(40),
     @FloorName NVARCHAR(200),
@@ -13094,6 +14078,7 @@ BEGIN
 
         UPDATE dbo.BuildingFloors
         SET FloorNumber = @FloorNumber,
+            FloorType = @FloorType,
             FloorCode = @FloorCode,
             FloorName = @FloorName,
             FloorNameEn = @FloorNameEn,
@@ -13105,9 +14090,6 @@ BEGIN
         SET @ResultCode = 200;
         SET @ResultMessage = N'Floor updated successfully.';
 
-        SELECT *
-        FROM dbo.BuildingFloors
-        WHERE BuildingFloorId = @BuildingFloorId;
     END TRY
     BEGIN CATCH
         SET @ResultCode = 500;
@@ -13115,7 +14097,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_BulkSave]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_BulkSave]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -13256,7 +14238,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_Delete]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -13325,7 +14307,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_Get]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_Get]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -13366,7 +14348,7 @@ BEGIN
     SET @ResultMessage = N'Relationships retrieved successfully.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -13406,7 +14388,7 @@ BEGIN
     SET @ResultMessage = N'Relationship retrieved successfully.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_Insert]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_Insert]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -13490,7 +14472,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_SetActive]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_SetActive]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -13549,7 +14531,7 @@ BEGIN
     SET @ResultMessage = N'Relationship status updated successfully.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_Update]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingFloorStaircases_Update]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -13624,7 +14606,7 @@ BEGIN
     SET @ResultMessage = N'Relationship updated successfully.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Buildings_BulkSave]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Buildings_BulkSave]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -13868,7 +14850,7 @@ BEGIN
     END CATCH;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Buildings_GetByOrgId]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Buildings_GetByOrgId]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -13937,7 +14919,7 @@ BEGIN
     SET @ResultMessage = N'اطلاعات ساختمان‌های سازمان با موفقیت دریافت شد.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingsAdd]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingsAdd]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -14056,7 +15038,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingsDel]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingsDel]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -14147,7 +15129,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingsEdit]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingsEdit]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -14277,7 +15259,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingsGet]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingsGet]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -14390,12 +15372,356 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingStaircases_BulkSave]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingStaircaseElevators_Active]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-CREATE   PROCEDURE [dbo].[BuildingStaircases_BulkSave]
+CREATE   PROCEDURE [dbo].[BuildingStaircaseElevators_Active]
+    @BuildingStaircaseElevatorId BIGINT,
+    @BuildingId BIGINT,
+    @IsActive BIT,
+    @ResultCode INT OUTPUT
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    IF NOT EXISTS
+    (
+        SELECT 1 FROM dbo.BuildingStaircaseElevators
+        WHERE BuildingStaircaseElevatorId = @BuildingStaircaseElevatorId
+          AND BuildingId = @BuildingId
+    )
+    BEGIN
+        SET @ResultCode = 404;
+        RETURN;
+    END;
+
+    IF @IsActive = 1
+       AND NOT EXISTS
+       (
+           SELECT 1
+           FROM dbo.BuildingStaircaseElevators se
+           INNER JOIN dbo.BuildingStaircases s
+               ON s.BuildingStaircaseId = se.BuildingStaircaseId
+              AND s.BuildingId = se.BuildingId
+           INNER JOIN dbo.BuildingElevators e
+               ON e.BuildingElevatorId = se.BuildingElevatorId
+              AND e.BuildingId = se.BuildingId
+           WHERE se.BuildingStaircaseElevatorId = @BuildingStaircaseElevatorId
+             AND s.IsActive = 1
+             AND e.IsActive = 1
+             AND e.IsDeleted = 0
+       )
+    BEGIN
+        SET @ResultCode = 409;
+        RETURN;
+    END;
+
+    UPDATE dbo.BuildingStaircaseElevators
+    SET IsActive = @IsActive
+    WHERE BuildingStaircaseElevatorId = @BuildingStaircaseElevatorId
+      AND BuildingId = @BuildingId;
+
+    SET @ResultCode = 200;
+END;
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingStaircaseElevators_BulkSave]    Script Date: 12/1/2026 3:48:45 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE   PROCEDURE [dbo].[BuildingStaircaseElevators_BulkSave]
+    @Items dbo.BuildingStaircaseElevatorBulkType READONLY,
+    @CurrentUserId INT,
+    @ResultCode INT OUTPUT
+AS
+BEGIN
+    SET NOCOUNT ON;
+    SET XACT_ABORT ON;
+
+    SET @ResultCode = 400;
+
+    IF NOT EXISTS (SELECT 1 FROM @Items)
+        RETURN;
+
+    IF EXISTS
+    (
+        SELECT BuildingStaircaseId, BuildingElevatorId
+        FROM @Items
+        GROUP BY BuildingStaircaseId, BuildingElevatorId
+        HAVING COUNT(*) > 1
+    )
+        RETURN;
+
+    IF EXISTS
+    (
+        SELECT 1
+        FROM @Items i
+        WHERE NOT EXISTS
+        (
+            SELECT 1 FROM dbo.BuildingStaircases s
+            WHERE s.BuildingStaircaseId = i.BuildingStaircaseId
+              AND s.BuildingId = i.BuildingId
+              AND s.IsDeleted = 0
+        )
+        OR NOT EXISTS
+        (
+            SELECT 1 FROM dbo.BuildingElevators e
+            WHERE e.BuildingElevatorId = i.BuildingElevatorId
+              AND e.BuildingId = i.BuildingId
+              AND e.IsDeleted = 0
+        )
+    )
+    BEGIN
+        SET @ResultCode = 404;
+        RETURN;
+    END;
+
+    IF EXISTS
+    (
+        SELECT 1
+        FROM @Items i
+        JOIN dbo.BuildingStaircaseElevators se
+          ON se.BuildingStaircaseId = i.BuildingStaircaseId
+         AND se.BuildingElevatorId = i.BuildingElevatorId
+        WHERE ISNULL(i.BuildingStaircaseElevatorId, 0)
+              <> se.BuildingStaircaseElevatorId
+    )
+    BEGIN
+        SET @ResultCode = 409;
+        RETURN;
+    END;
+
+    IF EXISTS
+    (
+        SELECT 1
+        FROM @Items i
+        WHERE ISNULL(i.BuildingStaircaseElevatorId, 0) > 0
+          AND NOT EXISTS
+          (
+              SELECT 1 FROM dbo.BuildingStaircaseElevators se
+              WHERE se.BuildingStaircaseElevatorId =
+                    i.BuildingStaircaseElevatorId
+                AND se.BuildingId = i.BuildingId
+          )
+    )
+    BEGIN
+        SET @ResultCode = 404;
+        RETURN;
+    END;
+
+    BEGIN TRY
+        BEGIN TRANSACTION;
+
+        UPDATE se
+        SET se.BuildingStaircaseId = i.BuildingStaircaseId,
+            se.BuildingElevatorId = i.BuildingElevatorId,
+            se.IsActive = i.IsActive
+        FROM dbo.BuildingStaircaseElevators se
+        INNER JOIN @Items i
+            ON i.BuildingStaircaseElevatorId =
+               se.BuildingStaircaseElevatorId
+        WHERE ISNULL(i.BuildingStaircaseElevatorId, 0) > 0;
+
+        INSERT INTO dbo.BuildingStaircaseElevators
+        (
+            BuildingId, BuildingStaircaseId, BuildingElevatorId,
+            IsActive, CreatedAt, UserCreater
+        )
+        SELECT
+            i.BuildingId, i.BuildingStaircaseId, i.BuildingElevatorId,
+            i.IsActive, GETDATE(), @CurrentUserId
+        FROM @Items i
+        WHERE ISNULL(i.BuildingStaircaseElevatorId, 0) = 0;
+
+        COMMIT TRANSACTION;
+        SET @ResultCode = 200;
+    END TRY
+    BEGIN CATCH
+        IF @@TRANCOUNT > 0 ROLLBACK TRANSACTION;
+        SET @ResultCode = 500;
+    END CATCH;
+END;
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingStaircaseElevators_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE   PROCEDURE [dbo].[BuildingStaircaseElevators_Delete]
+    @BuildingStaircaseElevatorId BIGINT,
+    @BuildingId BIGINT,
+    @ResultCode INT OUTPUT
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    DELETE FROM dbo.BuildingStaircaseElevators
+    WHERE BuildingStaircaseElevatorId = @BuildingStaircaseElevatorId
+      AND BuildingId = @BuildingId;
+
+    SET @ResultCode =
+        CASE WHEN @@ROWCOUNT = 0 THEN 404 ELSE 200 END;
+END;
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingStaircaseElevators_Get]    Script Date: 12/1/2026 3:48:45 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE   PROCEDURE [dbo].[BuildingStaircaseElevators_Get]
+    @BuildingId BIGINT,
+    @BuildingStaircaseId BIGINT = NULL,
+    @BuildingElevatorId BIGINT = NULL,
+    @IsActive BIT = NULL,
+    @PageNumber INT = 1,
+    @PageSize INT = 50,
+    @ResultCode INT OUTPUT
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    IF @BuildingId <= 0 OR @PageNumber < 1
+       OR @PageSize < 1 OR @PageSize > 500
+    BEGIN
+        SET @ResultCode = 400;
+        RETURN;
+    END;
+
+    SELECT
+        se.*,
+        s.StaircaseCode,
+        s.StaircaseName,
+        e.ElevatorCode,
+        e.ElevatorName,
+        e.ElevatorType
+    FROM dbo.BuildingStaircaseElevators se
+    INNER JOIN dbo.BuildingStaircases s
+        ON s.BuildingStaircaseId = se.BuildingStaircaseId
+       AND s.BuildingId = se.BuildingId
+    INNER JOIN dbo.BuildingElevators e
+        ON e.BuildingElevatorId = se.BuildingElevatorId
+       AND e.BuildingId = se.BuildingId
+    WHERE se.BuildingId = @BuildingId
+      AND (@BuildingStaircaseId IS NULL
+           OR se.BuildingStaircaseId = @BuildingStaircaseId)
+      AND (@BuildingElevatorId IS NULL
+           OR se.BuildingElevatorId = @BuildingElevatorId)
+      AND (@IsActive IS NULL OR se.IsActive = @IsActive)
+    ORDER BY s.DisplayOrder, e.DisplayOrder
+    OFFSET (@PageNumber - 1) * @PageSize ROWS
+    FETCH NEXT @PageSize ROWS ONLY;
+
+    SET @ResultCode = 200;
+END;
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingStaircaseElevators_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE   PROCEDURE [dbo].[BuildingStaircaseElevators_GetById]
+    @BuildingStaircaseElevatorId BIGINT,
+    @BuildingId BIGINT,
+    @ResultCode INT OUTPUT
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    SELECT *
+    FROM dbo.BuildingStaircaseElevators
+    WHERE BuildingStaircaseElevatorId = @BuildingStaircaseElevatorId
+      AND BuildingId = @BuildingId;
+
+    SET @ResultCode =
+        CASE WHEN @@ROWCOUNT = 0 THEN 404 ELSE 200 END;
+END;
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingStaircaseElevators_Update]    Script Date: 12/1/2026 3:48:45 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE   PROCEDURE [dbo].[BuildingStaircaseElevators_Update]
+    @BuildingStaircaseElevatorId BIGINT,
+    @BuildingId BIGINT,
+    @BuildingStaircaseId BIGINT,
+    @BuildingElevatorId BIGINT,
+    @IsActive BIT,
+    @ResultCode INT OUTPUT
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    SET @ResultCode = 400;
+
+    IF @BuildingStaircaseElevatorId <= 0 OR @BuildingId <= 0
+       OR @BuildingStaircaseId <= 0 OR @BuildingElevatorId <= 0
+        RETURN;
+
+    IF NOT EXISTS
+    (
+        SELECT 1 FROM dbo.BuildingStaircaseElevators
+        WHERE BuildingStaircaseElevatorId = @BuildingStaircaseElevatorId
+          AND BuildingId = @BuildingId
+    )
+    BEGIN
+        SET @ResultCode = 404;
+        RETURN;
+    END;
+
+    IF NOT EXISTS
+    (
+        SELECT 1 FROM dbo.BuildingStaircases
+        WHERE BuildingStaircaseId = @BuildingStaircaseId
+          AND BuildingId = @BuildingId
+          AND IsDeleted = 0
+    )
+    OR NOT EXISTS
+    (
+        SELECT 1 FROM dbo.BuildingElevators
+        WHERE BuildingElevatorId = @BuildingElevatorId
+          AND BuildingId = @BuildingId
+          AND IsDeleted = 0
+    )
+    BEGIN
+        SET @ResultCode = 404;
+        RETURN;
+    END;
+
+    IF EXISTS
+    (
+        SELECT 1 FROM dbo.BuildingStaircaseElevators
+        WHERE BuildingStaircaseId = @BuildingStaircaseId
+          AND BuildingElevatorId = @BuildingElevatorId
+          AND BuildingStaircaseElevatorId <> @BuildingStaircaseElevatorId
+    )
+    BEGIN
+        SET @ResultCode = 409;
+        RETURN;
+    END;
+
+    UPDATE dbo.BuildingStaircaseElevators
+    SET BuildingStaircaseId = @BuildingStaircaseId,
+        BuildingElevatorId = @BuildingElevatorId,
+        IsActive = @IsActive
+    WHERE BuildingStaircaseElevatorId = @BuildingStaircaseElevatorId
+      AND BuildingId = @BuildingId;
+
+    SET @ResultCode = 200;
+
+    SELECT *
+    FROM dbo.BuildingStaircaseElevators
+    WHERE BuildingStaircaseElevatorId = @BuildingStaircaseElevatorId;
+END;
+GO
+/****** Object:  StoredProcedure [dbo].[BuildingStaircases_BulkSave]    Script Date: 12/1/2026 3:48:45 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE PROCEDURE [dbo].[BuildingStaircases_BulkSave]
 (
     @Items dbo.BuildingStaircaseBulkSaveType READONLY,
     @UserId INT = NULL,
@@ -14422,7 +15748,6 @@ BEGIN
         (
             SELECT 1 FROM @Items
             WHERE BuildingId <= 0
-               OR StaircaseType NOT BETWEEN 1 AND 5
                OR DisplayOrder <= 0
                OR NULLIF(LTRIM(RTRIM(StaircaseCode)), N'') IS NULL
                OR NULLIF(LTRIM(RTRIM(StaircaseName)), N'') IS NULL
@@ -14544,14 +15869,6 @@ BEGIN
         SET @ResultCode = 200;
         SET @ResultMessage = N'Staircases saved successfully.';
 
-        SELECT s.*
-        FROM dbo.BuildingStaircases s
-        INNER JOIN @Items i
-          ON (i.BuildingStaircaseId > 0
-              AND s.BuildingStaircaseId = i.BuildingStaircaseId)
-          OR (i.BuildingStaircaseId = 0
-              AND s.BuildingId = i.BuildingId
-              AND s.StaircaseCode = i.StaircaseCode);
     END TRY
     BEGIN CATCH
         IF @@TRANCOUNT > 0 ROLLBACK;
@@ -14560,13 +15877,13 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingStaircases_Delete]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingStaircases_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
 
-CREATE   PROCEDURE [dbo].[BuildingStaircases_Delete]
+CREATE PROCEDURE [dbo].[BuildingStaircases_Delete]
 (
     @BuildingStaircaseId BIGINT,
     @UserId INT = NULL,
@@ -14636,17 +15953,17 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingStaircases_Get]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingStaircases_Get]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
 
-CREATE   PROCEDURE [dbo].[BuildingStaircases_Get]
+CREATE PROCEDURE [dbo].[BuildingStaircases_Get]
 (
     @BuildingId BIGINT = NULL,
     @IsActive BIT = NULL,
-    @StaircaseType TINYINT = NULL,
+    @StaircaseType INT = 1301,
     @ResultCode INT OUTPUT,
     @ResultMessage NVARCHAR(500) OUTPUT
 )
@@ -14666,12 +15983,12 @@ BEGIN
     SET @ResultMessage = N'Staircases retrieved successfully.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingStaircases_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingStaircases_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-CREATE   PROCEDURE [dbo].[BuildingStaircases_GetById]
+CREATE PROCEDURE [dbo].[BuildingStaircases_GetById]
 (
     @BuildingStaircaseId BIGINT,
     @ResultCode INT OUTPUT,
@@ -14697,18 +16014,18 @@ BEGIN
     SET @ResultMessage = N'Staircase retrieved successfully.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingStaircases_Insert]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingStaircases_Insert]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-CREATE   PROCEDURE [dbo].[BuildingStaircases_Insert]
+CREATE PROCEDURE [dbo].[BuildingStaircases_Insert]
 (
     @BuildingId BIGINT,
     @StaircaseCode NVARCHAR(60),
     @StaircaseName NVARCHAR(200),
     @StaircaseNameEn NVARCHAR(200) = NULL,
-    @StaircaseType TINYINT = 1,
+    @StaircaseType INT = 1301,
     @IsEmergency BIT = 0,
     @Description NVARCHAR(1000) = NULL,
     @DisplayOrder INT = 1,
@@ -14722,7 +16039,6 @@ BEGIN
 
     BEGIN TRY
         IF @BuildingId <= 0
-           OR @StaircaseType NOT BETWEEN 1 AND 5
            OR @DisplayOrder <= 0
            OR NULLIF(LTRIM(RTRIM(@StaircaseCode)), N'') IS NULL
            OR NULLIF(LTRIM(RTRIM(@StaircaseName)), N'') IS NULL
@@ -14777,9 +16093,6 @@ BEGIN
         SET @ResultCode = 201;
         SET @ResultMessage = N'Staircase created successfully.';
 
-        SELECT *
-        FROM dbo.BuildingStaircases
-        WHERE BuildingStaircaseId = @NewId;
     END TRY
     BEGIN CATCH
         SET @ResultCode = 500;
@@ -14787,12 +16100,12 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingStaircases_SetActive]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingStaircases_SetActive]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-CREATE   PROCEDURE [dbo].[BuildingStaircases_SetActive]
+CREATE PROCEDURE [dbo].[BuildingStaircases_SetActive]
 (
     @BuildingStaircaseId BIGINT,
     @IsActive BIT,
@@ -14842,18 +16155,18 @@ BEGIN
     SET @ResultMessage = N'Staircase status updated successfully.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[BuildingStaircases_Update]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[BuildingStaircases_Update]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
-CREATE   PROCEDURE [dbo].[BuildingStaircases_Update]
+CREATE PROCEDURE [dbo].[BuildingStaircases_Update]
 (
     @BuildingStaircaseId BIGINT,
     @StaircaseCode NVARCHAR(60),
     @StaircaseName NVARCHAR(200),
     @StaircaseNameEn NVARCHAR(200) = NULL,
-    @StaircaseType TINYINT,
+    @StaircaseType INT = 1301,
     @IsEmergency BIT,
     @Description NVARCHAR(1000) = NULL,
     @DisplayOrder INT,
@@ -14867,7 +16180,6 @@ BEGIN
 
     BEGIN TRY
         IF @BuildingStaircaseId <= 0
-           OR @StaircaseType NOT BETWEEN 1 AND 5
            OR @DisplayOrder <= 0
            OR NULLIF(LTRIM(RTRIM(@StaircaseCode)), N'') IS NULL
            OR NULLIF(LTRIM(RTRIM(@StaircaseName)), N'') IS NULL
@@ -14920,9 +16232,6 @@ BEGIN
         SET @ResultCode = 200;
         SET @ResultMessage = N'Staircase updated successfully.';
 
-        SELECT *
-        FROM dbo.BuildingStaircases
-        WHERE BuildingStaircaseId = @BuildingStaircaseId;
     END TRY
     BEGIN CATCH
         SET @ResultCode = 500;
@@ -14930,7 +16239,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsActive]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsActive]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -14972,7 +16281,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsAdd]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsAdd]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -15090,7 +16399,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsDel]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsDel]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -15132,7 +16441,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsEdit]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsEdit]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -15247,7 +16556,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsGet]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsGet]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -15293,7 +16602,7 @@ BEGIN
     FETCH NEXT @PageSize ROWS ONLY;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsGetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeAssignmentsGetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -15312,7 +16621,7 @@ BEGIN
       AND ISNULL(IsDeleted, 0) = 0;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeesActive]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeesActive]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -15374,7 +16683,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeesAdd]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeesAdd]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -15677,7 +16986,7 @@ BEGIN
     END CATCH;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeesDel]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeesDel]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -15742,7 +17051,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeesEdit]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeesEdit]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -15938,7 +17247,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeesGet]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeesGet]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -16006,7 +17315,7 @@ BEGIN
     FETCH NEXT @PageSize ROWS ONLY;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeesGetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeesGetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -16073,7 +17382,7 @@ BEGIN
     ORDER BY ea.StartDate DESC, ea.EmployeeAssignmentId DESC;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeTypeRolesAdd]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeTypeRolesAdd]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -16149,7 +17458,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeTypeRolesGet]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeTypeRolesGet]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -16183,7 +17492,7 @@ BEGIN
     ORDER BY et.LookupValueTitleFr,LookupValueTitleEn, r.RoleName;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeTypesActive]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeTypesActive]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -16225,7 +17534,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeTypesAdd]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeTypesAdd]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -16295,7 +17604,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeTypesDel]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeTypesDel]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -16360,7 +17669,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeTypesEdit]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeTypesEdit]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -16425,7 +17734,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeTypesGet]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeTypesGet]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -16466,7 +17775,7 @@ BEGIN
     FETCH NEXT @PageSize ROWS ONLY;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[EmployeeTypesGetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[EmployeeTypesGetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -16505,7 +17814,7 @@ BEGIN
       AND ISNULL(etr.IsDeleted, 0) = 0;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Enrollment_Class_Cancel]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Enrollment_Class_Cancel]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -16536,7 +17845,7 @@ BEGIN
     EXEC dbo.Enrollment_Class_GetById @EnrollmentId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Enrollment_Class_CheckCapacity]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Enrollment_Class_CheckCapacity]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -16572,7 +17881,7 @@ BEGIN
     GROUP BY s.ClassSessionId, cs.Capacity;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Enrollment_Class_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Enrollment_Class_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -16594,7 +17903,7 @@ BEGIN
     WHERE e.EnrollmentId = @EnrollmentId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Enrollment_Class_GetList]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Enrollment_Class_GetList]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -16623,7 +17932,7 @@ BEGIN
     ORDER BY e.RegisteredAt DESC;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Enrollment_Class_Register]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Enrollment_Class_Register]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -16719,7 +18028,7 @@ BEGIN
     EXEC dbo.Enrollment_Class_GetById @EnrollmentId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Enrollment_Class_SetPaymentStatus]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Enrollment_Class_SetPaymentStatus]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -16745,7 +18054,7 @@ BEGIN
     EXEC dbo.Enrollment_Class_GetById @EnrollmentId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Enrollment_Waitlist_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Enrollment_Waitlist_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -16767,7 +18076,7 @@ BEGIN
     WHERE w.WaitlistId = @WaitlistId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Enrollment_Waitlist_GetList]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Enrollment_Waitlist_GetList]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -16791,7 +18100,7 @@ BEGIN
     ORDER BY w.ClassSessionId, w.QueueNumber;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Enrollment_Waitlist_Join]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Enrollment_Waitlist_Join]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -16857,7 +18166,7 @@ BEGIN
     EXEC dbo.Enrollment_Waitlist_GetById @WaitlistId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Enrollment_Waitlist_UpdateStatus]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Enrollment_Waitlist_UpdateStatus]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -16891,7 +18200,7 @@ BEGIN
     EXEC dbo.Enrollment_Waitlist_GetById @WaitlistId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[OrganizationsAdd]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[OrganizationsAdd]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -17024,7 +18333,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[OrganizationsDel]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[OrganizationsDel]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -17114,7 +18423,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[OrganizationsEdit]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[OrganizationsEdit]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -17259,7 +18568,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[OrganizationsGet]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[OrganizationsGet]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -17387,7 +18696,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_CommissionPlans_Calculate]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_CommissionPlans_Calculate]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -17479,7 +18788,7 @@ BEGIN
         @CommissionBaseAmount - @CommissionAmount AS NetAmount;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_CommissionPlans_Delete]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_CommissionPlans_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -17500,7 +18809,7 @@ BEGIN
         THROW 51213, N'طرح کارمزد پیدا نشد.', 1;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_CommissionPlans_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_CommissionPlans_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -17516,7 +18825,7 @@ BEGIN
     WHERE CommissionPlanId = @CommissionPlanId AND IsDeleted = 0;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_CommissionPlans_GetList]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_CommissionPlans_GetList]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -17539,7 +18848,7 @@ BEGIN
     ORDER BY ValidFrom DESC;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_CommissionPlans_Save]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_CommissionPlans_Save]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -17605,7 +18914,7 @@ BEGIN
     EXEC dbo.Pricing_CommissionPlans_GetById @CommissionPlanId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_CommissionTiers_Delete]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_CommissionTiers_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -17620,7 +18929,7 @@ BEGIN
     WHERE CommissionTierId = @CommissionTierId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_CommissionTiers_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_CommissionTiers_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -17636,7 +18945,7 @@ BEGIN
     WHERE CommissionTierId = @CommissionTierId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_CommissionTiers_GetList]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_CommissionTiers_GetList]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -17653,7 +18962,7 @@ BEGIN
     ORDER BY TierOrder;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_CommissionTiers_Save]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_CommissionTiers_Save]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -17716,7 +19025,7 @@ BEGIN
     EXEC dbo.Pricing_CommissionTiers_GetById @CommissionTierId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_FinancialTransactions_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_FinancialTransactions_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -17732,7 +19041,7 @@ BEGIN
     WHERE FinancialTransactionId = @FinancialTransactionId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_FinancialTransactions_GetList]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_FinancialTransactions_GetList]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -17761,7 +19070,7 @@ BEGIN
     ORDER BY TransactionAt DESC, FinancialTransactionId DESC;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_FinancialTransactions_Save]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_FinancialTransactions_Save]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -17838,7 +19147,7 @@ BEGIN
     EXEC dbo.Pricing_FinancialTransactions_GetById @FinancialTransactionId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_FinancialTransactions_SetStatus]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_FinancialTransactions_SetStatus]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -17866,7 +19175,7 @@ BEGIN
     EXEC dbo.Pricing_FinancialTransactions_GetById @FinancialTransactionId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_Rules_CalculateAmount]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_Rules_CalculateAmount]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -17952,7 +19261,7 @@ BEGIN
         @CurrencyCode AS CurrencyCode;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_Rules_Delete]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_Rules_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -17974,7 +19283,7 @@ BEGIN
         THROW 51205, N'قانون قیمت‌گذاری پیدا نشد.', 1;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_Rules_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_Rules_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -17990,7 +19299,7 @@ BEGIN
     WHERE PricingRuleId = @PricingRuleId AND IsDeleted = 0;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_Rules_GetList]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_Rules_GetList]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -18023,7 +19332,7 @@ BEGIN
     ORDER BY Priority DESC, ValidFrom DESC;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_Rules_Save]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_Rules_Save]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -18116,7 +19425,7 @@ BEGIN
     EXEC dbo.Pricing_Rules_GetById @PricingRuleId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_Settlements_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_Settlements_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -18132,7 +19441,7 @@ BEGIN
     WHERE SettlementId = @SettlementId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_Settlements_GetList]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_Settlements_GetList]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -18161,7 +19470,7 @@ BEGIN
     ORDER BY CreatedAt DESC;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_Settlements_Save]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_Settlements_Save]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -18246,7 +19555,7 @@ BEGIN
     EXEC dbo.Pricing_Settlements_GetById @SettlementId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Pricing_Settlements_SetStatus]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Pricing_Settlements_SetStatus]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -18274,7 +19583,7 @@ BEGIN
     EXEC dbo.Pricing_Settlements_GetById @SettlementId;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Spaces_BulkSave]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Spaces_BulkSave]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -18520,7 +19829,7 @@ BEGIN
     END CATCH;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Spaces_Delete]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Spaces_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -18590,7 +19899,7 @@ BEGIN
     END CATCH;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Spaces_Get]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Spaces_Get]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -18640,7 +19949,7 @@ BEGIN
     SET @ResultMessage = N'فهرست فضاها دریافت شد.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Spaces_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Spaces_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -18697,7 +20006,7 @@ BEGIN
     SET @ResultMessage = N'اطلاعات فضا دریافت شد.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Spaces_Insert]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Spaces_Insert]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -18847,7 +20156,7 @@ BEGIN
     END CATCH;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Spaces_SetActive]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Spaces_SetActive]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -18896,7 +20205,7 @@ BEGIN
         END;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Spaces_Update]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Spaces_Update]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -19058,7 +20367,7 @@ BEGIN
     END CATCH;
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Units_BulkSave]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Units_BulkSave]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -19347,7 +20656,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Units_Delete]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Units_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -19387,7 +20696,7 @@ BEGIN
     SET @ResultMessage = N'Unit deleted successfully.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Units_Get]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Units_Get]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -19427,7 +20736,7 @@ BEGIN
     SET @ResultMessage = N'Units retrieved successfully.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Units_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Units_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -19464,7 +20773,7 @@ BEGIN
     SET @ResultMessage = N'Unit retrieved successfully.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Units_Insert]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Units_Insert]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -19613,7 +20922,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Units_SetActive]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Units_SetActive]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -19652,7 +20961,7 @@ BEGIN
     SET @ResultMessage = N'Unit status updated successfully.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[Units_Update]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[Units_Update]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -19810,488 +21119,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[UnitsAdd]    Script Date: 11/3/2026 8:51:40 PM ******/
-SET ANSI_NULLS ON
-GO
-SET QUOTED_IDENTIFIER ON
-GO
-
-/* =========================================================
-   UnitsAdd
-   ========================================================= */
-CREATE PROCEDURE [dbo].[UnitsAdd]
-(
-    @BuildingId       BIGINT,
-    @UnitNumber       NVARCHAR(50),
-    @FloorNumber      INT = NULL,
-    @Area             DECIMAL(10,2) = NULL,
-    @Bedrooms         TINYINT = NULL,
-    @UnitDescription  NVARCHAR(1000) = NULL,
-    @IsActive         BIT = 1,
-    @UserCreater      INT = NULL,
-
-    @ResultCode       INT OUTPUT,
-    @ResultMessage    NVARCHAR(500) OUTPUT
-)
-AS
-BEGIN
-    SET NOCOUNT ON;
-
-    SET @ResultCode = 500;
-    SET @ResultMessage = N'خطای داخلی در ثبت واحد.';
-
-    BEGIN TRY
-
-        ---------------------------------------------------------
-        -- Validation
-        ---------------------------------------------------------
-        IF @BuildingId IS NULL OR @BuildingId <= 0
-        BEGIN
-            SET @ResultCode = 400;
-            SET @ResultMessage = N'کد ساختمان معتبر نیست.';
-            RETURN;
-        END;
-
-        IF NULLIF(LTRIM(RTRIM(@UnitNumber)), N'') IS NULL
-        BEGIN
-            SET @ResultCode = 400;
-            SET @ResultMessage = N'شماره یا نام واحد الزامی است.';
-            RETURN;
-        END;
-
-        ---------------------------------------------------------
-        -- بررسی Building
-        ---------------------------------------------------------
-        IF NOT EXISTS
-        (
-            SELECT 1
-            FROM dbo.Buildings
-            WHERE BuildingId = @BuildingId
-              AND ISNULL(IsDeleted, 0) = 0
-              AND IsActive = 1
-        )
-        BEGIN
-            SET @ResultCode = 404;
-            SET @ResultMessage =
-                N'ساختمان انتخاب شده وجود ندارد، حذف شده یا غیرفعال است.';
-            RETURN;
-        END;
-
-        ---------------------------------------------------------
-        -- بررسی Duplicate
-        -- Building + Floor + UnitNumber
-        ---------------------------------------------------------
-        IF EXISTS
-        (
-            SELECT 1
-            FROM dbo.Units
-            WHERE BuildingId = @BuildingId
-              AND ISNULL(FloorNumber, -999999) =
-                  ISNULL(@FloorNumber, -999999)
-              AND LTRIM(RTRIM(UnitNumber)) =
-                  LTRIM(RTRIM(@UnitNumber))
-              AND ISNULL(IsDeleted, 0) = 0
-        )
-        BEGIN
-            SET @ResultCode = 409;
-            SET @ResultMessage =
-                N'در این طبقه از این ساختمان، واحدی با این شماره یا نام قبلاً ثبت شده است.';
-            RETURN;
-        END;
-
-        ---------------------------------------------------------
-        -- Insert
-        ---------------------------------------------------------
-        INSERT INTO dbo.Units
-        (
-            BuildingId,
-            UnitNumber,
-            FloorNumber,
-            Area,
-            Bedrooms,
-            UnitDescription,
-            IsActive,
-            IsDeleted,
-            CreatedAt,
-            UserCreater
-        )
-        VALUES
-        (
-            @BuildingId,
-            LTRIM(RTRIM(@UnitNumber)),
-            @FloorNumber,
-            @Area,
-            @Bedrooms,
-            @UnitDescription,
-            ISNULL(@IsActive, 1),
-            0,
-            GETDATE(),
-            @UserCreater
-        );
-
-        SET @ResultCode = 200;
-        SET @ResultMessage = N'واحد با موفقیت ثبت شد.';
-
-        SELECT
-            U.*
-        FROM dbo.Units AS U
-        WHERE U.UnitId = SCOPE_IDENTITY();
-
-    END TRY
-    BEGIN CATCH
-
-        SET @ResultCode = ERROR_NUMBER();
-        SET @ResultMessage = ERROR_MESSAGE();
-
-    END CATCH
-END;
-GO
-/****** Object:  StoredProcedure [dbo].[UnitsDel]    Script Date: 11/3/2026 8:51:40 PM ******/
-SET ANSI_NULLS ON
-GO
-SET QUOTED_IDENTIFIER ON
-GO
-
-
-/* =========================================================
-   UnitsDel
-   ========================================================= */
-CREATE PROCEDURE [dbo].[UnitsDel]
-(
-    @UnitId      BIGINT,
-    @UserUpdater INT = NULL,
-
-    @ResultCode  INT OUTPUT,
-    @ResultMessage NVARCHAR(500) OUTPUT
-)
-AS
-BEGIN
-    SET NOCOUNT ON;
-
-    SET @ResultCode = 500;
-    SET @ResultMessage = N'خطای داخلی در حذف واحد.';
-
-    BEGIN TRY
-
-        IF @UnitId IS NULL OR @UnitId <= 0
-        BEGIN
-            SET @ResultCode = 400;
-            SET @ResultMessage = N'کد واحد معتبر نیست.';
-            RETURN;
-        END;
-
-        ---------------------------------------------------------
-        -- بررسی وجود Unit
-        ---------------------------------------------------------
-        IF NOT EXISTS
-        (
-            SELECT 1
-            FROM dbo.Units
-            WHERE UnitId = @UnitId
-              AND ISNULL(IsDeleted, 0) = 0
-        )
-        BEGIN
-            SET @ResultCode = 404;
-            SET @ResultMessage = N'واحد مورد نظر یافت نشد.';
-            RETURN;
-        END;
-
-        ---------------------------------------------------------
-        -- Soft Delete
-        ---------------------------------------------------------
-        UPDATE dbo.Units
-        SET
-            IsDeleted = 1,
-            IsActive = 0,
-            UpdatedAt = GETDATE(),
-            UserUpdater = @UserUpdater
-        WHERE UnitId = @UnitId;
-
-        SET @ResultCode = 200;
-        SET @ResultMessage = N'واحد با موفقیت حذف شد.';
-
-    END TRY
-    BEGIN CATCH
-
-        SET @ResultCode = ERROR_NUMBER();
-        SET @ResultMessage = ERROR_MESSAGE();
-
-    END CATCH
-END;
-GO
-/****** Object:  StoredProcedure [dbo].[UnitsEdit]    Script Date: 11/3/2026 8:51:40 PM ******/
-SET ANSI_NULLS ON
-GO
-SET QUOTED_IDENTIFIER ON
-GO
-
-
-/* =========================================================
-   UnitsEdit
-   ========================================================= */
-CREATE PROCEDURE [dbo].[UnitsEdit]
-(
-    @UnitId           BIGINT,
-    @BuildingId       BIGINT,
-    @UnitNumber       NVARCHAR(50),
-    @FloorNumber      INT = NULL,
-    @Area             DECIMAL(10,2) = NULL,
-    @Bedrooms         TINYINT = NULL,
-    @UnitDescription  NVARCHAR(1000) = NULL,
-    @IsActive         BIT = 1,
-    @UserUpdater      INT = NULL,
-
-    @ResultCode       INT OUTPUT,
-    @ResultMessage    NVARCHAR(500) OUTPUT
-)
-AS
-BEGIN
-    SET NOCOUNT ON;
-
-    SET @ResultCode = 500;
-    SET @ResultMessage = N'خطای داخلی در ویرایش واحد.';
-
-    BEGIN TRY
-
-        ---------------------------------------------------------
-        -- Validation
-        ---------------------------------------------------------
-        IF @UnitId IS NULL OR @UnitId <= 0
-        BEGIN
-            SET @ResultCode = 400;
-            SET @ResultMessage = N'کد واحد معتبر نیست.';
-            RETURN;
-        END;
-
-        IF @BuildingId IS NULL OR @BuildingId <= 0
-        BEGIN
-            SET @ResultCode = 400;
-            SET @ResultMessage = N'کد ساختمان معتبر نیست.';
-            RETURN;
-        END;
-
-        IF NULLIF(LTRIM(RTRIM(@UnitNumber)), N'') IS NULL
-        BEGIN
-            SET @ResultCode = 400;
-            SET @ResultMessage = N'شماره یا نام واحد الزامی است.';
-            RETURN;
-        END;
-
-        ---------------------------------------------------------
-        -- بررسی Unit
-        ---------------------------------------------------------
-        IF NOT EXISTS
-        (
-            SELECT 1
-            FROM dbo.Units
-            WHERE UnitId = @UnitId
-              AND ISNULL(IsDeleted, 0) = 0
-        )
-        BEGIN
-            SET @ResultCode = 404;
-            SET @ResultMessage = N'واحد مورد نظر یافت نشد.';
-            RETURN;
-        END;
-
-        ---------------------------------------------------------
-        -- بررسی Building
-        ---------------------------------------------------------
-        IF NOT EXISTS
-        (
-            SELECT 1
-            FROM dbo.Buildings
-            WHERE BuildingId = @BuildingId
-              AND ISNULL(IsDeleted, 0) = 0
-              AND IsActive = 1
-        )
-        BEGIN
-            SET @ResultCode = 404;
-            SET @ResultMessage =
-                N'ساختمان انتخاب شده وجود ندارد، حذف شده یا غیرفعال است.';
-            RETURN;
-        END;
-
-        ---------------------------------------------------------
-        -- بررسی Duplicate
-        ---------------------------------------------------------
-        IF EXISTS
-        (
-            SELECT 1
-            FROM dbo.Units
-            WHERE BuildingId = @BuildingId
-              AND ISNULL(FloorNumber, -999999) =
-                  ISNULL(@FloorNumber, -999999)
-              AND LTRIM(RTRIM(UnitNumber)) =
-                  LTRIM(RTRIM(@UnitNumber))
-              AND UnitId <> @UnitId
-              AND ISNULL(IsDeleted, 0) = 0
-        )
-        BEGIN
-            SET @ResultCode = 409;
-            SET @ResultMessage =
-                N'در این طبقه از این ساختمان، واحد دیگری با این شماره یا نام وجود دارد.';
-            RETURN;
-        END;
-
-        ---------------------------------------------------------
-        -- Update
-        ---------------------------------------------------------
-        UPDATE dbo.Units
-        SET
-            BuildingId = @BuildingId,
-            UnitNumber = LTRIM(RTRIM(@UnitNumber)),
-            FloorNumber = @FloorNumber,
-            Area = @Area,
-            Bedrooms = @Bedrooms,
-            UnitDescription = @UnitDescription,
-            IsActive = ISNULL(@IsActive, 1),
-            UpdatedAt = GETDATE(),
-            UserUpdater = @UserUpdater
-        WHERE UnitId = @UnitId;
-
-        SET @ResultCode = 200;
-        SET @ResultMessage = N'واحد با موفقیت ویرایش شد.';
-
-        SELECT
-            U.*
-        FROM dbo.Units AS U
-        WHERE U.UnitId = @UnitId;
-
-    END TRY
-    BEGIN CATCH
-
-        SET @ResultCode = ERROR_NUMBER();
-        SET @ResultMessage = ERROR_MESSAGE();
-
-    END CATCH
-END;
-GO
-/****** Object:  StoredProcedure [dbo].[UnitsGet]    Script Date: 11/3/2026 8:51:40 PM ******/
-SET ANSI_NULLS ON
-GO
-SET QUOTED_IDENTIFIER ON
-GO
-
-
-/* =========================================================
-   UnitsGet
-   ========================================================= */
-CREATE PROCEDURE [dbo].[UnitsGet]
-(
-    @UnitId         BIGINT = NULL,
-    @BuildingId     BIGINT = NULL,
-    @Search         NVARCHAR(50) = NULL,
-    @FloorNumber    INT = NULL,
-    @PageNumber     INT = 1,
-    @PageSize       INT = 50,
-    @IncludeDeleted BIT = 0,
-
-    @ResultCode     INT OUTPUT,
-    @ResultMessage  NVARCHAR(500) OUTPUT
-)
-AS
-BEGIN
-    SET NOCOUNT ON;
-
-    SET @ResultCode = 500;
-    SET @ResultMessage = N'خطای داخلی در دریافت واحدها.';
-
-    BEGIN TRY
-
-        SET @PageNumber = ISNULL(@PageNumber, 1);
-        SET @PageSize = ISNULL(@PageSize, 50);
-        SET @Search = NULLIF(LTRIM(RTRIM(@Search)), N'');
-
-        IF @PageNumber < 1
-            SET @PageNumber = 1;
-
-        IF @PageSize < 1
-            SET @PageSize = 50;
-
-        IF @PageSize > 500
-            SET @PageSize = 500;
-
-        ---------------------------------------------------------
-        -- دریافت یک Unit
-        ---------------------------------------------------------
-        IF @UnitId IS NOT NULL
-        BEGIN
-
-            IF NOT EXISTS
-            (
-                SELECT 1
-                FROM dbo.Units
-                WHERE UnitId = @UnitId
-                  AND
-                  (
-                      @IncludeDeleted = 1
-                      OR ISNULL(IsDeleted, 0) = 0
-                  )
-            )
-            BEGIN
-                SET @ResultCode = 404;
-                SET @ResultMessage = N'واحد مورد نظر یافت نشد.';
-                RETURN;
-            END;
-
-            SELECT
-                U.*
-            FROM dbo.Units AS U
-            WHERE U.UnitId = @UnitId
-              AND
-              (
-                  @IncludeDeleted = 1
-                  OR ISNULL(U.IsDeleted, 0) = 0
-              );
-
-            SET @ResultCode = 200;
-            SET @ResultMessage = N'اطلاعات واحد با موفقیت دریافت شد.';
-            RETURN;
-        END;
-
-        ---------------------------------------------------------
-        -- لیست Units + Pagination
-        ---------------------------------------------------------
-        SELECT
-            U.*
-        FROM dbo.Units AS U
-        WHERE
-            (
-                @IncludeDeleted = 1
-                OR ISNULL(U.IsDeleted, 0) = 0
-            )
-            AND
-            (
-                @BuildingId IS NULL
-                OR U.BuildingId = @BuildingId
-            )
-            AND
-            (
-                @FloorNumber IS NULL
-                OR U.FloorNumber = @FloorNumber
-            )
-            AND
-            (
-                @Search IS NULL
-                OR U.UnitNumber LIKE N'%' + ISNULL(@Search, N'') + N'%'
-            )
-        ORDER BY U.UnitId DESC
-        OFFSET (@PageNumber - 1) * @PageSize ROWS
-        FETCH NEXT @PageSize ROWS ONLY;
-
-        SET @ResultCode = 200;
-        SET @ResultMessage = N'لیست واحدها با موفقیت دریافت شد.';
-
-    END TRY
-    BEGIN CATCH
-
-        SET @ResultCode = ERROR_NUMBER();
-        SET @ResultMessage = ERROR_MESSAGE();
-
-    END CATCH
-END;
-GO
-/****** Object:  StoredProcedure [dbo].[UnitStaircases_BulkSave]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[UnitStaircases_BulkSave]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -20467,7 +21295,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[UnitStaircases_Delete]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[UnitStaircases_Delete]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -20501,7 +21329,7 @@ BEGIN
     SET @ResultMessage = N'Unit staircase relationship deleted successfully.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[UnitStaircases_Get]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[UnitStaircases_Get]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -20541,7 +21369,7 @@ BEGIN
     SET @ResultMessage = N'Unit staircase relationships retrieved successfully.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[UnitStaircases_GetById]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[UnitStaircases_GetById]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -20580,7 +21408,7 @@ BEGIN
     SET @ResultMessage = N'Unit staircase retrieved successfully.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[UnitStaircases_Insert]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[UnitStaircases_Insert]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -20691,7 +21519,7 @@ BEGIN
     END CATCH
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[UnitStaircases_SetActive]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[UnitStaircases_SetActive]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -20726,7 +21554,7 @@ BEGIN
     SET @ResultMessage = N'Unit staircase status updated successfully.';
 END;
 GO
-/****** Object:  StoredProcedure [dbo].[UnitStaircases_Update]    Script Date: 11/3/2026 8:51:40 PM ******/
+/****** Object:  StoredProcedure [dbo].[UnitStaircases_Update]    Script Date: 12/1/2026 3:48:45 PM ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
@@ -21213,9 +22041,65 @@ EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'بروزرسا
 GO
 EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'پیکربندی ساختمان' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingConfigurations'
 GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'کد آسانسور ساختمان' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'BuildingElevatorId'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'کد ساختمان' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'BuildingId'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'کد آسانسور' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'ElevatorCode'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'نام آسانسور' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'ElevatorName'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'نام انگلیسی آسانسور' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'ElevatorNameEn'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'نوع آسانسور(1601: نفر بر | 1602: بار بری)' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'ElevatorType'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'ظرفیت آسانسور' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'Capacity'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'بیشترین وزن' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'MaxWeight'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'سرویس شده است (0: خیر | 1: بله)' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'IsService'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'اضطراری است (0: خیر | 1: بله)' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'IsEmergency'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'توضیحات' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'Description'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'ترتیب نمایش' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'DisplayOrder'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'فعال است (0: خیر | 1: بله)' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'IsActive'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'حذف شدهاست (0: خیر | 1: بله)' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'IsDeleted'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'تاریخ ایجاد' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'CreatedAt'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'ایجاد کننده' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'UserCreater'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'تاریخ بروزرسانی' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'UpdatedAt'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'بروزرسان' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators', @level2type=N'COLUMN',@level2name=N'UserUpdater'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N' آسانسور ساختمان' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingElevators'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'کد آسانسور مخصوص هر طبقه ساختمان' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloorElevators', @level2type=N'COLUMN',@level2name=N'BuildingFloorElevatorId'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'کد ساختمان' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloorElevators', @level2type=N'COLUMN',@level2name=N'BuildingId'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'کد طبقه ساختمان' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloorElevators', @level2type=N'COLUMN',@level2name=N'BuildingFloorId'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'کد آسانسور ساختمان' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloorElevators', @level2type=N'COLUMN',@level2name=N'BuildingElevatorId'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'ایجاد کننده' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloorElevators', @level2type=N'COLUMN',@level2name=N'UserCreater'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'فعال است (0: خیر | 1: بله)' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloorElevators', @level2type=N'COLUMN',@level2name=N'IsActive'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'تاریخ ایجاد' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloorElevators', @level2type=N'COLUMN',@level2name=N'CreatedAt'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'سانسور مخصوص هر طبقه ساختمان' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloorElevators'
+GO
 EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'کد طبقه ساختمان' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloors', @level2type=N'COLUMN',@level2name=N'BuildingFloorId'
 GO
 EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'کد ساختمان' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloors', @level2type=N'COLUMN',@level2name=N'BuildingId'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'نوع طبقه' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloors', @level2type=N'COLUMN',@level2name=N'FloorType'
 GO
 EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'تعداد طبقه' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingFloors', @level2type=N'COLUMN',@level2name=N'FloorNumber'
 GO
@@ -21276,6 +22160,22 @@ GO
 EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'کاربر ویرایش کننده' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'Buildings', @level2type=N'COLUMN',@level2name=N'UserUpdater'
 GO
 EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'کد سازمان' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'Buildings', @level2type=N'COLUMN',@level2name=N'OrgId'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'کد آسانسور هر راه پله ساختمان' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingStaircaseElevators', @level2type=N'COLUMN',@level2name=N'BuildingStaircaseElevatorId'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'کد ساختمان' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingStaircaseElevators', @level2type=N'COLUMN',@level2name=N'BuildingId'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'کد راه پله ساختمان' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingStaircaseElevators', @level2type=N'COLUMN',@level2name=N'BuildingStaircaseId'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'کد آسانسور ساختمان' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingStaircaseElevators', @level2type=N'COLUMN',@level2name=N'BuildingElevatorId'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'ایجاد کننده' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingStaircaseElevators', @level2type=N'COLUMN',@level2name=N'UserCreater'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'فعال است (0: خیر | 1: بله)' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingStaircaseElevators', @level2type=N'COLUMN',@level2name=N'IsActive'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'تاریخ ایجاد' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingStaircaseElevators', @level2type=N'COLUMN',@level2name=N'CreatedAt'
+GO
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N' آسانسور هر راه پله ساختمان' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingStaircaseElevators'
 GO
 EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'کد راه پله ساختمان' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'BuildingStaircases', @level2type=N'COLUMN',@level2name=N'BuildingStaircaseId'
 GO
@@ -21598,8 +22498,4 @@ GO
 EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'تاریخ ویرایش' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'UserResidencies', @level2type=N'COLUMN',@level2name=N'UpdatedAt'
 GO
 EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'کاربر ویرایش کننده' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'UserResidencies', @level2type=N'COLUMN',@level2name=N'UserUpdater'
-GO
-USE [master]
-GO
-ALTER DATABASE [Tower] SET  READ_WRITE 
 GO

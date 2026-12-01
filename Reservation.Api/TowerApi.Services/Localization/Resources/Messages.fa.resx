@@ -759,60 +759,6 @@
   <data name="Common.InvalidPaginationParameters" xml:space="preserve">
     <value>مقادیر صفحه‌بندی نامعتبر است.</value>
   </data>
-  <data name="BuildingStaircases.BulkSaveSuccessfully" xml:space="preserve">
-    <value>اطلاعات راه‌پله‌ها با موفقیت ذخیره شد.</value>
-  </data>
-  <data name="BuildingStaircases.Conflict" xml:space="preserve">
-    <value>امکان انجام عملیات به دلیل تداخل اطلاعات وجود ندارد.</value>
-  </data>
-  <data name="BuildingStaircases.CreatedSuccessfully" xml:space="preserve">
-    <value>راه‌پله با موفقیت ثبت شد.</value>
-  </data>
-  <data name="BuildingStaircases.DeletedSuccessfully" xml:space="preserve">
-    <value>راه‌پله با موفقیت حذف شد.</value>
-  </data>
-  <data name="BuildingStaircases.DuplicateCodes" xml:space="preserve">
-    <value>کد راه‌پله در اطلاعات ارسالی تکراری است.</value>
-  </data>
-  <data name="BuildingStaircases.DuplicateIds" xml:space="preserve">
-    <value>شناسه تکراری در اطلاعات ارسالی وجود دارد.</value>
-  </data>
-  <data name="BuildingStaircases.InvalidBuildingId" xml:space="preserve">
-    <value>شناسه ساختمان نامعتبر است.</value>
-  </data>
-  <data name="BuildingStaircases.InvalidBuildingStaircaseId" xml:space="preserve">
-    <value>شناسه راه‌پله نامعتبر است.</value>
-  </data>
-  <data name="BuildingStaircases.InvalidBulkData" xml:space="preserve">
-    <value>اطلاعات ارسالی برای ثبت گروهی نامعتبر است.</value>
-  </data>
-  <data name="BuildingStaircases.InvalidDescription" xml:space="preserve">
-    <value>توضیحات نباید بیشتر از ۱۰۰۰ کاراکتر باشد.</value>
-  </data>
-  <data name="BuildingStaircases.InvalidDisplayOrder" xml:space="preserve">
-    <value>ترتیب نمایش باید بزرگ‌تر از صفر باشد.</value>
-  </data>
-  <data name="BuildingStaircases.InvalidQueryRequest" xml:space="preserve">
-    <value>اطلاعات فیلتر یا صفحه‌بندی نامعتبر است.</value>
-  </data>
-  <data name="BuildingStaircases.InvalidStaircaseCode" xml:space="preserve">
-    <value>کد راه‌پله الزامی است و نباید بیشتر از ۶۰ کاراکتر باشد.</value>
-  </data>
-  <data name="BuildingStaircases.InvalidStaircaseName" xml:space="preserve">
-    <value>نام راه‌پله الزامی است و نباید بیشتر از ۲۰۰ کاراکتر باشد.</value>
-  </data>
-  <data name="BuildingStaircases.InvalidStaircaseNameEn" xml:space="preserve">
-    <value>نام انگلیسی راه‌پله نباید بیشتر از ۲۰۰ کاراکتر باشد.</value>
-  </data>
-  <data name="BuildingStaircases.InvalidStaircaseType" xml:space="preserve">
-    <value>نوع راه‌پله نامعتبر است.</value>
-  </data>
-  <data name="BuildingStaircases.NotFound" xml:space="preserve">
-    <value>راه‌پله موردنظر یافت نشد.</value>
-  </data>
-  <data name="BuildingStaircases.UpdatedSuccessfully" xml:space="preserve">
-    <value>اطلاعات راه‌پله با موفقیت ویرایش شد.</value>
-  </data>
   <data name="BuildingFloorStaircases.BuildingNotFound" xml:space="preserve">
     <value>ساختمان موردنظر یافت نشد.</value>
   </data>
@@ -1337,5 +1283,53 @@
   </data>
   <data name="Unit.UpdateSuccessfully" xml:space="preserve">
     <value>اطلاعات واحد با موفقیت ویرایش شد.</value>
+  </data>
+  <data name="BuildingStaircase.AssignedToActiveUnits" xml:space="preserve">
+    <value>راه‌پله به واحدهای فعال تخصیص داده شده است و امکان غیرفعال‌سازی آن وجود ندارد.</value>
+  </data>
+  <data name="BuildingStaircase.BulkSaveSuccessfully" xml:space="preserve">
+    <value>اطلاعات راه‌پله‌ها با موفقیت ذخیره شد.</value>
+  </data>
+  <data name="BuildingStaircase.DeleteSuccessfully" xml:space="preserve">
+    <value>راه‌پله با موفقیت حذف شد.</value>
+  </data>
+  <data name="BuildingStaircase.DuplicateCode" xml:space="preserve">
+    <value>کد راه‌پله تکراری است.</value>
+  </data>
+  <data name="BuildingStaircase.EmptyItems" xml:space="preserve">
+    <value>لیست راه‌پله‌ها خالی است.</value>
+  </data>
+  <data name="BuildingStaircase.GetSuccessfully" xml:space="preserve">
+    <value>دریافت اطلاعات راه‌پله‌ها با موفقیت انجام شد.</value>
+  </data>
+  <data name="BuildingStaircase.HasDependencies" xml:space="preserve">
+    <value>راه‌پله دارای تخصیص به واحد یا طبقه است و امکان حذف آن وجود ندارد.</value>
+  </data>
+  <data name="BuildingStaircase.InsertSuccessfully" xml:space="preserve">
+    <value>راه‌پله با موفقیت ثبت شد.</value>
+  </data>
+  <data name="BuildingStaircase.InvalidBuildingId" xml:space="preserve">
+    <value>شناسه ساختمان معتبر نیست.</value>
+  </data>
+  <data name="BuildingStaircase.InvalidData" xml:space="preserve">
+    <value>اطلاعات واردشده برای راه‌پله معتبر نیست.</value>
+  </data>
+  <data name="BuildingStaircase.InvalidId" xml:space="preserve">
+    <value>شناسه راه‌پله معتبر نیست.</value>
+  </data>
+  <data name="BuildingStaircase.InvalidType" xml:space="preserve">
+    <value>نوع راه‌پله معتبر نیست.</value>
+  </data>
+  <data name="BuildingStaircase.InvalidUserId" xml:space="preserve">
+    <value>شناسه کاربر معتبر نیست.</value>
+  </data>
+  <data name="BuildingStaircase.NotFound" xml:space="preserve">
+    <value>راه‌پله موردنظر یافت نشد.</value>
+  </data>
+  <data name="BuildingStaircase.SetActiveSuccessfully" xml:space="preserve">
+    <value>وضعیت راه‌پله با موفقیت تغییر کرد.</value>
+  </data>
+  <data name="BuildingStaircase.UpdateSuccessfully" xml:space="preserve">
+    <value>اطلاعات راه‌پله با موفقیت ویرایش شد.</value>
   </data>
 </root>
