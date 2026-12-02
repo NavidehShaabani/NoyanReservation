@@ -4,36 +4,31 @@ namespace TowerApi.Services.BuildingFloorElevator
 {
     public interface IBuildingFloorElevatorService
     {
-        Task<(int ResultCode, string MessageKey, object? Data)> AddAsync(
-            BuildingFloorElevatorCreateRequest request,
-            long currentUserId);
-
-        Task<(int ResultCode, string MessageKey, object? Data)> EditAsync(
-            long id,
-            long buildingId,
-            BuildingFloorElevatorUpdateRequest request,
-            long currentUserId);
+        Task<(int ResultCode, string MessageKey, object? Data)> GetAsync(
+            BuildingFloorElevatorGetRequest request);
 
         Task<(int ResultCode, string MessageKey, object? Data)> GetByIdAsync(
-            long id,
+            long buildingFloorElevatorId,
             long buildingId);
 
-        Task<(int ResultCode, string MessageKey, object? Data)> GetListAsync(
-            BuildingFloorElevatorQueryRequest request);
+        Task<(int ResultCode, string MessageKey)> InsertAsync(
+            BuildingFloorElevatorInsertRequest request,
+            long currentUserId);
+
+        Task<(int ResultCode, string MessageKey)> UpdateAsync(
+            long buildingFloorElevatorId,
+            BuildingFloorElevatorUpdateRequest request);
 
         Task<(int ResultCode, string MessageKey)> BulkSaveAsync(
             BuildingFloorElevatorBulkSaveRequest request,
             long currentUserId);
 
         Task<(int ResultCode, string MessageKey)> SetActiveAsync(
-            long id,
-            long buildingId,
-            bool isActive,
-            long currentUserId);
+            long buildingFloorElevatorId,
+            BuildingFloorElevatorSetActiveRequest request);
 
         Task<(int ResultCode, string MessageKey)> DeleteAsync(
-            long id,
-            long buildingId,
-            long currentUserId);
+            long buildingFloorElevatorId,
+            long buildingId);
     }
 }
