@@ -169,12 +169,17 @@ namespace TowerApi.Repositories.BuildingFloor
             parameters.Add("@UserId", userId);
 
             AddOutputParameters(parameters);
+            try
+            {
+                await connection.ExecuteAsync(
+                    "dbo.BuildingFloors_BulkSave",
+                    parameters,
+                    commandType: CommandType.StoredProcedure);
+            }
+            catch (Exception ex)
+            {
 
-            await connection.ExecuteAsync(
-                "dbo.BuildingFloors_BulkSave",
-                parameters,
-                commandType: CommandType.StoredProcedure);
-
+            }
             return parameters.Get<int>("@ResultCode");
         }
 
@@ -201,8 +206,8 @@ namespace TowerApi.Repositories.BuildingFloor
             table.Columns.Add("BuildingFloorId", typeof(long));
             table.Columns.Add("BuildingId", typeof(long));
             table.Columns.Add("FloorNumber", typeof(int));
-            table.Columns.Add("FloorCode", typeof(string));
             table.Columns.Add("FloorType", typeof(int));
+            table.Columns.Add("FloorCode", typeof(string));
             table.Columns.Add("FloorName", typeof(string));
             table.Columns.Add("FloorNameEn", typeof(string));
             table.Columns.Add("MaxUnits", typeof(int));
@@ -214,8 +219,8 @@ namespace TowerApi.Repositories.BuildingFloor
                     item.BuildingFloorId ?? 0,
                     item.BuildingId,
                     item.FloorNumber,
-                    item.FloorCode,
                     item.FloorType,
+                    item.FloorCode,
                     item.FloorName,
                     item.FloorNameEn is null
                         ? DBNull.Value

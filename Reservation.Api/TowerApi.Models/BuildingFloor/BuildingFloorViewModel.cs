@@ -79,9 +79,9 @@ namespace TowerApi.Models.BuildingFloor
 
         public int FloorNumber { get; set; }
 
-        public string FloorCode { get; set; } = string.Empty;
-
         public int FloorType { get; set; }
+        
+        public string FloorCode { get; set; } = string.Empty;
 
         public string FloorName { get; set; } = string.Empty;
 
