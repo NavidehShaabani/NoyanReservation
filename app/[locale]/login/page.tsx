@@ -24,32 +24,49 @@ export default function Login() {
   const locale = useLocale();
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
+  // const [error, setError] = useState<
+  //   "usernameRequired" | "passwordRequired" | "bothRequired" | ""
+  // >("");
   const [error, setError] = useState<
-    "usernameRequired" | "passwordRequired" | "bothRequired" | ""
+    | "usernameRequired"
+    | "passwordRequired"
+    | "bothRequired"
+    | "invalidCredentials"
+    | "loginFailed"
+    | ""
   >("");
+  const [isSubmitting, setIsSubmitting] = useState(false);
+
   const [submitted, setSubmitted] = useState(false);
   const router = useRouter();
   const { setToken, setUser } = useContext(AuthContext);
 
   const submit = async (e: SyntheticEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setSubmitted(true);
 
-    if (!username && !password) {
+    if (isSubmitting) return;
+
+    setSubmitted(true);
+    setError("");
+
+    if (!username.trim() && !password) {
       setError("bothRequired");
       return;
-    } else if (!username) {
-      setError("usernameRequired");
-      return;
-    } else if (!password) {
-      setError("passwordRequired");
-      return;
-    } else {
-      setError("");
     }
 
+    if (!username.trim()) {
+      setError("usernameRequired");
+      return;
+    }
+
+    if (!password) {
+      setError("passwordRequired");
+      return;
+    }
+
+    setIsSubmitting(true);
+
     try {
-      console.log("LOGIN START");
       const response = await fetch(apiUrl("/api/Auth/login"), {
         method: "POST",
         credentials: "include",
@@ -57,29 +74,35 @@ export default function Login() {
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          username,
+          username: username.trim(),
           password,
         }),
       });
-      console.log("STATUS:", response.status);
+
       if (!response.ok) {
-        // setError("invalidCredentials");
+        if (response.status === 401) {
+          setError("invalidCredentials");
+        } else {
+          setError("loginFailed");
+        }
         return;
       }
 
       const data = await response.json();
+
       setToken(data.accessToken);
       setUser(data.user);
-      console.log("Login response:", data);
+
       if (data.user.roles.length > 1) {
         router.push(`/${locale}/select-role`);
       } else {
-        // setActiveRole(tdaa.user.roles[0]);
-
         router.push(`/${locale}/dashboard`);
       }
     } catch (error) {
       console.error("Login error:", error);
+      setError("loginFailed");
+    } finally {
+      setIsSubmitting(false);
     }
   };
   return (

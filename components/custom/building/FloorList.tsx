@@ -1,152 +1,3 @@
-// "use client";
-// import { useState } from "react";
-// import RaisedPanel from "../RaisedPanel";
-// import { ArrowUpFromLine, ArrowDownToLine, Minus } from "lucide-react";
-// import { Badge } from "@/components/ui/badge";
-// import { Input } from "@/components/ui/input";
-// import { Button } from "@/components/ui/button";
-// import { useTranslations } from "next-intl";
-// import {
-//   AlertDialog,
-//   AlertDialogCancel,
-//   AlertDialogContent,
-//   AlertDialogDescription,
-//   AlertDialogFooter,
-//   AlertDialogHeader,
-//   AlertDialogTitle,
-// } from "@/components/ui/alert-dialog";
-// export type FloorDraft = {
-//   floorNumber: number;
-//   floorCode: string;
-//   floorName: string;
-//   floorNameEn: string;
-//   floorType: number;
-// };
-// export type FloorListProps = {
-//   type: number;
-//   floors: FloorDraft[];
-//   // setFloors: React.Dispatch<React.SetStateAction<FloorDraft[]>>;
-//   setFloors: (value: React.SetStateAction<FloorDraft[]>) => void;
-// };
-// export default function FloorList({ type, floors, setFloors }: FloorListProps) {
-//   const t = useTranslations("buildingStructure.floor");
-//   const [floorToDelete, setFloorToDelete] = useState<FloorDraft | null>(null);
-
-//   async function handleConfirmDelete() {
-//     if (!floorToDelete) return;
-//     //await onDeleteBuilding(buildingToDelete);
-
-//     setFloorToDelete(null);
-//   }
-
-//   return (
-//     <section className="space-y-5">
-//       <RaisedPanel className="p-4">
-//         <div className="mb-5 flex items-center gap-3">
-//           <div className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
-//             {type === 1801 && <ArrowDownToLine className="size-5" />}
-//             {type === 1802 && <Minus className="size-5" />}
-//             {type === 1803 && <ArrowUpFromLine className="size-5" />}
-//           </div>
-
-//           <div className="flex-1 space-y-1">
-//             <p className="text-sm font-semibold text-foreground">
-//               {type === 1801 && t("guide.basement.title")}
-//               {type === 1802 && t("guide.ground.title")}
-//               {type === 1803 && t("guide.aboveGround.title")}
-//             </p>
-//           </div>
-//           <div>
-//             <Badge className="bg-secondary text-primary">
-//               {floors.filter((a) => a.floorType === type).length +
-//                 " " +
-//                 (floors.filter((a) => a.floorType === type).length < 2
-//                   ? t("floor")
-//                   : t("floors"))}
-//             </Badge>
-//           </div>
-//         </div>
-
-//         {floors.map(
-//           (floor, index) =>
-//             floor.floorType === type && (
-//               <div
-//                 key={index}
-//                 className="grid  grid-cols-[30px_minmax(0,1fr)] items-center gap-2 my-1  rounded-xl  bg-background p-2 transition-colors  hover:bg-primary/[0.05]"
-//               >
-//                 <div>{floor.floorCode}</div>
-//                 <div>
-//                   <Input
-//                     id={`f${index}`}
-//                     name={`f${index}`}
-//                     type="text"
-//                     value={floor.floorName}
-//                     onChange={(e) => {
-//                       setFloors((prev) =>
-//                         prev.map((item, i) =>
-//                           i === index
-//                             ? { ...item, floorName: e.target.value }
-//                             : item,
-//                         ),
-//                       );
-//                       console.log(floors);
-//                     }}
-//                     className="h-9 text-base font-semibold"
-//                   />
-//                 </div>
-//                 {/* <div className="grid justify-items-center">
-//                   <Button
-//                     type="button"
-//                     variant="ghost"
-//                     size="icon"
-//                     onClick={() => setFloorToDelete(floor)}
-//                   >
-//                     <Trash className="size-4 text-destructive" />
-//                   </Button>
-//                 </div> */}
-//               </div>
-//             ),
-//         )}
-
-//         {/* <AlertDialog
-//           open={floorToDelete !== null}
-//           onOpenChange={(open) => {
-//             if (!open) setFloorToDelete(null);
-//           }}
-//         >
-//           <AlertDialogContent>
-//             <AlertDialogHeader>
-//               <AlertDialogTitle>
-//                 {t("floorList.deleteFloorConfirmTitle")}
-//               </AlertDialogTitle>
-
-//               <AlertDialogDescription>
-//                 {t("floorList.deleteFloorConfirmDesciption1")}«
-//                 {floorToDelete?.floorName}»{" "}
-//                 {t("floorList.deleteFloorConfirmDesciption2")}
-//               </AlertDialogDescription>
-//             </AlertDialogHeader>
-
-//             <AlertDialogFooter>
-//               <AlertDialogCancel>
-//                 {t("floorList.deleteFloorConfirmCancelButton")}
-//               </AlertDialogCancel>
-
-//               <Button
-//                 type="button"
-//                 onClick={handleConfirmDelete}
-//                 className="bg-destructive text-white hover:bg-destructive/90"
-//               >
-//                 {t("floorList.deleteFloorConfirmDeleteButton")}
-//               </Button>
-//             </AlertDialogFooter>
-//           </AlertDialogContent>
-//         </AlertDialog> */}
-//       </RaisedPanel>
-//     </section>
-//   );
-// }
-
 "use client";
 
 import RaisedPanel from "../RaisedPanel";
@@ -156,11 +7,13 @@ import { Input } from "@/components/ui/input";
 import { useTranslations } from "next-intl";
 import { Info, PencilLine } from "lucide-react";
 export type FloorDraft = {
+  buildingFloorId?: number;
   floorNumber: number;
   floorCode: string;
   floorName: string;
   floorNameEn: string;
   floorType: number;
+  maxUnits?: number;
 };
 
 export type FloorListProps = {
@@ -191,13 +44,17 @@ export default function FloorList({ type, floors, setFloors }: FloorListProps) {
 
   if (!groupInfo || !groupFloors.length) return null;
 
-  const handleNameChange = (floorNumber: number, value: string) => {
+  const handleNameChange = (floor: FloorDraft, value: string) => {
     setFloors((prev) =>
-      prev.map((item) =>
-        item.floorType === type && item.floorNumber === floorNumber
-          ? { ...item, floorName: value }
-          : item,
-      ),
+      prev.map((item) => {
+        const isSameFloor =
+          floor.buildingFloorId !== undefined
+            ? item.buildingFloorId === floor.buildingFloorId
+            : item.floorType === floor.floorType &&
+              item.floorNumber === floor.floorNumber;
+
+        return isSameFloor ? { ...item, floorName: value } : item;
+      }),
     );
   };
 
@@ -268,9 +125,7 @@ export default function FloorList({ type, floors, setFloors }: FloorListProps) {
                 id={`floor-${floor.floorType}-${floor.floorNumber}`}
                 name={`floor-${floor.floorType}-${floor.floorNumber}`}
                 value={floor.floorName}
-                onChange={(e) =>
-                  handleNameChange(floor.floorNumber, e.target.value)
-                }
+                onChange={(e) => handleNameChange(floor, e.target.value)}
                 className="h-9 border-border/50 bg-background/50 text-sm shadow-none focus-visible:border-primary/50 focus-visible:ring-1"
               />
             </div>

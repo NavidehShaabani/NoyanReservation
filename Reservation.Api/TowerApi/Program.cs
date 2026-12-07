@@ -120,7 +120,7 @@ builder.Services.AddCors(options =>
     options.AddPolicy("AllowReact", policy =>
     {
         policy
-            .WithOrigins("http://10.250.187.91:3000")
+            .WithOrigins("http://10.177.195.91:3000")
             .AllowAnyHeader()
             .AllowAnyMethod()
             .AllowCredentials();

@@ -2,6 +2,10 @@
 import { useState, useEffect, useContext } from "react";
 import { apiUrl } from "@/lib/api/config";
 import { AuthContext } from "@/context/AuthProvider";
+import {
+  getBuildingStructureStatus,
+  type BuildingStructureStatus,
+} from "@/lib/building/buildingStructureStatus";
 import type { BuildingDraft } from "@/components/custom/building/SingleBuildingFields";
 import { useRouter } from "next/navigation";
 import PageCard from "@/components/custom/PageCard";
@@ -38,6 +42,11 @@ export default function Structure() {
   const selectedBuilding = buildings.find(
     (building) => building.buildingId === selectedBuildingId,
   );
+
+  const [structureStatus, setStructureStatus] =
+    useState<BuildingStructureStatus | null>(null);
+
+  const [isStatusLoading, setIsStatusLoading] = useState(false);
 
   useEffect(() => {
     if (!isAuthReady || !token || !user?.orgId) return;
@@ -114,6 +123,60 @@ export default function Structure() {
     getOrgData();
   }, [isAuthReady, token, user?.orgId]);
 
+  useEffect(() => {
+    if (!isAuthReady || !token || !selectedBuildingId) {
+      setStructureStatus(null);
+      return;
+    }
+
+    const loadStructureStatus = async () => {
+      try {
+        setIsStatusLoading(true);
+
+        const status = await getBuildingStructureStatus(
+          selectedBuildingId,
+          token,
+        );
+
+        setStructureStatus(status);
+      } catch (error) {
+        console.error("Failed to load building structure status:", error);
+        setStructureStatus(null);
+      } finally {
+        setIsStatusLoading(false);
+      }
+    };
+
+    loadStructureStatus();
+  }, [isAuthReady, token, selectedBuildingId]);
+
+  const renderCountStatus = (
+    count: number | null | undefined,
+    label: string,
+  ) => {
+    if (isStatusLoading) {
+      return (
+        <span className="text-xs text-muted-foreground">
+          {t_setupGuide("status.loading")}
+        </span>
+      );
+    }
+
+    if (count === null || count === undefined) {
+      return (
+        <span className="text-xs text-destructive">
+          {t_setupGuide("status.unavailable")}
+        </span>
+      );
+    }
+
+    return (
+      <span className="rounded-full bg-primary/10 px-2.5 py-1 text-xs font-medium text-primary">
+        {count} {label}
+      </span>
+    );
+  };
+
   return (
     <div className="mx-2 mb-2 flex min-h-0 flex-1 flex-col md:ms-0">
       <PageCard contentClassName="gap-y-4 p-8 md:p-12">
@@ -176,6 +239,10 @@ export default function Structure() {
                       title: t_setupGuide("steps.floors.title"),
                       description: t_setupGuide("steps.floors.description"),
                       icon: <Layers className="size-5 text-primary" />,
+                      status: renderCountStatus(
+                        structureStatus?.floorsCount,
+                        t_setupGuide("status.labels.floors"),
+                      ),
                       action: (
                         <Button
                           size="sm"
@@ -195,6 +262,10 @@ export default function Structure() {
                       title: t_setupGuide("steps.staircases.title"),
                       description: t_setupGuide("steps.staircases.description"),
                       icon: <DoorStairwell className="size-5 text-primary" />,
+                      status: renderCountStatus(
+                        structureStatus?.staircasesCount,
+                        t_setupGuide("status.labels.staircases"),
+                      ),
                       action: (
                         <Button
                           size="sm"
@@ -220,6 +291,10 @@ export default function Structure() {
                           className="h-5 w-5 object-contain"
                         />
                       ),
+                      status: renderCountStatus(
+                        structureStatus?.elevatorsCount,
+                        t_setupGuide("status.labels.elevators"),
+                      ),
                       action: (
                         <Button
                           size="sm"
@@ -239,6 +314,10 @@ export default function Structure() {
                       title: t_setupGuide("steps.units.title"),
                       description: t_setupGuide("steps.units.description"),
                       icon: <DoorClosed className="size-5 text-primary" />,
+                      status: renderCountStatus(
+                        structureStatus?.unitsCount,
+                        t_setupGuide("status.labels.units"),
+                      ),
                       action: (
                         <Button
                           size="sm"

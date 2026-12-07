@@ -6,7 +6,7 @@ import { createClientId } from "@/lib/create-client-id";
 import InsetPanel from "@/components/custom/InsetPanel";
 import { AuthContext } from "@/context/AuthProvider";
 // import BuildingType from "@/components/custom/building/BuildingType";
-import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
+
 import GeoSelector from "@/components/custom/GeoSelector";
 import SingleBuildingFields from "@/components/custom/building/SingleBuildingFields";
 import ResidentialComplexFields from "@/components/custom/building/ResidentialComplexFields";
@@ -16,8 +16,9 @@ import type { ComplexDraft } from "@/components/custom/building/ResidentialCompl
 //import type { ComplexBuildingDraft } from "@/components/custom/building/ResidentialComplexFields";
 import PageCard from "@/components/custom/PageCard";
 import PageHeader from "@/components/custom/PageHeader";
-import { Building2, Pencil, AlertCircleIcon } from "lucide-react";
+import { Building2, Pencil } from "lucide-react";
 import ErrorState from "@/components/custom/feedback/ErrorState";
+import { toast } from "sonner";
 
 function SkeletonBox({ className = "" }) {
   return <div className={`animate-pulse rounded-md bg-muted ${className}`} />;
@@ -147,7 +148,7 @@ export default function Building() {
   const [geoId, setGeoId] = useState("");
   const [isLoading, setIsLoading] = useState(true);
   const [loadError, setLoadError] = useState<string | null>(null);
-  const [error, setError] = useState<string | null>(null);
+
   const [building, setBuilding] = useState<BuildingDraft>({
     buildingId: null,
     buildingName: "",
@@ -292,7 +293,6 @@ export default function Building() {
           errorBody,
         );
 
-        setError("AddEditBuildingFailed");
         return null;
       }
 
@@ -301,14 +301,12 @@ export default function Building() {
       return mapBuildingResponse(addEditRet.data);
     } catch (error) {
       console.error("Add Edit Building Error:", error);
-      setError("AddEditBuildingFailed");
+
       return null;
     }
   };
 
   const hanleSaveData = async () => {
-    setError(null);
-
     try {
       const isEditingOrg = complex.orgId > 0;
 
@@ -333,11 +331,10 @@ export default function Building() {
         },
       );
 
-      console.log("Organization response:", orgResponse.status);
-
       if (!orgResponse.ok) {
         const errorBody = await orgResponse.text();
-        throw new Error(`Request failed: ${orgResponse.status} - ${errorBody}`);
+        console.error("Organization save error:", errorBody);
+        throw new Error("SaveOrganizationFailed");
       }
 
       // ذخیره ساختمان فقط برای سازمان تک‌ساختمانی
@@ -350,20 +347,25 @@ export default function Building() {
 
         setBuilding(savedBuilding);
       }
+
+      toast.success(t_building("toast.saveSuccess"));
     } catch (error) {
       console.error("Failed to save organization or building:", error);
-      setError(
-        error instanceof Error ? error.message : "SaveOrganizationFailed",
-      );
+
+      const errorKey =
+        error instanceof Error && error.message === "AddEditBuildingFailed"
+          ? "AddEditBuildingFailed"
+          : "SaveOrganizationFailed";
+
+      toast.error(t_building(`errors.${errorKey}`));
     }
   };
 
   const handleSaveBuilding = async (buildingData: BuildingDraft) => {
-    setError(null);
-
     const savedBuilding = await AddEditBuilding(buildingData);
 
     if (!savedBuilding) {
+      toast.error(t_building("errors.AddEditBuildingFailed"));
       throw new Error("AddEditBuildingFailed");
     }
 
@@ -382,12 +384,12 @@ export default function Building() {
         buildings: [...prev.buildings, savedBuilding],
       }));
     }
+
+    toast.success(t_building("toast.buildingSaveSuccess"));
   };
 
   const handleDeleteBuilding = async (buildingData: BuildingDraft) => {
     if (!buildingData.buildingId) return;
-
-    setError(null);
 
     try {
       const response = await fetch(
@@ -403,9 +405,9 @@ export default function Building() {
 
       if (!response.ok) {
         const errorBody = await response.text();
+
         console.error("Delete Building Error:", response.status, errorBody);
 
-        setError("DeleteBuildingFailed");
         throw new Error("DeleteBuildingFailed");
       }
 
@@ -415,9 +417,13 @@ export default function Building() {
           (item) => item.buildingId !== buildingData.buildingId,
         ),
       }));
+
+      toast.success(t_building("toast.deleteSuccess"));
     } catch (error) {
       console.error("Delete Building Error:", error);
-      setError("DeleteBuildingFailed");
+
+      toast.error(t_building("errors.DeleteBuildingFailed"));
+
       throw error;
     }
   };
@@ -481,17 +487,6 @@ export default function Building() {
         <Button className="px-2" onClick={hanleSaveData}>
           {t_building("save")}
         </Button>
-
-        {error && (
-          <Alert
-            variant="destructive"
-            className="neumorphic-alert mt-2 md:mt-8 "
-          >
-            <AlertCircleIcon />
-            <AlertTitle>{t_building("error")}</AlertTitle>
-            <AlertDescription>{t_building(`errors.${error}`)}</AlertDescription>
-          </Alert>
-        )}
       </PageCard>
     </div>
   );
