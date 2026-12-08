@@ -6,6 +6,7 @@ type Step = {
   icon?: ReactNode;
   content?: ReactNode;
   action?: ReactNode;
+  status?: ReactNode;
 };
 
 type VerticalStepperProps = {
@@ -33,9 +34,12 @@ export default function VerticalStepper({ steps }: VerticalStepperProps) {
             <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
               {/* عنوان و توضیحات */}
               <div className="min-w-0">
-                <div className="flex min-h-8 items-center gap-2">
+                <div className="flex min-h-8 flex-wrap items-center gap-2">
                   {step.icon}
+
                   <h4 className="text-sm font-semibold">{step.title}</h4>
+
+                  {step.status}
                 </div>
 
                 {step.description && (

@@ -10,7 +10,9 @@
     "errors": {
       "usernameRequired": "Please enter your username.",
       "passwordRequired": "Please enter your password.",
-      "bothRequired": "Please enter your username and password."
+      "bothRequired": "Please enter your username and password.",
+      "invalidCredentials": "The username or password is incorrect.",
+      "loginFailed": "Login failed. Please try again."
     }
   },
   "footer": {
@@ -133,6 +135,11 @@
     "residentialComplexDelBuildingdesc2": "? This action cannot be undone.",
     "residentialComplexDelBuildingButton": "Delete Building",
     "residentialComplexCancelButton": "Cancel",
+    "toast": {
+      "saveSuccess": "Information saved successfully.",
+      "buildingSaveSuccess": "Building information saved successfully.",
+      "deleteSuccess": "Building deleted successfully."
+    },
     "error": "Error",
     "errors": {
       "AddEditBuildingFailed": "An error occurred while creating or updating the building.",
@@ -174,6 +181,16 @@
     "physicalStructureGuide": {
       "title": "Complete the Building's Physical Structure",
       "description": "Complete the following steps in order to prepare the building's physical structure for management.",
+      "status": {
+        "loading": "Checking...",
+        "unavailable": "Status unavailable",
+        "labels": {
+          "floors": "floors",
+          "staircases": "staircases",
+          "elevators": "elevators",
+          "units": "units"
+        }
+      },
       "steps": {
         "floors": {
           "title": "Floors",
@@ -203,6 +220,18 @@
       "title": "Floor Management",
       "description": "Define the number of floors in the building and create or edit their names.",
       "backTobuildingStructure": "Physical Building Structure",
+      "generateSuccess": "The floor list has been updated based on the new counts.",
+      "saveSuccess": "Floor changes saved successfully.",
+      "saveError": "Failed to save floor changes. Please try again.",
+      "loadStatus": {
+        "loading": "Checking building structure...",
+        "error": "Failed to check building structure. Please reload the page."
+      },
+      "loadFloors": {
+        "loading": "Loading floors...",
+        "error": "Failed to load floors. Please reload the page."
+      },
+
       "guide": {
         "title": "Floor Classification Guide",
         "intro": "Before you begin, learn the difference between these three categories.",
@@ -259,6 +288,11 @@
         "generate": "Generate Floor List",
         "save": "Save Floors"
       }
+    },
+    "staircase": {
+      "title": "Staircase Management",
+      "description": "Specify the number of staircases in the building, and define or edit their names, types, and floor access.",
+      "backTobuildingStructure": "Building Physical Structure"
     }
   },
   "geo": {

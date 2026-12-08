@@ -7,7 +7,6 @@ import GeoSelector from "@/components/custom/GeoSelector";
 import { LoaderCircle } from "lucide-react";
 import { useTranslations } from "next-intl";
 // import OrganType from "@/components/custom/OrganType";
-import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Field, FieldGroup, FieldLabel } from "@/components/ui/field";
 
 import { Input } from "@/components/ui/input";
@@ -18,13 +17,10 @@ import InsetPanel from "@/components/custom/InsetPanel";
 import BackgroundShell from "@/components/custom/BackgroundShell";
 import PageHeader from "@/components/custom/PageHeader";
 
-import {
-  UserRoundPlus,
-  ShieldUser,
-  BuildingComplex,
-  AlertCircleIcon,
-} from "lucide-react";
+import { UserRoundPlus, ShieldUser, BuildingComplex } from "lucide-react";
 import BuildingType from "@/components/custom/building/BuildingType";
+import { toast } from "sonner";
+
 type locale = "fa" | "en";
 export default function Signup() {
   const router = useRouter();
@@ -39,63 +35,51 @@ export default function Signup() {
   const [submitted, setSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [orgType, setOrgType] = useState(1001);
-  const [error, setError] = useState<
-    | "usernameRequired"
-    | "passwordRequired"
-    | "confirmPasswordRequired"
-    | "organizationNameRequired"
-    | "geoIdRequired"
-    | "passwordAndConfirmAreDifferent"
-    | "passwordLength"
-    | "usernameLength"
-    | "signupFailed"
-    | ""
-  >("");
 
   const submit = async (e: SyntheticEvent<HTMLFormElement>) => {
     if (isSubmitting) return;
     e.preventDefault();
     setSubmitted(true);
-    setError("");
+    // setError("");
 
     // Validation
     if (!username.trim()) {
-      setError("usernameRequired");
+      toast.error(t(`errors.usernameRequired`));
       return;
     }
 
     if (!password) {
-      setError("passwordRequired");
+      toast.error(t(`errors.passwordRequired`));
       return;
     }
 
     if (!confirmPassword) {
-      setError("confirmPasswordRequired");
+      toast.error(t(`errors.confirmPasswordRequired`));
       return;
     }
 
     if (!orgName.trim()) {
-      setError("organizationNameRequired");
+      toast.error(t(`errors.organizationNameRequired`));
       return;
     }
 
     if (!geoId) {
-      setError("geoIdRequired");
+      toast.error(t(`errors.geoIdRequired`));
       return;
     }
 
     if (password !== confirmPassword) {
-      setError("passwordAndConfirmAreDifferent");
+      toast.error(t(`errors.passwordAndConfirmAreDifferent`));
       return;
     }
 
     if (password.length < 8 || password.length > 100) {
-      setError("passwordLength");
+      toast.error(t(`errors.passwordLength`));
       return;
     }
 
     if (username.trim().length < 3 || username.trim().length > 100) {
-      setError("usernameLength");
+      toast.error(t(`errors.usernameLength`));
       return;
     }
 
@@ -120,7 +104,7 @@ export default function Signup() {
         const errorBody = await response.text();
         console.error("Signup API error:", response.status, errorBody);
 
-        setError("signupFailed");
+        toast.error(t("errors.signupFailed"));
         return;
       }
 
@@ -129,7 +113,7 @@ export default function Signup() {
       router.push(`/${locale}/login?registered=true`);
     } catch (error) {
       console.error("Signup request failed:", error);
-      setError("signupFailed");
+      toast.error(t("errors.signupFailed"));
     } finally {
       setIsSubmitting(false);
     }
@@ -275,19 +259,6 @@ export default function Signup() {
 
                     {/* </Field> */}
                   </FieldGroup>
-
-                  {error && (
-                    <Alert
-                      variant="destructive"
-                      className="neumorphic-alert mt-2 md:mt-8 "
-                    >
-                      <AlertCircleIcon />
-                      <AlertTitle>{t("error")}</AlertTitle>
-                      <AlertDescription>
-                        {t(`errors.${error}`)}
-                      </AlertDescription>
-                    </Alert>
-                  )}
                 </InsetPanel>
               </div>
               <Button
