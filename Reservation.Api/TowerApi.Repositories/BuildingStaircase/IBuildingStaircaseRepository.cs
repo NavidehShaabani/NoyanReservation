@@ -17,6 +17,6 @@ namespace TowerApi.Repositories.BuildingStaircase
 
         Task<int> SetActiveAsync(long buildingStaircaseId, bool isActive, int userId);
 
-        Task<int> DeleteAsync(long buildingStaircaseId, int userId);
+        Task<int> DeleteAsync(long buildingId, int userId);
     }
 }

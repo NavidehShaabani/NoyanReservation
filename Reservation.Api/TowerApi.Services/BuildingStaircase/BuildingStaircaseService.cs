@@ -149,17 +149,17 @@ namespace TowerApi.Services.BuildingStaircase
         }
 
         public async Task<(int ResultCode, string MessageKey)> DeleteAsync(
-            long buildingStaircaseId, long currentUserId)
+            long buildingId, long currentUserId)
         {
             var userId = ValidateUserId(currentUserId);
             if (!userId.HasValue)
                 return (400, "BuildingStaircase.InvalidUserId");
 
-            if (buildingStaircaseId <= 0)
+            if (buildingId <= 0)
                 return (400, "BuildingStaircase.InvalidId");
 
             var resultCode = await _repository.DeleteAsync(
-                buildingStaircaseId, userId.Value);
+                buildingId, userId.Value);
 
             return (resultCode, GetMessageKey(resultCode, "Delete"));
         }

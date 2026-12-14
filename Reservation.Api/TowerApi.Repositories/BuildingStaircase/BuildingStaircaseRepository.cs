@@ -189,12 +189,12 @@ namespace TowerApi.Repositories.BuildingStaircase
             return parameters.Get<int>("@ResultCode");
         }
 
-        public async Task<int> DeleteAsync(long buildingStaircaseId, int userId)
+        public async Task<int> DeleteAsync(long buildingId, int userId)
         {
             using var connection = _connectionFactory.CreateConnection();
 
             var parameters = new DynamicParameters();
-            parameters.Add("@BuildingStaircaseId", buildingStaircaseId, DbType.Int64);
+            parameters.Add("@BuildingId", buildingId, DbType.Int64);
             parameters.Add("@UserId", userId, DbType.Int32);
             parameters.Add("@ResultCode", dbType: DbType.Int32,
                 direction: ParameterDirection.Output);

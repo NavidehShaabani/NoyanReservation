@@ -24,6 +24,6 @@ namespace TowerApi.Services.BuildingStaircase
             long buildingStaircaseId, bool isActive, long currentUserId);
 
         Task<(int ResultCode, string MessageKey)> DeleteAsync(
-            long buildingStaircaseId, long currentUserId);
+            long buildingId, long currentUserId);
     }
 }
