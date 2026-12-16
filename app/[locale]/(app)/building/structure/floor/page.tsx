@@ -398,7 +398,7 @@ export default function Floor() {
       if (Number(groundFloorCount) === 1) {
         groundFloors.push({
           floorNumber: 0,
-          floorCode: "g",
+          floorCode: "G",
           floorName: "همکف ",
           floorNameEn: "ground ",
           floorType: 1802,
@@ -407,7 +407,7 @@ export default function Floor() {
         for (let i = 0; i < Number(groundFloorCount); i++) {
           groundFloors.push({
             floorNumber: i,
-            floorCode: "g-" + i.toString(),
+            floorCode: "G-" + i.toString(),
             floorName: "همکف " + i.toString(),
             floorNameEn: "ground " + i.toString(),
             floorType: 1802,
@@ -421,7 +421,7 @@ export default function Floor() {
         aboveGroundFloors.push({
           // floorNumber: groundFloors.length,
           floorNumber: 1,
-          floorCode: "f",
+          floorCode: "F",
           floorName: "طبقه ",
           floorNameEn: "floor ",
           floorType: 1803,
@@ -692,11 +692,16 @@ export default function Floor() {
         <PageHeader
           title={t("title")}
           description={
-            buildingName
-              ? `${t("description")} · ${
-                  locale === "fa" ? "ساختمان:" : "Building:"
-                } ${buildingName}`
-              : t("description")
+            buildingName ? (
+              <>
+                <span>{t("description")}</span>
+                <span className="block mt-1 font-semibold text-foreground">
+                  {locale === "fa" ? "ساختمان:" : "Building:"} {buildingName}
+                </span>
+              </>
+            ) : (
+              t("description")
+            )
           }
           icon={<Layers className="size-5" />}
           backHref={`/${locale}/building/structure?buildingId=${buildingId}`}

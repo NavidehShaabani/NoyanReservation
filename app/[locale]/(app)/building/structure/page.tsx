@@ -206,17 +206,14 @@ export default function Structure() {
             )}
 
             {/* نمایش مشخصات ساختمان انتخاب‌شده */}
-            {selectedBuilding && (
+            {/* {selectedBuilding && (
               <InsetPanel className="flex items-center gap-3 p-4">
                 <div className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
                   <Building2 className="size-5" />
                 </div>
 
                 <div className="min-w-0">
-                  {/* <p className="text-xs text-muted-foreground">
-                    {t("buildingSelector.buildingLabel")}
-                  </p> */}
-
+            
                   <p className="mt-1 truncate text-sm font-semibold">
                     {selectedBuilding.buildingName}
                   </p>
@@ -228,11 +225,33 @@ export default function Structure() {
                   )}
                 </div>
               </InsetPanel>
-            )}
+            )} */}
 
             {/* مراحل تنظیم ساختار فقط پس از انتخاب ساختمان */}
             {selectedBuildingId !== null && (
               <InsetPanel className="p-4">
+                {selectedBuilding && (
+                  <div className="mb-5 flex items-center gap-3 rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-4">
+                    <div className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-700 dark:text-emerald-400">
+                      <Building2 className="size-5" />
+                    </div>
+
+                    <div className="min-w-0">
+                      <p className="text-sm font-semibold text-emerald-800 dark:text-emerald-300">
+                        {t_setupGuide("activeBuilding.title")}
+                      </p>
+
+                      <p className="mt-1 truncate text-base font-bold">
+                        {selectedBuilding.buildingName}
+                      </p>
+
+                      <p className="mt-1 text-xs text-muted-foreground">
+                        {t_setupGuide("activeBuilding.description")}
+                      </p>
+                    </div>
+                  </div>
+                )}
+
                 <VerticalStepper
                   steps={[
                     {
@@ -272,7 +291,7 @@ export default function Structure() {
                           variant="outline"
                           onClick={() =>
                             router.push(
-                              `/${locale}/building/edit?buildingId=${selectedBuildingId}`,
+                              `/${locale}/building/structure/staircase?buildingId=${selectedBuildingId}&buildingName=${encodeURIComponent(selectedBuilding?.buildingName ?? "")}`,
                             )
                           }
                         >

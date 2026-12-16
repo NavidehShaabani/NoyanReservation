@@ -1,0 +1,1543 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="google-site-verification" content="7d6ae31bf7d4f993">
+    <title>University degrees - anabin: Information portal on foreign educational qualifications</title>
+    <meta id="meta-description" name="description" content="The information portal anabin informs about the evaluation of foreign university qualifications in Germany.">
+    <link rel="stylesheet" type="text/css" href="University%20degrees%20-%20anabin_%20Information%20portal%20on%20foreign%20educational%20qualifications_files/main_1m8b.css">
+    <script async="" src="University%20degrees%20-%20anabin_%20Information%20portal%20on%20foreign%20educational%20qualifications_files/matomo_1m8b.js"></script><script nomodule="" src="University%20degrees%20-%20anabin_%20Information%20portal%20on%20foreign%20educational%20qualifications_files/polyfill_1m8b.js"></script>
+    <meta name="google-site-verification" content="....">
+
+    <link rel="apple-touch-icon" sizes="57x57" href="https://anabin.kmk.org/public/resources/icons/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="https://anabin.kmk.org/public/resources/icons/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="https://anabin.kmk.org/public/resources/icons/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="https://anabin.kmk.org/public/resources/icons/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="https://anabin.kmk.org/public/resources/icons/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="https://anabin.kmk.org/public/resources/icons/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="https://anabin.kmk.org/public/resources/icons/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="https://anabin.kmk.org/public/resources/icons/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://anabin.kmk.org/public/resources/icons/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="https://anabin.kmk.org/public/resources/icons/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://anabin.kmk.org/public/resources/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="https://anabin.kmk.org/public/resources/icons/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://anabin.kmk.org/public/resources/icons/favicon-16x16.png">
+    <link rel="manifest" href="https://anabin.kmk.org/public/resources/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="assets/icons/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+
+    <!-- Matomo -->
+    <script>
+      var _paq = window._paq = window._paq || [];
+      /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+      _paq.push(['trackPageView']);
+      _paq.push(['enableLinkTracking']);
+      (function()
+
+    {     var u="https://analytics.init.de/";     _paq.push(['setTrackerUrl', u+'matomo.php']);     _paq.push(['setSiteId', '117']);     var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];     g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);   }
+    )();
+    </script>
+    <!-- End Matomo Code -->
+
+<script defer="defer" src="University%20degrees%20-%20anabin_%20Information%20portal%20on%20foreign%20educational%20qualifications_files/index_1m8b.js"></script></head>
+<body class="preventYScroll">
+<div class="page-wrapper">
+    <header id="navigation" class="p-navigation is-dark">
+        <div class="p-navigation__row">
+            <div class="p-navigation__banner">
+                <a href="#drawer" id="headerMenuToggle" class="p-side-navigation__toggle js-drawer-toggle" aria-controls="drawer">
+        <!--            <i class="p-icon--menu is-light"></i>-->
+                </a>
+        <!--        <a href="#navigation" class="p-navigation__toggle--open" title="menu">Menu</a>-->
+        <!--        <a href="#navigation-closed" class="p-navigation__toggle--close" title="close menu"><i-->
+        <!--                class="p-icon--close is-light"></i></a>-->
+            </div>
+            <nav class="p-navigation__nav" aria-label="sub navigation">
+                <!--        <span class="u-off-screen">-->
+                <!--          <a href="#main-content">Zum Inhalt</a>-->
+                <!--        </span>-->
+                <ul class="p-navigation__items nav-externe_links">
+                            <li class="p-navigation__item">
+                                    <a href="https://zab.kmk.org/de/zeugnisbewertung" class="p-navigation__link p-link--external" target="_blank" title="Link to external website. A new browser window will open.">Certificate evaluation</a>
+                            </li>
+                            <li id="redirectToHeader" class="d-none p-navigation__item">
+                                <a href="https://anabin.kmk.org/db/weiter-zu" class="p-navigation__link">GfG</a>
+                            </li>
+                </ul>
+                <ul id="loginHeader" data-logged-in="false" class="p-navigation__items userMobil">
+                    <li class="p-navigation__item p-subnav accountNoMenu" id="accountMenu">
+                        <a class="p-subnav__toggle p-navigation__link" aria-controls="account-menu">
+                            <span class="p-navigation__link--user-login" id="user">Authorities login</span> <i class="p-icon--user is-light"></i>
+                        </a>
+                        <ul class="p-subnav__items--right" id="account-menu" aria-hidden="true">
+                            <li id="profile" class="d-none">
+                                <a href="https://anabin.kmk.org/db/profil" class="p-subnav__item" aria-current="">
+                                    Profil bearbeiten
+                                </a>
+                            </li>
+                            <li id="passwordResetMenuItem" class="d-none">
+                                <a href="https://anabin.kmk.org/db/login?passwordReset" class="p-subnav__item" aria-current="">
+                                    Passwort ändern
+                                </a>
+                            </li>
+                            <li id="signInOut" class="d-none">
+                                <a class="p-subnav__item" aria-current="">
+                                    Abmelden
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="https://anabin.kmk.org/cms/public/startseite" title="Home" class="home">Home</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        
+    </header>
+    <div id="modalDrawer" class=""><div class="p-modal resizable openDegreeModal maximized" aria-hidden="false" aria-controls="false" id="68628ab38be6c57bee56e063" style="">
+            
+                <header class="p-modal__header">
+                <div class="draggable modal-header-buttons window-bar">
+<!--                            <span class="draggable p-button&#45;&#45;base has-icon" title="Hier klicken und bewegen"><i class="p-icon&#45;&#45;drag"></i></span>-->
+                            <button title="Print" id="printModalButton" class="u-no-print p-button--base has-icon" aria-label="Minimize active modal" aria-controls="modal">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="23" height="23" viewBox="0 0 24.993 24.993"><defs><style>.a{fill:none;stroke:#ffffff;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8px;}</style></defs><g transform="translate(-2 -2)"><path class="a" d="M9,11.048V3H22.8v8.048" transform="translate(-1.401 0)"></path><path class="a" d="M7.6,23.847H5.3a2.3,2.3,0,0,1-2.3-2.3V15.8a2.3,2.3,0,0,1,2.3-2.3H23.694a2.3,2.3,0,0,1,2.3,2.3v5.748a2.3,2.3,0,0,1-2.3,2.3h-2.3" transform="translate(0 -2.452)"></path><path class="a" d="M9,21H22.8v9.2H9Z" transform="translate(-1.401 -4.204)"></path></g></svg>
+                                <div class="d-none">          
+                                    The MIT License (MIT) Copyright (c) 2019-2020 The Bootstrap Authors Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+                                </div>
+                            </button><button title="Fold in" id="minimizeModalButton" class="u-no-print p-button--base has-icon aria-label=" minimize="" active="" modal"="" aria-controls="modal">
+                                <i class="p-icon--minus is-light"></i></button>                            
+                            <button title="Reset" id="maximizeModalButton" class="u-no-print p-button--base has-icon aria-label=" maximize="" active="" modal"="" aria-controls="modal">
+                                <i class="is-light p-icon--canvas mirror-center-x"></i></button>
+                            <button title="Close" id="removeModalButton" class="u-no-print p-button--base has-icon" aria-label="Close active modal" aria-controls="modal">
+                                 <i class="p-icon--close is-light"></i></button>
+                            
+                        </div>
+                    <div class="info-bar">
+                            
+                        <div class="row">
+<!--                        https://beige-unimaginable-idols.awork.io/tasks/5858e957-a759-ec11-94f6-501ac527997d/details-->
+                            <p><b>Country:</b> Iran</p>
+                             
+                        </div>
+                        <div class="row">
+<!--                        https://beige-unimaginable-idols.awork.io/tasks/5858e957-a759-ec11-94f6-501ac527997d/details-->
+                            <p><b>Closing:</b> Karshenasi arshad reshteh-ye mohandesi-ye kampiuter, narmafzar  </p>
+                             
+                        </div>
+                    </div>
+                </header>
+        
+            <div class="p-modal__dialog" role="dialog">
+                <div id="modal-description">
+                    <div class="p-accordion">
+                        <ul class="p-accordion__list preventXScroll">
+                            
+                            <li class="p-accordion__group">
+                                 <button type="button" class="p-accordion__tab--with-title" aria-expanded="true">
+                                    <h2 class="p-accordion__title">Description</h2>
+                                </button>
+                                <section class="p-accordion__panel" aria-hidden="false">
+                                    <div class="row">
+                                        <div class="col-14">
+      <table class="detail-view"><tbody><tr>
+            <th>Closing</th>
+            <td class=""><span class="max-width-80-ch">Karshenasi arshad reshteh-ye mohandesi-ye kampiuter, Narmafzar</span>  </td>
+        </tr><tr>
+            <th>Degree (German translation)</th>
+            <td class=""><span class="max-width-80-ch">Master in Computer Engineering, Software</span></td>
+        </tr><tr>
+            <th>Closing type</th>
+            <td class="">    
+                <span class="d-block max-width-80-ch clickable" role="button" id="openDegreeTypeInformationModal" parameter="6729e7424a3c434b0b3c1779">
+                   <i class="p-icon--information"></i> Karshenasi arshad
+                </span>
+            </td>
+        </tr><tr>
+            <th>Field of study</th>
+            <td class=""><span class="max-width-80-ch">mohandesi-ye kampiuter, narmafzar</span> </td>
+        </tr><tr>
+            <th>Field of study (German translation)</th>
+            <td class=""><span class="max-width-80-ch">Computer Engineering, Software</span> </td>
+        </tr><tr>
+            <th>Graduation class</th>
+            <td class="">    
+                <span class="d-block max-width-80-ch clickable" role="button" id="openDegreeClassInformationModal" parameter="6729e7414a3c434b0b3c14ce">
+                   <i class="p-icon--information"></i> A5
+                </span>
+            </td>
+        </tr><tr>
+            <th>Commentary</th>
+            <td class=""><span class="max-width-80-ch"><div class="cke-render"><div class="cke-render"><div class="cke-render"><div class="cke-render"><p>With the Master’s degree (Karshenasi arshad), the successful completion of the usually two-year postgraduate studies with the preparation of a scientific work (Thesis) is proven, which in Iran is the prerequisite for the admission of a doctoral degree program.</p></div></div></div></div></span></td>
+        </tr><tr><td colspan="2" class="content-override u-no-padding"><table class="sub-table"><tbody><tr class="col-header"><th>Other name for this degree</th><th>Language</th><th>German translation</th><th>Commentary</th></tr><tr>
+                <td>
+                        <span>کارشناسی ارشد رشته مهندسی کامپیوتر، نرم افزار</span>                                
+                   
+                </td>
+            
+                <td>
+                        <span>Persian</span>                                
+                   
+                </td>
+            <td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table></td></tr></tbody></table>
+      
+      
+
+                                        </div>
+                                    </div>
+                                </section>
+                            </li>  
+                            
+                              
+                            
+                            <li class="p-accordion__group">
+                                 <button type="button" class="p-accordion__tab--with-title" aria-expanded="true">
+                                    <h2 class="p-accordion__title">Assessment</h2>
+                                </button>
+                                <section class="p-accordion__panel" aria-hidden="false">
+                                    <div class="row">
+                                        <div class="col-14">
+                                                <table class="sub-table"><tbody><tr class="col-header"><th><span class="clickable" id="openEquivalencesInformationModal" parameter="">Equivalence class</span></th><th>Corresponding dt. Closing type</th><th>Commentary</th></tr><tr>
+                <td>
+                        <span>Corresponds</span>                                
+                   
+                </td>
+            
+                <td>
+                        
+                            <span class="clickable" id="openEquivalenceGermanDegreeTypeInformationModal" parameter="6729e7424a3c434b0b3c14de">
+                                <i class="p-icon--information">
+                                </i>    
+                                Master / Master - consecutive
+                            </span>
+                                                        
+                   
+                </td>
+            
+                <td>
+                        <span><p>The foreign degree corresponds to a German university degree at the master's level.</p></span>                                
+                   
+                </td>
+            </tr></tbody></table>
+                                        </div>
+                                    </div>
+                                </section>
+                            </li>  
+                            
+                              
+                            
+                             
+    
+                            
+                              
+                            
+                              
+
+                      </ul>
+                    </div>
+                </div>
+            </div>
+        </div></div><div id="modalOrderHandler" class="d-none">
+                <button title="Vorherige Seite" id="previousModalButton">
+                    <i class="p-icon--chevron-up is-light" style="transform:rotate(90deg)"></i>
+                </button>
+                <button title="Nächstes Seite" id="nextModalButton">
+                    <i class="p-icon--chevron-down is-light" style="transform:rotate(270deg)"></i>
+                </button>
+           </div>
+    <div class="headerLogos">
+        <div class="logos">
+                <div class="col-12">
+            <!--        <img src="/resources/img/anabin_logo-2016.png" width="217" height="77" alt="Logo anabin" title="Logo anabin">-->
+            <!--        <img src="/resources/img/kmk_zab_logo_2016.png" width="245" height="auto" alt="Logo KMK" title="Logo KMK">-->
+                    <img class="anabinLogo" alt="logo anabin" title="logo anabin">
+                    <img class="kmkLogo" alt="Logo KMK" title="Logo KMK">
+                </div>
+            
+        </div>
+    </div>
+    <main id="main">
+        <div id="notificationsArea">
+            <div class="notifications-list">
+            </div>
+        </div>
+        <div class="grid" id="mainGrid">
+            <div class="row">
+                <div class="col-3">
+                    <div class="p-side-navigation" id="drawer">
+                    
+                    
+                    <!--    <div class="p-side-navigation__overlay js-drawer-toggle" aria-controls="drawer"></div>-->
+                        <nav class="p-side-navigation__drawer" aria-label="side navigation">
+                            <div class="p-side-navigation__drawer-header">
+                                <a href="#" class="p-side-navigation__toggle--in-drawer js-drawer-toggle" aria-controls="drawer">
+                                    Menu
+                                </a>
+                            </div>
+                            <ul class="p-side-navigation__list">
+                    <!--            <li class="p-side-navigation__item--title">-->
+                    <!--                <a class="p-side-navigation__link" aria-current=""-->
+                    <!--                   href="/db/startpage">Startseite</a>-->
+                    <!--            </li>-->
+                                            <a href="https://anabin.kmk.org/cms/public/startseite" class="p-side-navigation__link" aria-current="">Home
+                                                
+                                            </a>
+                    
+                                <li class="p-side-navigation__item  ">
+                                    <a class="p-side-navigation__link" aria-current="page" href="https://anabin.kmk.org/db/hochschulabschluesse">University degrees</a>
+                                </li>
+                                <li class="p-side-navigation__item">
+                                    <a class="p-side-navigation__link" aria-current="" href="https://anabin.kmk.org/db/institutionen">Institutions</a>
+                                </li>
+                                <li id="occupationsAside" class="p-side-navigation__item">
+                                    <a class="p-side-navigation__link" aria-current="" href="https://anabin.kmk.org/db/berufe"><span>Professional qualifications</span></a>
+                                </li>
+                                <li id="certificatesAside" class="p-side-navigation__item">
+                                    <a class="p-side-navigation__link" aria-current="" href="https://anabin.kmk.org/db/schulabschluesse-mit-hochschulzugang"><span>School leaving qualifications with university entrance</span></a>
+                                </li>
+                                <li id="certificatesMsaAside" class="d-none p-side-navigation__item">
+                                    <a class="p-side-navigation__link" aria-current="" href="https://anabin.kmk.org/db/schulabschluesse-ohne-hochschulzugang"><span>Schulabschlüsse ohne Hochschulzugang</span></a>
+                                </li>
+                                <li id="documentsCurriculaGfgAside" class="d-none p-side-navigation__item">
+                                    <a class="p-side-navigation__link" aria-current="" href="https://anabin.kmk.org/db/curricula"><span>Curricula GfG</span></a>
+                                </li>
+                                <li id="expertiseAside" class="d-none p-side-navigation__item">
+                                    <a class="p-side-navigation__link" aria-current="" href="https://anabin.kmk.org/db/mustergutachten"><span>Muster­gutachten</span></a>
+                                </li>
+                                <li class="p-side-navigation__item">
+                                    <a class="p-side-navigation__link" aria-current="" href="https://anabin.kmk.org/db/bildungswesen">Education</a>
+                                </li>
+                    
+                                <li class="p-side-navigation__item">
+                                    <a class="p-side-navigation__link" aria-current="" href="https://anabin.kmk.org/db/glossar">Glossary</a>
+                                </li>
+                                <li class="p-side-navigation__item">
+                                    <a class="p-side-navigation__link" href="https://www.kmk.org/zab/zentralstelle-fuer-auslaendisches-bildungswesen/allgemeines-zur-anerkennung.html" target="_blank" title="Link to external website. A new browser window will open.">Documents</a>
+                                </li>
+                                <li class="p-side-navigation__item">
+                                    <a class="p-side-navigation__link" aria-current="" href="https://anabin.kmk.org/db/anerkennungs-und-beratungsstellen">Recognition and
+                                        Counselling centres
+                                        in Germany</a>
+                                </li>
+                    
+                                <li class="p-side-navigation__item">
+                                    <a class="p-side-navigation__link" aria-current="" href="https://anabin.kmk.org/db/news">News</a>
+                                </li>
+                                <li class="p-side-navigation__item">
+                                    <a class="p-side-navigation__link" aria-current="" href="https://anabin.kmk.org/db/haeufig-gestellte-fragen">FAQ</a>
+                                </li>
+                    
+                    
+                            </ul>
+                                <ul class="p-navigation__items" id="headerMenuInNavAside">
+                                                <li class="p-navigation__item">
+                                                        <a href="https://zab.kmk.org/de/zeugnisbewertung" class="p-navigation__link p-link--external" target="_blank" title="Link zu externer Webseite. Es öffnet sich ein neues Browserfenster.">Zeugnisbewertung</a>
+                                                </li>
+                                    <li id="redirectToAside" class="d-none p-navigation__item">
+                                        <a href="https://anabin.kmk.org/db/weiter-zu" class="p-navigation__link">GfG</a>
+                                    </li>
+                                </ul>
+                        </nav>
+                    </div>
+                    
+                </div>
+                <div class="col-11">
+                    <div class="row">
+                        <script defer="defer" src="University%20degrees%20-%20anabin_%20Information%20portal%20on%20foreign%20educational%20qualifications_files/degrees_1m8b.js"></script><div class="col-11">
+    <!-- FORM -->
+    <section class="sectionForm">
+    <h1 class="module-headline">
+        University degrees
+    </h1>
+    <!-- TABS -->
+    <nav class="p-tabs" aria-label="tabs">
+        <ul class="p-tabs__list" role="tablist">
+            <li class="p-tabs__item" role="presentation">
+                <a href="https://anabin.kmk.org/db/hochschulabschluesse-information" class="p-tabs__link" tabindex="0" role="tab" aria-controls="section1">Info</a>
+            </li>
+            <li class="p-tabs__item" role="presentation">
+                <a href="https://anabin.kmk.org/db/hochschulabschluesse" class="p-tabs__link" role="tab" aria-controls="section2" aria-selected="true">Search for degrees</a>
+            </li>
+            <li class="p-tabs__item" role="presentation">
+                <a href="https://anabin.kmk.org/db/abschlusstypen" class="p-tabs__link" role="tab" aria-controls="section3">Searching for
+                    Degree types</a>
+            </li>
+        </ul>
+    </nav>
+
+    <div class="row">
+        <div class="col-10">
+            <div class="form">
+                <div class="p-form__group">
+                    <label for="searchCountriesInput">Countries</label>
+                    <div class="input-group">
+                        <input type="search" id="searchCountriesInput" name="search" placeholder="Please select" required="" autocomplete="off" class="p-contextual-menu__toggle" aria-controls="menu-3" aria-expanded="false" aria-haspopup="true">
+                        <button type="reset" class="p-button--clear" id="searchCountriesInputResetButton">
+                            <i class="p-icon--close"></i>
+                        </button>
+                    </div>
+                    <div class="filter-chip-list">
+                        <div id="countriesSelectedList">
+                            <!-- degree.js => countriesSelectedList.appendChild(chip) -->
+                        <div class="p-chip" id="6729e86c8dccc94e46b9854c">
+                               
+                    <span class="p-chip__value">Iran</span>
+                    <button class="p-chip__dismiss">
+                        <i class="p-icon--close">Dismiss</i>
+                    </button>
+                    
+             </div></div>
+                    </div>
+                    <div class="p-contextual-menu__dropdown" id="filteredCountriesMenu" aria-hidden="true">
+                        <ul class="p-contextual-menu__group" id="filteredCountriesList"><li>
+                    <a href="#" class="p-contextual-menu__link">Afghanistan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Ägypten</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Albanien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Algerien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Angola</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Antigua and Barbuda</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Argentinien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Armenien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Aserbaidschan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Äthiopien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Australien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Bahrain</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Bangladesch</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Belarus</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Belgien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Belize</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Benin</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Bolivien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Bosnien und Herzegowina</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Botsuana</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Brasilien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Brunei Darussalam</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Bulgarien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Burkina Faso</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Burundi</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Cayman Islands</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Chile</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">China</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Costa Rica</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Côte d'Ivoire</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Dänemark</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Dominikanische Republik</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Dschibuti</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Ecuador</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">El Salvador</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Eritrea</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Estland</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Fidschi</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Finnland</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Frankreich</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Gabun</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Gambia</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Georgien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Ghana</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Griechenland</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Grönland</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Großbritannien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Guatemala</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Guinea</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Guinea-Bissau</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Honduras</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Hongkong - VR China</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Indien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Indonesien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Irak</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Irland</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Island</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Israel</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Italien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Jamaika</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Japan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Jemen</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Jordanien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kambodscha</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kamerun</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kanada</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kap Verde</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kasachstan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Katar</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kenia</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kirgisistan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kolumbien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kongo</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kongo, Demokratische Republik</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Korea (Demokratische Volksrepublik)</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Korea (Republik)</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kosovo</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kroatien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kuba</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kuwait</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Laos</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Lettland</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Libanon</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Liberia</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Libyen</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Liechtenstein</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Litauen</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Luxemburg</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Macau - VR China</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Madagaskar</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Malawi</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Malaysia</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Mali</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Malta</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Marokko</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Mauretanien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Mauritius</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Mexiko</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Moldau</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Monaco</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Mongolei</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Montenegro</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Mosambik</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Myanmar</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Namibia</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Nepal</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Neuseeland</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Nicaragua</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Niederlande</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Niger</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Nigeria</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Nordmazedonien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Norwegen</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Oman</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Österreich</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Osttimor</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Pakistan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Palästina (Autonomiegebiete)</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Panama</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Papua Neuguinea</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Paraguay</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Peru</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Philippinen</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Polen</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Portugal</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Ruanda</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Rumänien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Russische Föderation</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Sambia</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Samoa</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">San Marino</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Saudi-Arabien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Schweden</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Schweiz</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Senegal</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Serbien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Seychellen</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Sierra Leone</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Simbabwe</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Singapur</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Slowakei</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Slowenien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Somalia</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Spanien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Sri Lanka</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">St. Kitts and Nevis</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">St. Lucia</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Südafrika</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Sudan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Südsudan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Syrien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Tadschikistan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Taiwan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Tansania</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Thailand</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Togo</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Tschad</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Tschechien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Tunesien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Türkei</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Turkmenistan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Turks and Caicos Islands</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Uganda</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Ukraine</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Ungarn</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Uruguay</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">USA</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Usbekistan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Vatikanstadt</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Venezuela</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Vereinigte Arabische Emirate</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Vietnam</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Zentralafrikanische Republik</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Zypern (Nord)</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Zypern (Republik)</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Afghanistan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Ägypten</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Albanien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Algerien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Angola</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Antigua and Barbuda</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Argentinien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Armenien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Aserbaidschan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Äthiopien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Australien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Bahrain</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Bangladesch</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Belarus</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Belgien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Belize</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Benin</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Bolivien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Bosnien und Herzegowina</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Botsuana</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Brasilien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Brunei Darussalam</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Bulgarien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Burkina Faso</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Burundi</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Cayman Islands</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Chile</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">China</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Costa Rica</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Côte d'Ivoire</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Dänemark</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Dominikanische Republik</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Dschibuti</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Ecuador</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">El Salvador</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Eritrea</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Estland</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Fidschi</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Finnland</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Frankreich</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Gabun</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Gambia</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Georgien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Ghana</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Griechenland</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Grönland</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Großbritannien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Guatemala</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Guinea</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Guinea-Bissau</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Honduras</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Hongkong - VR China</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Indien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Indonesien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Irak</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Irland</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Island</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Israel</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Italien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Jamaika</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Japan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Jemen</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Jordanien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kambodscha</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kamerun</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kanada</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kap Verde</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kasachstan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Katar</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kenia</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kirgisistan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kolumbien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kongo</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kongo, Demokratische Republik</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Korea (Demokratische Volksrepublik)</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Korea (Republik)</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kosovo</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kroatien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kuba</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Kuwait</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Laos</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Lettland</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Libanon</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Liberia</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Libyen</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Liechtenstein</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Litauen</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Luxemburg</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Macau - VR China</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Madagaskar</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Malawi</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Malaysia</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Mali</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Malta</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Marokko</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Mauretanien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Mauritius</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Mexiko</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Moldau</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Monaco</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Mongolei</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Montenegro</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Mosambik</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Myanmar</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Namibia</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Nepal</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Neuseeland</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Nicaragua</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Niederlande</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Niger</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Nigeria</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Nordmazedonien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Norwegen</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Oman</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Österreich</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Osttimor</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Pakistan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Palästina (Autonomiegebiete)</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Panama</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Papua Neuguinea</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Paraguay</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Peru</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Philippinen</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Polen</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Portugal</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Ruanda</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Rumänien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Russische Föderation</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Sambia</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Samoa</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">San Marino</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Saudi-Arabien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Schweden</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Schweiz</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Senegal</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Serbien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Seychellen</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Sierra Leone</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Simbabwe</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Singapur</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Slowakei</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Slowenien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Somalia</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Spanien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Sri Lanka</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">St. Kitts and Nevis</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">St. Lucia</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Südafrika</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Sudan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Südsudan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Syrien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Tadschikistan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Taiwan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Tansania</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Thailand</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Togo</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Tschad</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Tschechien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Tunesien</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Türkei</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Turkmenistan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Turks and Caicos Islands</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Uganda</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Ukraine</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Ungarn</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Uruguay</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">USA</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Usbekistan</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Vatikanstadt</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Venezuela</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Vereinigte Arabische Emirate</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Vietnam</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Zentralafrikanische Republik</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Zypern (Nord)</a>
+                </li><li>
+                    <a href="#" class="p-contextual-menu__link">Zypern (Republik)</a>
+                </li></ul>
+                    </div>
+                </div>
+
+                <div class="p-form__group">
+                    <div class="p-tooltip--top-left" aria-describedby="btm-rgt">
+                        <label for="degreeTypeSelect">Degree types
+                            <i class="p-icon--information"></i>
+                        </label>
+                        <span class="p-tooltip__message" role="tooltip" id="tp-rght">
+                        It may happen that to a graduation type
+                        No financial statements are available yet.
+                        In this case, you can go to the information
+                        resort to the closing type you
+                        via the search form 'Search for completion types'
+                        can find.
+                        </span>
+
+                    </div>
+                    <div class="input-group">
+                        <select name="degreeTypeSelect" id="degreeTypeSelect"><option value="">All closing types</option><option value="67f6363d1651dd76a8bd1808">Doctora-ye herfei / Doctorate / Doctoral-ye omumi</option><option value="67f634da1651dd76a8bc27af">Doctora-ye takhassosi / Doctoral </option><option value="6729e7424a3c434b0b3c177c">Kardani </option><option value="6729e7424a3c434b0b3c1778">Karshenasi </option><option value="6729e7424a3c434b0b3c1779" selected="selected">Karshenasi arshad</option><option value="6729e7424a3c434b0b3c177a">Karshenasi napeywasteh</option></select>
+                        <button type="button" class="p-button--clear" id="degreeTypeResetButton">
+                            <i class="p-icon--close"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="p-form__group">
+                    <label for="fieldsOfStudySelect">Fields of study</label>
+                    <div class="input-group">
+                        <select name="fieldsOfStudySelect" id="fieldsOfStudySelect" disabled="true"><option value="" selected="selected">All fields of study</option></select>
+                        <button type="button" class="p-button--clear" id="fieldsOfStudyResetButton" disabled="true">
+                            <i class="p-icon--close"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <form class="p-search-box" id="searchForm">
+                    <div class="p-form__group">
+                        <label for="search">Your search</label>
+                        <div class="input-group">
+                            <input id="tableSearchInput" type="search" class="p-search-box__input" name="search" placeholder="Enter one or more search terms" required="" autocomplete="on" value="software">
+
+                            <button type="submit" class="p-button--brand" id="tableSearchButton" title="Start search">
+                                <i class="p-icon--search is-light"></i>
+                            </button>
+                            <button type="reset" class="p-button--clear" id="tableSearchInputResetButton" title="Reset Search">
+                                <i class="p-icon--close"></i>
+                            </button>
+                        </div>
+                    </div>
+                </form>
+
+                </div>
+            </div>
+            <div class="col-2" id="tableResetAllButton"><button type="reset" class="p-button--brand" id="resetAllButton">
+                <i class="p-icon--close is-light"></i>
+                Reset everything
+            </button></div>
+        </div>
+        <!-- WARNHINWEIS -->
+        <div class="row d-none" id="emptyDatasetRow">
+            <div class="col-11">
+                <p>No records were found for this selection!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DATENTABELLE -->
+    <section class="sectionDatatable">
+        <!-- EINGABEHINWEIS -->
+        <div class="row d-none" id="missingCountry">
+            <div class="col-11">
+                <p>Bitte wählen Sie ein Land aus oder geben Sie einen Suchbegriff ein.</p>
+            </div>
+        </div>
+
+        <div class="row" id="dataRow">
+            <div class="col-11">
+                <div class="row">
+                    <div class="col-11">
+                        <div class="pagination-container row">
+                            <ol class="col-7 p-pagination pagination"></ol>
+                        <div class="paginator-information col-2">
+                <select class="limit-select">
+                <option value="10" selected="selected">10 per page</option><option value="25">25 per page</option><option value="50">50 per page</option><option value="100">100 per page</option></select>
+            </div><div class="col-2 total-results">
+                <p>Results 4</p>
+            </div></div>
+                        <table id="dataTable" class="p-table--sortable u-table-layout--auto" aria-label="Degree Table">
+                            <thead id="tableHeader" class="">
+                            <tr>
+                                <!--                            <th id="t-details" class="u-align--right">Details</th>-->
+                                <th id="t-degree" data-overridesortname="nameShort" data-fieldname="nameShortTable" aria-sort="none" class="clickable">Closing</th>
+                                <th id="t-degree-type" data-overridesortname="degreeType.nameShort" data-fieldname="degreeType.nameShortTable">Closing type
+                                </th>
+                                <th id="t-min" data-fieldname="degreeType.studiesMinLength">Duration (min)
+                                </th>
+                                <th id="t-max" data-fieldname="degreeType.studiesMaxLength">Duration (max)
+                                </th>
+                                <th id="t-grade" data-fieldname="degreeType.degreeclass.nameShort">Class
+                                </th>
+                                <th id="t-filed-of-study" data-overridesortname="fieldOfStudy.nameShort" data-fieldname="fieldOfStudy.nameShortTable">
+                                    Field of study
+                                </th>
+                                <th id="t-country" data-fieldname="country.nameShort">Country</th>
+                            </tr>
+                            </thead>
+                            <tbody id="tableBody"><tr class="pointer">
+                        
+                <td aria-label="Closing">Karshenasi arshad reshteh-ye mohandesi-ye fannawari-ye ettelaat, mokhaberate amn tarahi wa tolide narmafzar <br>- Master in Engineering for Information Technology, Secure Telecommunication Software Design and Production</td>
+            
+                <td aria-label="Closing type
+                                ">Karshenasi arshad<br data-moz-translations-id="0">- Master</td>
+            
+                <td aria-label="Duration (min)
+                                ">2 year(s)</td>
+            
+                <td aria-label="Duration (max)
+                                ">3 year(s)</td>
+            
+                <td aria-label="Class
+                                ">A5</td>
+            
+                <td aria-label="
+                                    Field of study
+                                ">mohandesi-ye Fannawari-ye ettelaat, mokhaberate amn Tarahi wa tolide Narmafzar<br>- Engineering for Information Technology, Secure Telecommunication Software Design and Production </td>
+            
+                <td aria-label="Country">Iran</td>
+            
+                    </tr><tr class="pointer">
+                        
+                <td aria-label="Closing">Karshenasi arshad reshteh-ye mohandesi-ye Fannawari-ye ettelaat, tarahi wa tolide narmafzar<br>- Master in Engineering for Information Technology, Software Design and Production</td>
+            
+                <td aria-label="Closing type
+                                ">Karshenasi arshad<br data-moz-translations-id="0">- Master</td>
+            
+                <td aria-label="Duration (min)
+                                ">2 year(s)</td>
+            
+                <td aria-label="Duration (max)
+                                ">3 year(s)</td>
+            
+                <td aria-label="Class
+                                ">A5</td>
+            
+                <td aria-label="
+                                    Field of study
+                                ">mohandesi-ye Fannawari-ye ettelaat, Tarahi wa tolide Narmafzar<br>- Engineering for Information Technology, Software Design and Production </td>
+            
+                <td aria-label="Country">Iran</td>
+            
+                    </tr><tr class="pointer">
+                        
+                <td aria-label="Closing">Karshenasi arshad reshteh-ye mohandesi-ye Fannawari-ye ettelaat, Tarahi wa tolide Narmafzare amuzesh parwaresh<br>- Master in Engineering for Information Technology, Design and Production for Educational Software</td>
+            
+                <td aria-label="Closing type
+                                ">Karshenasi arshad<br data-moz-translations-id="0">- Master</td>
+            
+                <td aria-label="Duration (min)
+                                ">2 year(s)</td>
+            
+                <td aria-label="Duration (max)
+                                ">3 year(s)</td>
+            
+                <td aria-label="Class
+                                ">A5</td>
+            
+                <td aria-label="
+                                    Field of study
+                                ">mohandesi-ye Fannawari-ye ettelaat, Tarahi wa tolide narmafzare amuzesh parwaresh<br>- Engineering for information technology, design and production for educational software </td>
+            
+                <td aria-label="Country">Iran</td>
+            
+                    </tr><tr class="pointer">
+                        
+                <td aria-label="Closing">Karshenasi arshad reshteh-ye mohandesi-ye kampiuter, Narmafzar  <br>- Master in Computer Engineering, Software</td>
+            
+                <td aria-label="Closing type
+                                ">Karshenasi arshad<br data-moz-translations-id="0">- Master</td>
+            
+                <td aria-label="Duration (min)
+                                ">2 year(s)</td>
+            
+                <td aria-label="Duration (max)
+                                ">3 year(s)</td>
+            
+                <td aria-label="Class
+                                ">A5</td>
+            
+                <td aria-label="
+                                    Field of study
+                                ">mohandesi-ye kampiuter, narmafzar <br>- Computer engineering, software </td>
+            
+                <td aria-label="Country">Iran</td>
+            
+                    </tr></tbody>
+                        </table>
+                    </div>
+                </div>
+                <div id="bottom-pagination-container" class="pagination-container row">
+                    <ol class="col-7 p-pagination pagination"></ol>
+                <div class="paginator-information col-2">
+                <select class="limit-select">
+                <option value="10" selected="selected">10 per page</option><option value="25">25 per page</option><option value="50">50 per page</option><option value="100">100 per page</option></select>
+            </div><div class="col-2 total-results">
+                <p>Results 4</p>
+            </div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WARNHINWEIS -->
+
+    <div class="row d-none" id="dataRow">
+        <div class="col-11">
+            <div class="row">
+                <div class="col-7">
+                    <form class="p-search-box" id="searchForm">
+                        <div class="p-form__group">
+                            <div class="input-group">
+                                <input id="tableSearchInput" type="search" class="p-search-box__input" name="search" placeholder="Suchbegriffe eingeben..." required="" autocomplete="on">
+
+                              <button type="submit" class="p-button--brand" id="tableSearchButton" title="Suche starten">
+                                                                  <i class="p-icon--search is-light"></i>
+                                                              </button>
+                                <button type="reset" class="p-button--brand" id="tableSearchInputResetButton" title="Suche zurücksetzen" disabled="disabled">
+                                    <i class="p-icon--close is-light"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="col-4"></div>
+            </div>
+
+            <div class="row">
+                <div class="col-11">
+                    <table id="dataTable" class="p-table--sortable u-table-layout--auto" aria-label="Degree Table">
+                        <thead id="tableHeader">
+                        <tr>
+                            <!--                            <th id="t-details" class="u-align--right">Details</th>-->
+                            <th id="t-degree" data-fieldname="nameShort" aria-sort="none" class="clickable">Abschluss</th>
+                            <th id="t-degree-type" data-fieldname="degreeType.nameShort" aria-sort="none" class="clickable">Abschlusstyp
+                            </th>
+                            <th id="t-min" data-fieldname="degreeType.studiesMinLength" aria-sort="none" class="clickable">Dauer (min)
+                            </th>
+                            <th id="t-max" data-fieldname="degreeType.studiesMaxLength" aria-sort="none" class="clickable">Dauer (max)
+                            </th>
+                            <th id="t-grade" data-fieldname="degreeType.degreeclass.nameShort" aria-sort="none" class="clickable">Klasse
+                            </th>
+                            <th id="t-filed-of-study" data-fieldname="fieldOfStudy.nameShort" aria-sort="none" class="clickable">
+                                Studienrichtung
+                            </th>
+                            <th id="t-country" data-fieldname="country.nameShort" aria-sort="none" class="clickable">Land</th>
+                        </tr>
+                        </thead>
+                        <tbody id="tableBody">
+                        <!-- degree.js => tableBody.appendChild(tr) -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div id="pagination" class="row">
+                <ol class="col-7 p-pagination" id="tablePagination">
+                    <!-- degree.js -> renderPagination                        -->
+                </ol>
+            </div>
+        </div>
+    </div>
+</div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer id="footer"><section class="p-strip">
+    <div class="p-navigation__row">
+        <nav class="footer_navigation p-navigation__nav" aria-label="footer navigation">
+            <ul class="p-navigation__items">
+
+                        <li class="p-navigation__item">
+                                <a href="https://anabin.kmk.org/ueber-anabin" class="p-navigation__link">About anabin</a>
+                        </li>
+                        <li class="p-navigation__item">
+                                <a href="https://anabin.kmk.org/kontakt" class="p-navigation__link">Contact</a>
+                        </li>
+                        <li class="p-navigation__item">
+                                <a href="https://anabin.kmk.org/impressum" class="p-navigation__link">Imprint</a>
+                        </li>
+                        <li class="p-navigation__item">
+                                <a href="https://anabin.kmk.org/hilfe" class="p-navigation__link">Help</a>
+                        </li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="copyright">
+<!--        <button id="openCookies">Cookie-Einstellungen</button>-->
+        <p>© 2026 | Conference of Ministers of Education and Cultural Affairs − Central Office for Foreign Education</p>
+    </div>
+</section>
+</footer>
+    <div class="p-top">
+        <a href="#" class="p-top__link">
+            <i class="p-icon--chevron-up is-light"></i>
+        </a>
+    </div>
+
+</div>
+<div class="spinner d-none">
+    <span class="spin"></span>
+</div>
+<!--<template id="cc">
+    <div class="cc">
+        <div class="cc__hold">
+            <div class="cc__header">
+                <div class="cc__header__headline">
+                    <h2>Datenschutzeinstellungen</h2>
+                </div>
+                <div class="cc__header__description">
+                    <p>
+                        -- Beispiel Text --
+                        Wir verwenden Cookies und ähnliche Technologien auf unserer Website und verarbeiten personenbezogene
+                        Daten
+                        über dich, wie deine IP-Adresse. Wir teilen diese Daten auch mit Dritten. Die Datenverarbeitung kann
+                        mit
+                        deiner Einwilligung oder auf Basis eines berechtigten Interesses erfolgen, dem du in den
+                        individuellen
+                        Datenschutzeinstellungen widersprechen kannst. Du hast das Recht, nur in essenzielle Services
+                        einzuwilligen
+                        und deine Einwilligung in der Datenschutzerklärung zu einem späteren Zeitpunkt zu ändern oder zu
+                        widerrufen.
+                        -- Beispiel Text --
+                    </p>
+                    <p>Weitere Hinweise erhalten Sie in unserer <a href="/datenschutz">Datenschutzerklärung</a></p>
+                </div>
+            </div>
+            <div class="cc__settings">
+                <div class="cc__settings__quick">
+
+                    <button id="denyAll" class="p-button--brand">Ablehnen</button>
+                    <button id="saveSelection" class="d-none p-button--brand">Auswahl erlauben</button>
+                    <button id="acceptAll" class="p-button--brand">Alle zulassen</button>
+                    <a id="toggleDetails" role="button">individuelle Cookie-Einstellungen</a>
+                </div>
+                <div class="cc__settings__full d-none">
+                    <div class="cc__settings__full__category" data-category="essential">
+                        <div class="cc__settings__full__category__overview">
+                            <div class="d-flex">
+                                <span class="title">Essenziell</span>
+                            </div>
+                            <div class="description">
+                                Essenzielle Cookies ermöglichen grundlegende Funktionen und sind für die
+                                einwandfreie Funktion der Website erforderlich.
+                            </div>
+                            <a role="button" class="toggle-category" data-category="essential">Informationen anzeigen</a>
+                        </div>
+                    </div>
+                    <div class="cc__settings__full__category" data-category="tracking">
+                        <div class="cc__settings__full__category__overview">
+                            <div class="d-flex">
+                                <span class="title">Tacking</span>
+                                <label for="toggleTracking" class="p-checkbox">
+                                    <input id="toggleTracking" class="p-checkbox__input" name="tracking" type="checkbox">
+                                    <span></span>
+                                </label>
+                            </div>
+                            <div class="description">
+                                Tracking-Cookies werden von Drittanbietern oder Publishern verwendet, um
+                                personalisierte Werbung anzuzeigen. Sie tun dies, indem sie Besucher über Websites hinweg
+                                verfolgen.
+                            </div>
+                            <a role="button" class="toggle-category" data-category="tracking">Informationen anzeigen</a>
+                        </div>
+                    </div>
+                    <div class="cc__settings__full__category" data-category="external">
+                        <div class="cc__settings__full__category__overview">
+                            <div class="d-flex">
+                                <span class="title">Externe Median</span>
+                                <label for="toggleExternal" class="p-checkbox">
+                                    <input id="toggleExternal" class="p-checkbox__input" name="external" type="checkbox">
+                                    <span></span>
+                                </label>
+                            </div>
+                            <div class="description">
+                                Inhalte von Videoplattformen und Social-Media-Plattformen werden standardmäßig blockiert.
+                                Wenn
+                                Cookies von externen Medien akzeptiert werden, bedarf der Zugriff auf diese Inhalte keiner
+                                manuellen Zustimmung mehr.
+                            </div>
+                            <a role="button" class="toggle-category" data-category="external">Informationen anzeigen</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cc__footer">
+                <div class="cc__footer__links">
+
+                </div>
+            </div>
+        </div>
+    </template>
+    <template id="ccDetailed">
+        <div class="cc__settings__full__category__detailed d-none">
+            <table>
+                <tr class="accept">
+                    <th scope="row">Akzeptieren</th>
+                    <td>
+                        <label class="p-checkbox">
+                            <input class="p-checkbox__input" type="checkbox">
+                            <span></span>
+                        </label>
+                    </td>
+                </tr>
+                <tr class="name">
+                    <th scope="row">Name</th>
+                    <td></td>
+                </tr>
+                <tr class="vendor">
+                    <th scope="row">Herausgeber</th>
+                    <td></td>
+                </tr>
+                <tr class="usage">
+                    <th scope="row">Verwendung</th>
+                    <td></td>
+                </tr>
+                <tr class="link">
+                    <th scope="row">Datenschutzerklärung</th>
+                    <td></td>
+                </tr>
+                <tr class="cookies">
+                    <th scope="row">Cookie-Namen</th>
+                    <td></td>
+                </tr>
+                <tr class="lifetime">
+                    <th scope="row">Cookie-Laufzeit</th>
+                    <td></td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</template>
+<script src="/public/resources/js/cookie-consent.js"></script>
+-->
+
+
+</body></html>

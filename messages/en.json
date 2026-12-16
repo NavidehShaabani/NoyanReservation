@@ -214,6 +214,10 @@
         "next": "Next",
         "previous": "Previous",
         "backToStructure": "Back to Building Structure"
+      },
+      "activeBuilding": {
+        "title": "Configuring building structure",
+        "description": "All settings below belong to this building."
       }
     },
     "floor": {
@@ -292,7 +296,66 @@
     "staircase": {
       "title": "Staircase Management",
       "description": "Specify the number of staircases in the building, and define or edit their names, types, and floor access.",
-      "backTobuildingStructure": "Building Physical Structure"
+      "backTobuildingStructure": "Building Physical Structure",
+      "CountSubTitle": "Number of Staircases",
+      "CountSubDescription": "Specify the number of staircases in the building.",
+      "mainStaircaseCount": "Number of Main Staircases",
+      "emergencyStaircaseCount": "Number of Emergency Staircases",
+      "serviceStaircaseCount": "Number of Service Staircases",
+      "total": "Total Staircases",
+      "totalDescription": "Total main, emergency, and service staircases",
+      "mainStaircase": "Main Staircases",
+      "emergencyStaircase": "Emergency Staircases",
+      "serviceStaircase": "Service Staircases",
+      "staircase": "staircase",
+      "staircases": "staircases",
+      "generateSuccess": "Staircases generated successfully.",
+      "staircaseList": {
+        "title": "Building staircase List",
+        "description": "Review the generated staircases. You can rename, add, or delete staircases."
+      },
+      "actions": {
+        "generate": "Generate Staircase List",
+        "save": "Save Staircases"
+      },
+      "fields": {
+        "name": "Staircase Name",
+        "description": "Description",
+        "descriptionPlaceholder": "Optional staircase description",
+        "startFloor": "Start Floor",
+        "endFloor": "End Floor",
+        "selectFloor": "Select Floor"
+      },
+      "saveWarning": {
+        "title": "Save Staircase Information",
+        "description": "Saving will register the number, details, and floor access ranges of the staircases. Are you sure you want to continue"
+      },
+      "saveConfirm": {
+        "title": "Confirm Saving Staircases",
+        "description": "Are you sure you want to save the staircase information and floor access ranges?",
+        "cancel": "Cancel",
+        "saving": "Saving...",
+        "confirm": "Confirm"
+      },
+
+      "messages": {
+        "invalidServerResponse": "The server response is invalid.",
+        "serverConnectionError": "A server communication error occurred.",
+        "noStaircases": "At least one staircase must be defined.",
+
+        "configurationNotFound": "Building configuration was not found.",
+        "staircaseIdNotFound": "The ID of staircase with code {code} was not found.",
+        "invalidFloorRange": "The floor range for staircase with code {code} is invalid.",
+        "saveSuccess": "Staircase information was saved successfully.",
+        "saveError": "An error occurred while saving staircase information.",
+        "saving": "Saving...",
+        "invalidStaircaseCount": "Staircase counts must be non-negative whole numbers.",
+        "staircaseCountTooLarge": "The total staircase count is too large.",
+        "loadingStatus": "Loading building information...",
+        "statusLoadError": "Failed to load building information. Please reload the page.",
+        "floorsLoadError": "Failed to load floors. Please reload the page.",
+        "staircasesLoadError": "Failed to load staircases. Please reload the page."
+      }
     }
   },
   "geo": {

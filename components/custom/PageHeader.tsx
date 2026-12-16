@@ -5,7 +5,7 @@ import { cn } from "@/lib/utils";
 
 type PageHeaderProps = {
   title: string;
-  description?: string;
+  description?: ReactNode;
   icon?: ReactNode;
   className?: string;
   size?: "default" | "sm";

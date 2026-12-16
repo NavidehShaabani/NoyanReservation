@@ -22,7 +22,19 @@ async function getTableCount(
   });
 
   if (!response.ok) {
-    throw new Error(`Failed to get data from ${endpoint}`);
+    const errorBody = await response.text();
+
+    console.error("Building structure API error:", {
+      endpoint,
+      status: response.status,
+      statusText: response.statusText,
+      url: response.url,
+      body: errorBody,
+    });
+
+    throw new Error(
+      `Failed to get data from ${endpoint} (HTTP ${response.status})`,
+    );
   }
 
   const result = await response.json();

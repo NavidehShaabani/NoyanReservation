@@ -18,7 +18,7 @@ export default function BuildingSelector({
   const t = useTranslations("buildingStructure");
 
   return (
-    <div className="space-y-4">
+    <div className="space-y-4 rounded-2xl border border-border/80 bg-muted/30 p-5 sm:p-6">
       <div className="space-y-1">
         <h3 className="text-base font-semibold">
           {t("buildingSelector.title")}
