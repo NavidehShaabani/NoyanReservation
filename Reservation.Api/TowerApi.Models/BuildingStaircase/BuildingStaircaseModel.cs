@@ -5,7 +5,7 @@ namespace TowerApi.Models.BuildingStaircase
     {
         public long? BuildingId { get; set; }
         public bool? IsActive { get; set; }
-        public int? StaircaseType { get; set; } = 1301;
+        public int? StaircaseType { get; set; } 
     }
 
     public class BuildingStaircaseInsertRequest
