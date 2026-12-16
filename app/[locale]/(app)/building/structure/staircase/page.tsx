@@ -653,12 +653,6 @@ export default function Staircase() {
       const hasDependencies =
         latestStatus.unitsCount > 0 || latestStatus.elevatorsCount > 0;
 
-      // فعلاً تا آماده شدن حذف گروهی، جایگزینی رکوردهای قبلی انجام نمی‌شود.
-      if (hasExistingStaircases && !hasDependencies) {
-        // بعداً اینجا API حذف گروهی فراخوانی می‌شود.
-        return;
-      }
-
       // 2. دریافت تنظیمات فعلی ساختمان
       const configResponse = await fetch(
         apiUrl(
@@ -716,9 +710,27 @@ export default function Staircase() {
 
       await readApiResponse(updateConfigResponse);
 
+      // اگر ساختمان وابستگی ندارد و راه‌پله قبلی دارد، ابتدا همه را حذف کن.
+      if (latestStatus.staircasesCount > 0 && !hasDependencies) {
+        const deleteStaircasesResponse = await fetch(
+          apiUrl(`/api/BuildingStaircases/${buildingId}`),
+          {
+            method: "DELETE",
+            headers: {
+              Authorization: `Bearer ${token}`,
+            },
+            credentials: "include",
+          },
+        );
+
+        await readApiResponse(deleteStaircasesResponse);
+      }
+
       // 4. ثبت گروهی راه‌پله‌ها
       const staircaseItems = staircase.map((item) => ({
-        buildingStaircaseId: 0,
+        buildingStaircaseId: hasDependencies
+          ? (item.BuildingStaircaseId ?? 0)
+          : 0,
         buildingId: Number(buildingId),
         staircaseCode: item.StaircaseCode,
         staircaseName: item.StaircaseName,
