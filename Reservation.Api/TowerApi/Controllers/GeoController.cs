@@ -48,7 +48,6 @@ namespace TowerApi.Controllers
         }
         // GET: api/BaseGeo/{geoId}
         [HttpGet("{geoId}")]
-        [Authorize]
         public async Task<IActionResult> GetById(string geoId)
         {
             var result = await _service.GetByIdAsync(geoId);
