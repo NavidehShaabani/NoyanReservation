@@ -10,7 +10,7 @@ namespace TowerApi.Models.Signup
         public string Username { get; set; } = string.Empty;
 
         [Required]
-        [StringLength(100, MinimumLength = 8)]
+        [StringLength(100, MinimumLength = 4)]
         public string Password { get; set; } = string.Empty;
 
         [Required]

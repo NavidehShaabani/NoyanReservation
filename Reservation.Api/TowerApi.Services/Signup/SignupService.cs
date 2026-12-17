@@ -33,7 +33,7 @@ namespace TowerApi.Services.Signup
             var geoId = request.GeoId.Trim();
 
             // رمز خام فقط در حافظه استفاده می‌شود؛ به دیتابیس ارسال نمی‌شود.
-            var passwordHash = "1234";
+            var passwordHash = request.Password;
 
             var result = await _repository.SignupWithPasswordAsync(
                 username,
