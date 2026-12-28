@@ -25,7 +25,6 @@ namespace TowerApi.Repositories.BuildingElevators
             long buildingElevatorId, long buildingId,
             bool isActive, int userId);
 
-        Task<int> DeleteAsync(
-            long buildingElevatorId, long buildingId, int userId);
+        Task<int> DeleteAsync(long buildingId, int userId);
     }
 }

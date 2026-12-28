@@ -248,12 +248,9 @@ namespace TowerApi.Services.BuildingElevators
             );
         }
 
-        public async Task<(int ResultCode, string MessageKey)> DeleteAsync(
-            long buildingElevatorId,
-            long buildingId,
-            long currentUserId)
+        public async Task<(int ResultCode, string MessageKey)> DeleteAsync(long buildingId,long currentUserId)
         {
-            if (buildingElevatorId <= 0 || buildingId <= 0)
+            if (buildingId <= 0)
                 return (400, "BuildingElevator.InvalidId");
 
             var userId = ValidateUserId(currentUserId);
@@ -262,7 +259,6 @@ namespace TowerApi.Services.BuildingElevators
                 return (401, "Common.Unauthorized");
 
             var resultCode = await _repository.DeleteAsync(
-                buildingElevatorId,
                 buildingId,
                 userId.Value);
 

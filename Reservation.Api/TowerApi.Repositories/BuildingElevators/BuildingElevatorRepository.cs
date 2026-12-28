@@ -247,14 +247,12 @@ namespace TowerApi.Repositories.BuildingElevators
             return GetResultCode(parameters);
         }
 
-        public async Task<int> DeleteAsync(
-            long buildingElevatorId, long buildingId, int userId)
+        public async Task<int> DeleteAsync(long buildingId, int userId)
         {
             using var connection = _connectionFactory.CreateConnection();
 
             var parameters = CreateOutputParameters();
 
-            parameters.Add("@BuildingElevatorId", buildingElevatorId, DbType.Int64);
             parameters.Add("@BuildingId", buildingId, DbType.Int64);
             parameters.Add("@UserId", userId, DbType.Int32);
 
