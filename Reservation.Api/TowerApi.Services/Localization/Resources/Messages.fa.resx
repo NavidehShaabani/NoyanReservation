@@ -1344,4 +1344,7 @@
   <data name="BuildingFloorElevator.UpdateSuccessfully" xml:space="preserve">
     <value>ارتباط آسانسور با طبقه با موفقیت ویرایش شد.</value>
   </data>
+  <data name="BuildingElevator.BulidingNotFound" xml:space="preserve">
+    <value>ساختمان مورد نظر یافت نشد</value>
+  </data>
 </root>

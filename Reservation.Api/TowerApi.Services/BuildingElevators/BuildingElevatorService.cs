@@ -28,6 +28,7 @@ namespace TowerApi.Services.BuildingElevators
             {
                 200 => $"BuildingElevator.{operation}Successfully",
                 400 => "BuildingElevator.InvalidData",
+                403 => "BuildingElevator.BulidingNotFound",
                 404 => "BuildingElevator.NotFound",
                 409 => "BuildingElevator.DuplicateCode",
                 _ => "Common.InternalServerError"
