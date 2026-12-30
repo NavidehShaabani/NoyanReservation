@@ -1386,4 +1386,40 @@
   <data name="BuildingParking.UpdateSuccessfully" xml:space="preserve">
     <value>اطلاعات پارکینگ با موفقیت ویرایش شد.</value>
   </data>
+  <data name="BuildingStorage.BulkSaveSuccessfully" xml:space="preserve">
+    <value>اطلاعات انباری‌ها با موفقیت ذخیره شد.</value>
+  </data>
+  <data name="BuildingStorage.Conflict" xml:space="preserve">
+    <value>شماره انباری تکراری است یا امکان انجام عملیات وجود ندارد.</value>
+  </data>
+  <data name="BuildingStorage.DeleteSuccessfully" xml:space="preserve">
+    <value>انباری با موفقیت حذف شد.</value>
+  </data>
+  <data name="BuildingStorage.EmptyItems" xml:space="preserve">
+    <value>لیست انباری‌ها خالی است.</value>
+  </data>
+  <data name="BuildingStorage.GetByIdSuccessfully" xml:space="preserve">
+    <value>دریافت اطلاعات انباری با موفقیت انجام شد.</value>
+  </data>
+  <data name="BuildingStorage.GetSuccessfully" xml:space="preserve">
+    <value>دریافت فهرست انباری‌ها با موفقیت انجام شد.</value>
+  </data>
+  <data name="BuildingStorage.InsertSuccessfully" xml:space="preserve">
+    <value>انباری با موفقیت ثبت شد.</value>
+  </data>
+  <data name="BuildingStorage.InvalidData" xml:space="preserve">
+    <value>اطلاعات ورودی نامعتبر است.</value>
+  </data>
+  <data name="BuildingStorage.InvalidUserId" xml:space="preserve">
+    <value>شناسه کاربر نامعتبر است.</value>
+  </data>
+  <data name="BuildingStorage.NotFound" xml:space="preserve">
+    <value>انباری موردنظر پیدا نشد.</value>
+  </data>
+  <data name="BuildingStorage.ServerError" xml:space="preserve">
+    <value>خطای داخلی سرور رخ داده است.</value>
+  </data>
+  <data name="BuildingStorage.UpdateSuccessfully" xml:space="preserve">
+    <value>اطلاعات انباری با موفقیت ویرایش شد.</value>
+  </data>
 </root>

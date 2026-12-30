@@ -666,6 +666,42 @@
   <data name="BuildingStaircaseElevator.UpdateSuccessfully" xml:space="preserve">
     <value>Staircase elevator relationship updated successfully.</value>
   </data>
+  <data name="BuildingStorage.BulkSaveSuccessfully" xml:space="preserve">
+    <value>Storages saved successfully.</value>
+  </data>
+  <data name="BuildingStorage.Conflict" xml:space="preserve">
+    <value>The storage number already exists or the operation cannot be completed.</value>
+  </data>
+  <data name="BuildingStorage.DeleteSuccessfully" xml:space="preserve">
+    <value>Storage deleted successfully.</value>
+  </data>
+  <data name="BuildingStorage.EmptyItems" xml:space="preserve">
+    <value>The storage items list is empty.</value>
+  </data>
+  <data name="BuildingStorage.GetByIdSuccessfully" xml:space="preserve">
+    <value>Storage retrieved successfully.</value>
+  </data>
+  <data name="BuildingStorage.GetSuccessfully" xml:space="preserve">
+    <value>Storages retrieved successfully.</value>
+  </data>
+  <data name="BuildingStorage.InsertSuccessfully" xml:space="preserve">
+    <value>Storage created successfully.</value>
+  </data>
+  <data name="BuildingStorage.InvalidData" xml:space="preserve">
+    <value>Invalid input data.</value>
+  </data>
+  <data name="BuildingStorage.InvalidUserId" xml:space="preserve">
+    <value>Invalid user ID.</value>
+  </data>
+  <data name="BuildingStorage.NotFound" xml:space="preserve">
+    <value>The requested storage was not found.</value>
+  </data>
+  <data name="BuildingStorage.ServerError" xml:space="preserve">
+    <value>An internal server error occurred.</value>
+  </data>
+  <data name="BuildingStorage.UpdateSuccessfully" xml:space="preserve">
+    <value>Storage updated successfully.</value>
+  </data>
   <data name="ClassSeries.CoachRequired" xml:space="preserve">
     <value>Select an internal coach or provide an external coach name.</value>
   </data>

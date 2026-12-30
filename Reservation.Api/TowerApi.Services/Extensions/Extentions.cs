@@ -21,6 +21,7 @@ using TowerApi.Services.BuildingFloorStaircase;
 using TowerApi.Services.BuildingParkings;
 using TowerApi.Services.BuildingStaircase;
 using TowerApi.Services.BuildingStaircaseElevators;
+using TowerApi.Services.BuildingStorages;
 using TowerApi.Services.EmployeeAssignments;
 using TowerApi.Services.Employees;
 using TowerApi.Services.EmployeeTypeRoles;
@@ -89,7 +90,8 @@ namespace TowerApi.Services.Extensions
             _services.AddScoped<IBuildingFloorElevatorService,BuildingFloorElevatorService>();
             _services.AddScoped<IBuildingStaircaseElevatorService,BuildingStaircaseElevatorService>();
             _services.AddScoped<IBuildingParkingService,BuildingParkingService>();
-            
+            _services.AddScoped<IBuildingStorageService, BuildingStorageService>();
+
             return _services;
         }
     }
