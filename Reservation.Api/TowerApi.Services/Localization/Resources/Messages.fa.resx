@@ -1347,4 +1347,43 @@
   <data name="BuildingElevator.BulidingNotFound" xml:space="preserve">
     <value>ساختمان مورد نظر یافت نشد</value>
   </data>
+  <data name="BuildingParking.BulkSaveSuccessfully" xml:space="preserve">
+    <value>اطلاعات پارکینگ‌ها با موفقیت ذخیره شد.</value>
+  </data>
+  <data name="BuildingParking.Conflict" xml:space="preserve">
+    <value>شماره پارکینگ تکراری است یا امکان انجام عملیات وجود ندارد.</value>
+  </data>
+  <data name="BuildingParking.DeleteSuccessfully" xml:space="preserve">
+    <value>پارکینگ با موفقیت حذف شد.</value>
+  </data>
+  <data name="BuildingParking.EmptyItems" xml:space="preserve">
+    <value>هیچ رکوردی برای ذخیره ارسال نشده است.</value>
+  </data>
+  <data name="BuildingParking.GetByIdSuccessfully" xml:space="preserve">
+    <value>اطلاعات پارکینگ با موفقیت دریافت شد.</value>
+  </data>
+  <data name="BuildingParking.GetSuccessfully" xml:space="preserve">
+    <value>لیست پارکینگ‌ها با موفقیت دریافت شد.</value>
+  </data>
+  <data name="BuildingParking.InsertSuccessfully" xml:space="preserve">
+    <value>پارکینگ با موفقیت ثبت شد.</value>
+  </data>
+  <data name="BuildingParking.InvalidData" xml:space="preserve">
+    <value>اطلاعات ورودی نامعتبر است.</value>
+  </data>
+  <data name="BuildingParking.InvalidUserId" xml:space="preserve">
+    <value>شناسه کاربر معتبر نیست.</value>
+  </data>
+  <data name="BuildingParking.NotFound" xml:space="preserve">
+    <value>پارکینگ موردنظر پیدا نشد یا قبلاً حذف شده است.</value>
+  </data>
+  <data name="BuildingParking.OperationFailed" xml:space="preserve">
+    <value>انجام عملیات ناموفق بود.</value>
+  </data>
+  <data name="BuildingParking.ServerError" xml:space="preserve">
+    <value>هنگام انجام عملیات خطای داخلی رخ داده است.</value>
+  </data>
+  <data name="BuildingParking.UpdateSuccessfully" xml:space="preserve">
+    <value>اطلاعات پارکینگ با موفقیت ویرایش شد.</value>
+  </data>
 </root>

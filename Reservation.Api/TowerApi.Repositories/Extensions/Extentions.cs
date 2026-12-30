@@ -17,6 +17,7 @@ using TowerApi.Repositories.BuildingElevators;
 using TowerApi.Repositories.BuildingFloor;
 using TowerApi.Repositories.BuildingFloorElevator;
 using TowerApi.Repositories.BuildingFloorStaircase;
+using TowerApi.Repositories.BuildingParkings;
 using TowerApi.Repositories.BuildingStaircase;
 using TowerApi.Repositories.BuildingStaircaseElevators;
 using TowerApi.Repositories.DataBase;
@@ -90,6 +91,7 @@ namespace TowerApi.Repositories.Extensions
             _services.AddScoped<IBuildingElevatorRepository,BuildingElevatorRepository>();
             _services.AddScoped<IBuildingFloorElevatorRepository,BuildingFloorElevatorRepository>();
             _services.AddScoped<IBuildingStaircaseElevatorRepository,BuildingStaircaseElevatorRepository>();
+            _services.AddScoped<IBuildingParkingRepository,BuildingParkingRepository>();
 
             return _services;
         }

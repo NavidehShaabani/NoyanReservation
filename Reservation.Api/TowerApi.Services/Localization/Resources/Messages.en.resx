@@ -519,6 +519,45 @@
   <data name="BuildingFloorStaircase.UsedByUnits" xml:space="preserve">
     <value>Relationship is used by units and cannot be deleted.</value>
   </data>
+  <data name="BuildingParking.BulkSaveSuccessfully" xml:space="preserve">
+    <value>Parking records saved successfully.</value>
+  </data>
+  <data name="BuildingParking.Conflict" xml:space="preserve">
+    <value>Parking number already exists or the operation conflicts with existing data.</value>
+  </data>
+  <data name="BuildingParking.DeleteSuccessfully" xml:space="preserve">
+    <value>Parking record deleted successfully.</value>
+  </data>
+  <data name="BuildingParking.EmptyItems" xml:space="preserve">
+    <value>No records were supplied.</value>
+  </data>
+  <data name="BuildingParking.GetByIdSuccessfully" xml:space="preserve">
+    <value>Parking record retrieved successfully.</value>
+  </data>
+  <data name="BuildingParking.GetSuccessfully" xml:space="preserve">
+    <value>Parking records retrieved successfully.</value>
+  </data>
+  <data name="BuildingParking.InsertSuccessfully" xml:space="preserve">
+    <value>Parking record created successfully.</value>
+  </data>
+  <data name="BuildingParking.InvalidData" xml:space="preserve">
+    <value>The submitted data is invalid.</value>
+  </data>
+  <data name="BuildingParking.InvalidUserId" xml:space="preserve">
+    <value>The user ID is invalid.</value>
+  </data>
+  <data name="BuildingParking.NotFound" xml:space="preserve">
+    <value>Parking record was not found or has already been deleted.</value>
+  </data>
+  <data name="BuildingParking.OperationFailed" xml:space="preserve">
+    <value>The operation failed.</value>
+  </data>
+  <data name="BuildingParking.ServerError" xml:space="preserve">
+    <value>An internal error occurred while processing the request.</value>
+  </data>
+  <data name="BuildingParking.UpdateSuccessfully" xml:space="preserve">
+    <value>Parking record updated successfully.</value>
+  </data>
   <data name="Buildings.BulkSaveSuccessfully" xml:space="preserve">
     <value>Buildings were saved and updated successfully.</value>
   </data>
