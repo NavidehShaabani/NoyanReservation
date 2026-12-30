@@ -40,6 +40,7 @@ using TowerApi.Services.Profile;
 using TowerApi.Services.Signup;
 using TowerApi.Services.Spaces;
 using TowerApi.Services.Unit;
+using TowerApi.Services.UnitParking;
 using TowerApi.Services.UnitStaircase;
 
 namespace TowerApi.Services.Extensions
@@ -91,6 +92,7 @@ namespace TowerApi.Services.Extensions
             _services.AddScoped<IBuildingStaircaseElevatorService,BuildingStaircaseElevatorService>();
             _services.AddScoped<IBuildingParkingService,BuildingParkingService>();
             _services.AddScoped<IBuildingStorageService, BuildingStorageService>();
+            _services.AddScoped<IUnitParkingService, UnitParkingService>();
 
             return _services;
         }

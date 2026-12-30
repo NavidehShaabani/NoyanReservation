@@ -42,6 +42,7 @@ using TowerApi.Repositories.SessionRepository;
 using TowerApi.Repositories.Signup;
 using TowerApi.Repositories.Spaces;
 using TowerApi.Repositories.Unit;
+using TowerApi.Repositories.UnitParking;
 using TowerApi.Repositories.UnitStaircase;
 
 namespace TowerApi.Repositories.Extensions
@@ -94,7 +95,7 @@ namespace TowerApi.Repositories.Extensions
             _services.AddScoped<IBuildingStaircaseElevatorRepository,BuildingStaircaseElevatorRepository>();
             _services.AddScoped<IBuildingParkingRepository,BuildingParkingRepository>();
             _services.AddScoped<IBuildingStorageRepository, BuildingStorageRepository>();
-            
+            _services.AddScoped<IUnitParkingRepository, UnitParkingRepository>();
             return _services;
         }
     }

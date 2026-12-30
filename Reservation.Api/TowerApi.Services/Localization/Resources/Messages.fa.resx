@@ -1422,4 +1422,49 @@
   <data name="BuildingStorage.UpdateSuccessfully" xml:space="preserve">
     <value>اطلاعات انباری با موفقیت ویرایش شد.</value>
   </data>
+  <data name="UnitParking.BulkSaveSuccessfully" xml:space="preserve">
+    <value>اطلاعات تخصیص پارکینگ‌ها با موفقیت ذخیره شد.</value>
+  </data>
+  <data name="UnitParking.Conflict" xml:space="preserve">
+    <value>پارکینگ در بازه زمانی انتخاب‌شده به تخصیص دیگری اختصاص دارد.</value>
+  </data>
+  <data name="UnitParking.DeleteSuccessfully" xml:space="preserve">
+    <value>تخصیص پارکینگ با موفقیت حذف شد.</value>
+  </data>
+  <data name="UnitParking.DuplicateIds" xml:space="preserve">
+    <value>شناسه تخصیص تکراری در اطلاعات ارسالی وجود دارد.</value>
+  </data>
+  <data name="UnitParking.EmptyItems" xml:space="preserve">
+    <value>فهرست تخصیص‌ها خالی است.</value>
+  </data>
+  <data name="UnitParking.GetByIdSuccessfully" xml:space="preserve">
+    <value>دریافت اطلاعات تخصیص پارکینگ با موفقیت انجام شد.</value>
+  </data>
+  <data name="UnitParking.GetByUnitIdSuccessfully" xml:space="preserve">
+    <value>دریافت تخصیص‌های پارکینگ واحد با موفقیت انجام شد.</value>
+  </data>
+  <data name="UnitParking.GetSuccessfully" xml:space="preserve">
+    <value>دریافت فهرست تخصیص‌های پارکینگ با موفقیت انجام شد.</value>
+  </data>
+  <data name="UnitParking.InsertSuccessfully" xml:space="preserve">
+    <value>تخصیص پارکینگ با موفقیت ثبت شد.</value>
+  </data>
+  <data name="UnitParking.InvalidData" xml:space="preserve">
+    <value>اطلاعات ورودی نامعتبر است.</value>
+  </data>
+  <data name="UnitParking.InvalidRentalUnit" xml:space="preserve">
+    <value>واحد مالک یا اجاره‌دهنده معتبر نیست.</value>
+  </data>
+  <data name="UnitParking.InvalidUserId" xml:space="preserve">
+    <value>شناسه کاربر نامعتبر است.</value>
+  </data>
+  <data name="UnitParking.NotFound" xml:space="preserve">
+    <value>تخصیص پارکینگ موردنظر پیدا نشد.</value>
+  </data>
+  <data name="UnitParking.ServerError" xml:space="preserve">
+    <value>خطای داخلی سرور رخ داده است.</value>
+  </data>
+  <data name="UnitParking.UpdateSuccessfully" xml:space="preserve">
+    <value>تخصیص پارکینگ با موفقیت ویرایش شد.</value>
+  </data>
 </root>
