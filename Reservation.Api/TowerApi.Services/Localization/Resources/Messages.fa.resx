@@ -1467,4 +1467,46 @@
   <data name="UnitParking.UpdateSuccessfully" xml:space="preserve">
     <value>تخصیص پارکینگ با موفقیت ویرایش شد.</value>
   </data>
+  <data name="UnitStorage.BulkSaveSuccessfully" xml:space="preserve">
+    <value>ذخیره گروهی تخصیص‌های انباری با موفقیت انجام شد.</value>
+  </data>
+  <data name="UnitStorage.Conflict" xml:space="preserve">
+    <value>انباری در بازه زمانی انتخاب‌شده به تخصیص دیگری اختصاص دارد.</value>
+  </data>
+  <data name="UnitStorage.DeleteSuccessfully" xml:space="preserve">
+    <value>تخصیص انباری با موفقیت حذف شد.</value>
+  </data>
+  <data name="UnitStorage.DuplicateIds" xml:space="preserve">
+    <value>شناسه تخصیص تکراری در اطلاعات ارسالی وجود دارد.</value>
+  </data>
+  <data name="UnitStorage.EmptyItems" xml:space="preserve">
+    <value>لیست تخصیص‌های ارسالی خالی است.</value>
+  </data>
+  <data name="UnitStorage.GetByIdSuccessfully" xml:space="preserve">
+    <value>دریافت اطلاعات تخصیص انباری با موفقیت انجام شد.</value>
+  </data>
+  <data name="UnitStorage.GetByUnitIdSuccessfully" xml:space="preserve">
+    <value>دریافت تخصیص‌های انباری واحد با موفقیت انجام شد.</value>
+  </data>
+  <data name="UnitStorage.GetSuccessfully" xml:space="preserve">
+    <value>دریافت تخصیص‌های انباری با موفقیت انجام شد.</value>
+  </data>
+  <data name="UnitStorage.InsertSuccessfully" xml:space="preserve">
+    <value>تخصیص انباری با موفقیت ثبت شد.</value>
+  </data>
+  <data name="UnitStorage.InvalidData" xml:space="preserve">
+    <value>اطلاعات ورودی نامعتبر است.</value>
+  </data>
+  <data name="UnitStorage.InvalidUserId" xml:space="preserve">
+    <value>شناسه کاربر معتبر نیست.</value>
+  </data>
+  <data name="UnitStorage.NotFound" xml:space="preserve">
+    <value>تخصیص انباری موردنظر پیدا نشد.</value>
+  </data>
+  <data name="UnitStorage.ServerError" xml:space="preserve">
+    <value>خطای داخلی سرور رخ داده است.</value>
+  </data>
+  <data name="UnitStorage.UpdateSuccessfully" xml:space="preserve">
+    <value>تخصیص انباری با موفقیت ویرایش شد.</value>
+  </data>
 </root>

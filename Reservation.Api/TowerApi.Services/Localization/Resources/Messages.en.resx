@@ -1464,6 +1464,48 @@
   <data name="UnitStaircase.UpdateSuccessfully" xml:space="preserve">
     <value>Unit staircase relationship updated successfully.</value>
   </data>
+  <data name="UnitStorage.BulkSaveSuccessfully" xml:space="preserve">
+    <value>Storage allocations saved successfully.</value>
+  </data>
+  <data name="UnitStorage.Conflict" xml:space="preserve">
+    <value>The storage is already allocated during the selected date range.</value>
+  </data>
+  <data name="UnitStorage.DeleteSuccessfully" xml:space="preserve">
+    <value>Storage allocation deleted successfully.</value>
+  </data>
+  <data name="UnitStorage.DuplicateIds" xml:space="preserve">
+    <value>Duplicate allocation IDs were found in the submitted data.</value>
+  </data>
+  <data name="UnitStorage.EmptyItems" xml:space="preserve">
+    <value>The submitted allocation list is empty.</value>
+  </data>
+  <data name="UnitStorage.GetByIdSuccessfully" xml:space="preserve">
+    <value>Storage allocation retrieved successfully.</value>
+  </data>
+  <data name="UnitStorage.GetByUnitIdSuccessfully" xml:space="preserve">
+    <value>Unit storage allocations retrieved successfully.</value>
+  </data>
+  <data name="UnitStorage.GetSuccessfully" xml:space="preserve">
+    <value>Storage allocations retrieved successfully.</value>
+  </data>
+  <data name="UnitStorage.InsertSuccessfully" xml:space="preserve">
+    <value>Storage allocation created successfully.</value>
+  </data>
+  <data name="UnitStorage.InvalidData" xml:space="preserve">
+    <value>The provided input data is invalid.</value>
+  </data>
+  <data name="UnitStorage.InvalidUserId" xml:space="preserve">
+    <value>The user ID is invalid.</value>
+  </data>
+  <data name="UnitStorage.NotFound" xml:space="preserve">
+    <value>The requested storage allocation was not found.</value>
+  </data>
+  <data name="UnitStorage.ServerError" xml:space="preserve">
+    <value>An internal server error occurred.</value>
+  </data>
+  <data name="UnitStorage.UpdateSuccessfully" xml:space="preserve">
+    <value>Storage allocation updated successfully.</value>
+  </data>
   <data name="User.Invalid" xml:space="preserve">
     <value>Invalid user ID.</value>
   </data>

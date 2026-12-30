@@ -42,6 +42,7 @@ using TowerApi.Services.Spaces;
 using TowerApi.Services.Unit;
 using TowerApi.Services.UnitParking;
 using TowerApi.Services.UnitStaircase;
+using TowerApi.Services.UnitStorage;
 
 namespace TowerApi.Services.Extensions
 {
@@ -93,6 +94,7 @@ namespace TowerApi.Services.Extensions
             _services.AddScoped<IBuildingParkingService,BuildingParkingService>();
             _services.AddScoped<IBuildingStorageService, BuildingStorageService>();
             _services.AddScoped<IUnitParkingService, UnitParkingService>();
+            _services.AddScoped<IUnitStorageService, UnitStorageService>();
 
             return _services;
         }
