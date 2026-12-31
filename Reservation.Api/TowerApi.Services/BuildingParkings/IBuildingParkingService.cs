@@ -24,7 +24,7 @@ namespace TowerApi.Services.BuildingParkings
             long currentUserId);
 
         Task<(int ResultCode, string MessageKey)> DeleteAsync(
-            long buildingParkingId,
+            long buildingId,
             long currentUserId);
     }
 }

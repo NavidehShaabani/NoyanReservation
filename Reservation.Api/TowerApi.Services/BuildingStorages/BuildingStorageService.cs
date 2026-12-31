@@ -185,7 +185,7 @@ namespace TowerApi.Services.BuildingStorages
         }
 
         public async Task<(int ResultCode, string MessageKey)> DeleteAsync(
-            long id,
+            long buildingid,
             long currentUserId)
         {
             var userId = ValidateUserId(currentUserId);
@@ -193,10 +193,10 @@ namespace TowerApi.Services.BuildingStorages
             if (!userId.HasValue)
                 return (400, "BuildingStorage.InvalidUserId");
 
-            if (id <= 0)
+            if (buildingid <= 0)
                 return (400, "BuildingStorage.InvalidData");
 
-            var resultCode = await _repository.DeleteAsync(id, userId.Value);
+            var resultCode = await _repository.DeleteAsync(buildingid, userId.Value);
 
             return (
                 resultCode,

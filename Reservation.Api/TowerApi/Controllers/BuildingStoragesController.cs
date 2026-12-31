@@ -114,11 +114,11 @@ namespace TowerApi.Controllers
                 result.MessageKey);
         }
 
-        [HttpDelete("{id:long}")]
-        public async Task<IActionResult> Delete(long id)
+        [HttpDelete("{buildingid:long}")]
+        public async Task<IActionResult> Delete(long buildingid)
         {
             var result = await _service.DeleteAsync(
-                id,
+                buildingid,
                 _currentUser.UserId ?? 0);
 
             return CreateResponse(

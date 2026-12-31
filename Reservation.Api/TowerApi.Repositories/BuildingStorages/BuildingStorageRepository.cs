@@ -178,13 +178,13 @@ namespace TowerApi.Repositories.BuildingStorages
             return parameters.Get<int>("@ResultCode");
         }
 
-        public async Task<int> DeleteAsync(long id, int currentUserId)
+        public async Task<int> DeleteAsync(long buildingid, int currentUserId)
         {
             using var connection = _connectionFactory.CreateConnection();
 
             var parameters = new DynamicParameters();
 
-            parameters.Add("@BuildingStorageId", id, DbType.Int64);
+            parameters.Add("@BuildingId", buildingid, DbType.Int64);
             parameters.Add("@CurrentUserId", currentUserId, DbType.Int32);
 
             parameters.Add("@ResultCode", dbType: DbType.Int32,

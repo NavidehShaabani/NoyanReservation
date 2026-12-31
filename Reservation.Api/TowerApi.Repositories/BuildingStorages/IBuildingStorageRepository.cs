@@ -22,6 +22,6 @@ namespace TowerApi.Repositories.BuildingStorages
             BuildingStorageBulkSaveRequest request,
             int currentUserId);
 
-        Task<int> DeleteAsync(long id, int currentUserId);
+        Task<int> DeleteAsync(long buildingid, int currentUserId);
     }
 }

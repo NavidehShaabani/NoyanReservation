@@ -32,25 +32,6 @@ namespace TowerApi.Services.UnitParking
             };
         }
 
-        private static bool IsValidAllocation(
-            int allocationType,
-            int? rentalSource)
-        {
-            if (allocationType == 1)
-                return rentalSource == null;
-
-            if (allocationType == 2)
-                return rentalSource.HasValue &&
-                       (rentalSource.Value == 1 || rentalSource.Value == 2);
-
-            return false;
-        }
-
-        private static bool IsValidRentalUnitId(long? rentalUnitId)
-        {
-            return !rentalUnitId.HasValue || rentalUnitId.Value > 0;
-        }
-
         private static bool IsValidDateRange(
             DateTime startDate,
             DateTime? endDate)
@@ -70,8 +51,6 @@ namespace TowerApi.Services.UnitParking
         {
             return unitId > 0 &&
                    buildingParkingId > 0 &&
-                   IsValidAllocation(allocationType, rentalSource) &&
-                   IsValidRentalUnitId(rentalUnitId) &&
                    IsValidDateRange(startDate, endDate);
         }
 

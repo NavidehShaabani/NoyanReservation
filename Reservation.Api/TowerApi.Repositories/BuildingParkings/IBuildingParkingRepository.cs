@@ -24,7 +24,7 @@ namespace TowerApi.Repositories.BuildingParkings
             int userId);
 
         Task<int> DeleteAsync(
-            long buildingParkingId,
+            long buildingId,
             int userId);
     }
 }

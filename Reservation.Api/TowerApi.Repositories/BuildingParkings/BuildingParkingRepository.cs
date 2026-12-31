@@ -196,14 +196,14 @@ namespace TowerApi.Repositories.BuildingParkings
         }
 
         public async Task<int> DeleteAsync(
-            long buildingParkingId,
+            long buildingId,
             int userId)
         {
             using var connection = _connectionFactory.CreateConnection();
 
             var parameters = new DynamicParameters();
 
-            parameters.Add("@BuildingParkingId", buildingParkingId);
+            parameters.Add("@BuildingId", buildingId);
             parameters.Add("@CurrentUserId", userId);
 
             parameters.Add(

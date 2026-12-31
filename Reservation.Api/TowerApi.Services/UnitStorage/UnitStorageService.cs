@@ -40,19 +40,19 @@ namespace TowerApi.Services.UnitStorage
             DateTime? endDate,
             string? description)
         {
-            if (allocationType is not (1 or 2))
-                return false;
+            //if (allocationType is not (1 or 2))
+            //    return false;
 
-            if (allocationType == 1 && rentalSource.HasValue)
-                return false;
+            //if (allocationType == 1 && rentalSource.HasValue)
+            //    return false;
 
-            if (allocationType == 2 &&
-                (!rentalSource.HasValue || rentalSource.Value is not (1 or 2)))
-                return false;
+            //if (allocationType == 2 &&
+            //    (!rentalSource.HasValue || rentalSource.Value is not (1 or 2)))
+            //    return false;
 
-            if (rentalUnitId.HasValue &&
-                (allocationType != 2 || rentalUnitId.Value <= 0))
-                return false;
+            //if (rentalUnitId.HasValue &&
+            //    (allocationType != 2 || rentalUnitId.Value <= 0))
+            //    return false;
 
             if (endDate.HasValue && endDate.Value < startDate)
                 return false;
@@ -67,9 +67,7 @@ namespace TowerApi.Services.UnitStorage
             UnitStorageGetRequest request)
         {
             if ((request.UnitId.HasValue && request.UnitId <= 0) ||
-                (request.BuildingStorageId.HasValue && request.BuildingStorageId <= 0) ||
-                (request.AllocationType.HasValue &&
-                 request.AllocationType is not (1 or 2)))
+                (request.BuildingStorageId.HasValue && request.BuildingStorageId <= 0))
             {
                 return (400, "UnitStorage.InvalidData", null);
             }
