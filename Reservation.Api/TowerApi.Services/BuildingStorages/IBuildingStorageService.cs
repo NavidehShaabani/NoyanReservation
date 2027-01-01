@@ -26,5 +26,12 @@ namespace TowerApi.Services.BuildingStorages
         Task<(int ResultCode, string MessageKey)> DeleteAsync(
             long buildingid,
             long currentUserId);
+        Task<(int ResultCode, string MessageKey, object? Data)> DeleteByFloorAsync(
+            long buildingFloorId,
+            long currentUserId);
+
+        Task<(int ResultCode, string MessageKey)> DeleteByIdAsync(
+            long buildingStorageId,
+            long currentUserId);
     }
 }

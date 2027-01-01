@@ -519,11 +519,20 @@
   <data name="BuildingFloorStaircase.UsedByUnits" xml:space="preserve">
     <value>Relationship is used by units and cannot be deleted.</value>
   </data>
+  <data name="BuildingParking.ActiveAllocationConflict" xml:space="preserve">
+    <value>The parking space has an active allocation and cannot be deleted.</value>
+  </data>
   <data name="BuildingParking.BulkSaveSuccessfully" xml:space="preserve">
     <value>Parking records saved successfully.</value>
   </data>
   <data name="BuildingParking.Conflict" xml:space="preserve">
     <value>Parking number already exists or the operation conflicts with existing data.</value>
+  </data>
+  <data name="BuildingParking.DeleteByFloorSuccessfully" xml:space="preserve">
+    <value>Parking spaces on the floor were deleted successfully.</value>
+  </data>
+  <data name="BuildingParking.DeleteByIdSuccessfully" xml:space="preserve">
+    <value>Parking space deleted successfully.</value>
   </data>
   <data name="BuildingParking.DeleteSuccessfully" xml:space="preserve">
     <value>Parking record deleted successfully.</value>
@@ -666,11 +675,20 @@
   <data name="BuildingStaircaseElevator.UpdateSuccessfully" xml:space="preserve">
     <value>Staircase elevator relationship updated successfully.</value>
   </data>
+  <data name="BuildingStorage.ActiveAllocationConflict" xml:space="preserve">
+    <value>At least one storage has an active allocation and cannot be deleted.</value>
+  </data>
   <data name="BuildingStorage.BulkSaveSuccessfully" xml:space="preserve">
     <value>Storages saved successfully.</value>
   </data>
   <data name="BuildingStorage.Conflict" xml:space="preserve">
     <value>The storage number already exists or the operation cannot be completed.</value>
+  </data>
+  <data name="BuildingStorage.DeleteByFloorSuccessfully" xml:space="preserve">
+    <value>Storages on the floor were successfully deleted.</value>
+  </data>
+  <data name="BuildingStorage.DeleteByIdSuccessfully" xml:space="preserve">
+    <value>Storage was successfully deleted.</value>
   </data>
   <data name="BuildingStorage.DeleteSuccessfully" xml:space="preserve">
     <value>Storage deleted successfully.</value>

@@ -1509,4 +1509,22 @@
   <data name="UnitStorage.UpdateSuccessfully" xml:space="preserve">
     <value>تخصیص انباری با موفقیت ویرایش شد.</value>
   </data>
+  <data name="BuildingParking.ActiveAllocationConflict" xml:space="preserve">
+    <value>پارکینگ دارای تخصیص فعال است و امکان حذف آن وجود ندارد.</value>
+  </data>
+  <data name="BuildingParking.DeleteByFloorSuccessfully" xml:space="preserve">
+    <value>پارکینگ‌های طبقه با موفقیت حذف شدند.</value>
+  </data>
+  <data name="BuildingParking.DeleteByIdSuccessfully" xml:space="preserve">
+    <value>پارکینگ با موفقیت حذف شد.</value>
+  </data>
+  <data name="BuildingStorage.ActiveAllocationConflict" xml:space="preserve">
+    <value>حداقل یکی از انباری‌ها دارای تخصیص فعال است و امکان حذف وجود ندارد.</value>
+  </data>
+  <data name="BuildingStorage.DeleteByFloorSuccessfully" xml:space="preserve">
+    <value>انباری‌های طبقه با موفقیت حذف شدند.</value>
+  </data>
+  <data name="BuildingStorage.DeleteByIdSuccessfully" xml:space="preserve">
+    <value>انباری با موفقیت حذف شد.</value>
+  </data>
 </root>

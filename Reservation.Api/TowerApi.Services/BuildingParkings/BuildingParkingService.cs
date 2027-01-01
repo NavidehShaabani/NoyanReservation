@@ -256,7 +256,49 @@ namespace TowerApi.Services.BuildingParkings
 
             return (
                 resultCode,
-                GetMessageKey(resultCode, "Delete"));
+                GetMessageKey(resultCode, "DeleteByBuilding"));
+        }
+        public async Task<(int ResultCode, string MessageKey, object? Data)> DeleteByFloorAsync(
+    long buildingFloorId,
+    long currentUserId)
+        {
+            var userId = ValidateUserId(currentUserId);
+
+            if (!userId.HasValue)
+                return (400, "BuildingParking.InvalidUserId", null);
+
+            if (buildingFloorId <= 0)
+                return (400, "BuildingParking.InvalidData", null);
+
+            var result = await _repository.DeleteByFloorAsync(
+                buildingFloorId,
+                userId.Value);
+
+            
+            object? data = result.ResultCode == 200
+                ? new { DeletedCount = result.DeletedCount }
+                : null;
+
+            return (result.ResultCode, GetMessageKey(result.ResultCode, "DeleteByFloor"), data);
+        }
+
+        public async Task<(int ResultCode, string MessageKey)> DeleteByIdAsync(
+            long buildingParkingId,
+            long currentUserId)
+        {
+            var userId = ValidateUserId(currentUserId);
+
+            if (!userId.HasValue)
+                return (400, "BuildingParking.InvalidUserId");
+
+            if (buildingParkingId <= 0)
+                return (400, "BuildingParking.InvalidData");
+
+            var resultCode = await _repository.DeleteByIdAsync(
+                buildingParkingId,
+                userId.Value);
+
+            return (resultCode, GetMessageKey(resultCode, "DeleteByFloor"));
         }
     }
 }

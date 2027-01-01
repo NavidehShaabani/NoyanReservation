@@ -127,5 +127,31 @@ namespace TowerApi.Controllers
                 result.ResultCode,
                 result.MessageKey);
         }
+        // DELETE: api/BuildingParkings/by-floor/10
+        [HttpDelete("by-floor/{buildingFloorId:long}")]
+        public async Task<IActionResult> DeleteByFloor(long buildingFloorId)
+        {
+            var result = await _service.DeleteByFloorAsync(
+                buildingFloorId,
+                _currentUser.UserId ?? 0);
+
+            return CreateResponse(
+                result.ResultCode,
+                result.MessageKey,
+                result.Data);
+        }
+
+        // DELETE: api/BuildingParkings/by-id/15
+        [HttpDelete("by-id/{buildingParkingId:long}")]
+        public async Task<IActionResult> DeleteById(long buildingParkingId)
+        {
+            var result = await _service.DeleteByIdAsync(
+                buildingParkingId,
+                _currentUser.UserId ?? 0);
+
+            return CreateResponse(
+                result.ResultCode,
+                result.MessageKey);
+        }
     }
 }

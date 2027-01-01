@@ -200,8 +200,69 @@ namespace TowerApi.Services.BuildingStorages
 
             return (
                 resultCode,
-                GetMessageKey(resultCode, "Delete")
+                GetMessageKey(resultCode, "DeleteByBuilding")
             );
+        }
+        public async Task<(int ResultCode, string MessageKey, object? Data)> DeleteByFloorAsync(
+                        long buildingFloorId,
+                        long currentUserId)
+        {
+            if (buildingFloorId <= 0)
+            {
+                return (
+                    400,
+                    "BuildingStorage.InvalidData",
+                    null);
+            }
+
+            int? userId = ValidateUserId(currentUserId);
+
+            if (!userId.HasValue)
+            {
+                return (
+                    400,
+                    "BuildingStorage.InvalidUserId",
+                    null);
+            }
+
+            var result = await _repository.DeleteByFloorAsync(
+                buildingFloorId,
+                userId.Value);
+
+
+            object? data = result.ResultCode == 200
+                ? new { DeletedCount = result.DeletedCount }
+                : null;
+
+            return (result.ResultCode, GetMessageKey(result.ResultCode, "DeleteByFloor"), data);
+        }
+
+        public async Task<(int ResultCode, string MessageKey)> DeleteByIdAsync(
+            long buildingStorageId,
+            long currentUserId)
+        {
+            if (buildingStorageId <= 0)
+            {
+                return (
+                    400,
+                    "BuildingStorage.InvalidData");
+            }
+
+            int? userId = ValidateUserId(currentUserId);
+
+            if (!userId.HasValue)
+            {
+                return (
+                    400,
+                    "BuildingStorage.InvalidUserId");
+            }
+
+            int resultCode = await _repository.DeleteByIdAsync(
+                buildingStorageId,
+                userId.Value);
+
+
+            return (resultCode, GetMessageKey(resultCode, "DeleteByFloor"));
         }
     }
 }

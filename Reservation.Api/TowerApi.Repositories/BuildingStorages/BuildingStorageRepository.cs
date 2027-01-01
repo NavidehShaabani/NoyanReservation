@@ -200,5 +200,73 @@ namespace TowerApi.Repositories.BuildingStorages
 
             return parameters.Get<int>("@ResultCode");
         }
+        public async Task<(int ResultCode, int DeletedCount)> DeleteByFloorAsync(
+                        long buildingFloorId,
+                        int currentUserId)
+        {
+            using var connection = _connectionFactory.CreateConnection();
+
+            var parameters = new DynamicParameters();
+
+            parameters.Add("@BuildingFloorId", buildingFloorId);
+            parameters.Add("@CurrentUserId", currentUserId);
+
+            parameters.Add(
+                "@ResultCode",
+                dbType: DbType.Int32,
+                direction: ParameterDirection.Output);
+
+            parameters.Add(
+                "@ResultMessage",
+                dbType: DbType.String,
+                size: 500,
+                direction: ParameterDirection.Output);
+
+            var result = await connection.QueryFirstOrDefaultAsync<dynamic>(
+                "dbo.BuildingStorages_DeleteByFloor",
+                parameters,
+                commandType: CommandType.StoredProcedure);
+
+            int resultCode = parameters.Get<int>("@ResultCode");
+
+            int deletedCount = 0;
+
+            if (result != null)
+            {
+                deletedCount = Convert.ToInt32(result.DeletedCount);
+            }
+
+            return (resultCode, deletedCount);
+        }
+
+        public async Task<int> DeleteByIdAsync(
+            long buildingStorageId,
+            int currentUserId)
+        {
+            using var connection = _connectionFactory.CreateConnection();
+
+            var parameters = new DynamicParameters();
+
+            parameters.Add("@BuildingStorageId", buildingStorageId);
+            parameters.Add("@CurrentUserId", currentUserId);
+
+            parameters.Add(
+                "@ResultCode",
+                dbType: DbType.Int32,
+                direction: ParameterDirection.Output);
+
+            parameters.Add(
+                "@ResultMessage",
+                dbType: DbType.String,
+                size: 500,
+                direction: ParameterDirection.Output);
+
+            await connection.ExecuteAsync(
+                "dbo.BuildingStorages_DeleteById",
+                parameters,
+                commandType: CommandType.StoredProcedure);
+
+            return parameters.Get<int>("@ResultCode");
+        }
     }
 }
